@@ -6,8 +6,8 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/diuci/k12-chinese-poetry.git
-cd k12-chinese-poetry
+git clone https://github.com/diuci/chinese-language-k12.git
+cd chinese-language-k12
 python tools/validate.py# 提交前必跑，全绿才能提交
 ```
 

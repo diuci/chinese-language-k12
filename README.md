@@ -1,6 +1,6 @@
-# 丢词夺理文本内容源 · k12-chinese-poetry
+# 丢词夺理文本内容源 · chinese-language-k12
 
-> 本仓是丢词夺理普通站点的文本内容真源：古诗文、好词好句、字谜与汉兜可复用词库。
+> 本仓是丢词夺理普通站点的文本内容真源：古诗文、好词好句与汉兜可复用词库。字谜真源已独立为 [diuci/chinese-character-riddle](https://github.com/diuci/chinese-character-riddle)。
 > 古诗文原文为公有领域，注释、译文、赏析与选篇编排采用 CC BY 4.0；其他内容按各自来源与权利状态独立管理。
 
 **English**: Chinese K-12 classical poetry and Classical Chinese prose, curated from
@@ -21,7 +21,6 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 |---|---|---|---|
 | 古诗文 313 篇 | `poems/**/*.md` | `data/poems.json` | 学古诗、连词、汉兜、主站导读 |
 | 好词好句 7,910 条（2026-12-02 质量清理后） | `ciju/**/*.md` | `data/ciju.json` | 好词好句站 |
-| 字谜 98 篇 | `riddles/**/*.md` | `data/riddles/riddles.json` | 猜谜站 |
 | 汉兜词库 | `lexicon/*.md` | `data/lexicon.json` | 汉兜站 |
 
 本仓只存放内容与内容工具；站点代码、核心 UI 和游戏代码各自独立成仓。月冕与大作战不消费本仓的日常内容链。
@@ -41,7 +40,7 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 **[docs/syllabus-2017.md](docs/syllabus-2017.md)**（高中）——
 它们是本仓的**契约文件**，`validate.py` 会逐条比对，漏收或多收即校验失败。
 
-> **注意命名**：`k12-chinese-poetry` 里的 `poetry` 只统称「诗文」。
+> **注意命名**：`chinese-language-k12` 里的 `poetry` 只统称「诗文」。
 > 本仓**也收录文言文**（52 篇），但英文 `poetry` 与 `prose` 分属两个文学体裁，
 > 文言文两边都不属于——故不写 `prose`，以免被误读为「诗词+散文」。
 
@@ -83,22 +82,21 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 ```
 poems/                         古诗文 Markdown
 ciju/                          好词好句 Markdown（pieces / scenes / moods / places / authors / works / supplement）
-riddles/                        字谜 Markdown
 lexicon/                        汉兜词库 Markdown（idioms / polyphones / t2s）
 data/
   poems.json                    古诗文派生数据
   ciju.json                     好词好句派生数据
   ciju-supplement.json          历史、节气、地名词典派生数据
-  riddles/riddles.json          字谜派生数据
   lexicon.json                  汉兜词库派生数据
-docs/                           古诗文契约 + riddles/ 字谜契约
+docs/                           古诗文契约
 tools/
   build.py / validate.py        古诗文构建与校验
   ciju.py                       好词好句迁移、构建与校验
-  riddles/                      字谜构建、校验与索引
   lexicon.py                    词库构建与校验
 pending/                        保护期内古诗文，暂不收录
 ```
+
+> 字谜内容已迁出本仓，真源见 [diuci/chinese-character-riddle](https://github.com/diuci/chinese-character-riddle)。
 
 > **本仓只管内容。** 站点代码在 [diuci/k12-site](https://github.com/diuci/k12-site)，
 > 由它在 CI 中检出本仓并生成页面。
@@ -108,13 +106,12 @@ pending/                        保护期内古诗文，暂不收录
 内容工具零依赖，纯 Python 3 标准库（无需 pip install）。
 
 ```bash
-npm run build                    # 构建全部四类派生数据
+npm run build                    # 构建全部三类派生数据
 npm run check                    # 校验全部真源与派生产物
-npm test                         # 四类工具自检
+npm test                         # 三类工具自检
 
 python tools/validate.py          # 古诗文校验
 python tools/ciju.py --check     # 好词好句校验
-python tools/riddles/validate.py  # 字谜十一项校验
 python tools/lexicon.py --check  # 汉兜词库校验
 ```
 
@@ -227,4 +224,4 @@ copyright: { text: public-domain, annotations: cc-by-4.0 }
 - **注释 / 译文 / 赏析 / 选篇编排**：[CC BY 4.0](LICENSE)
 - **本仓脚本**：MIT，见 [LICENSE](LICENSE) 与 [tools/](tools/)
 
-使用时请署名"来源：k12-chinese-poetry / 丢词大作战"。
+使用时请署名"来源：chinese-language-k12 / 丢词大作战"。
