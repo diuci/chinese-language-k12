@@ -30,6 +30,10 @@ def load_poem_keys():
     poems = json.loads(POEMS.read_text(encoding='utf-8'))
     if isinstance(poems, dict):
         poems = poems.get('poems') or []
+    # 反向核对只针对统编教材口径的课内篇目；课外名篇扩展库不冒充教材篇目，
+    # 同名篇（如杜甫《月夜》与九下现代诗《月夜》）不能把真实缺口顶掉。
+    poems = [p for p in poems
+             if p.get('stage') != '课外' and p.get('collection') != 'extension']
     keys = {}
     for p in poems:
         t = norm(p.get('title'))

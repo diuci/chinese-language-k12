@@ -23411,7 +23411,7 @@
     {
       "_path": "poems/课外/唐诗/塞下曲·饮马渡秋水.md",
       "author": "王昌龄",
-      "authorDied": 756,
+      "authorDied": 757,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -23934,8 +23934,8 @@
     {
       "_path": "poems/课外/元曲/天净沙·秋.md",
       "author": "马致远",
-      "authorDied": null,
-      "authorEraEnd": 1368,
+      "authorDied": 1321,
+      "authorEraEnd": null,
       "category": "元曲",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -24527,8 +24527,8 @@
     {
       "_path": "poems/课外/元曲/寿阳曲·潇湘夜雨.md",
       "author": "马致远",
-      "authorDied": null,
-      "authorEraEnd": 1368,
+      "authorDied": 1321,
+      "authorEraEnd": null,
       "category": "元曲",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -24597,8 +24597,8 @@
     {
       "_path": "poems/课外/元曲/寿阳曲·远浦帆归.md",
       "author": "马致远",
-      "authorDied": null,
-      "authorEraEnd": 1368,
+      "authorDied": 1321,
+      "authorEraEnd": null,
       "category": "元曲",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -33262,7 +33262,7 @@
     {
       "_path": "poems/课外/唐诗/逢雪宿芙蓉山主人.md",
       "author": "刘长卿",
-      "authorDied": 786,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -33795,7 +33795,7 @@
     {
       "_path": "poems/课外/唐诗/闺怨.md",
       "author": "王昌龄",
-      "authorDied": 756,
+      "authorDied": 757,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",

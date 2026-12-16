@@ -134,7 +134,7 @@ def md_text(it):
     lines.append('')
     lines.append('# %s' % t)
     lines.append('')
-    lines.append('> %s · %s · %s · 课外 · %s（课外名篇）' % (
+    lines.append('> %s · %s · %s · 课外 · %s' % (
         it['author'], it['dynasty'], it['form'], it['category']))
     lines.append('')
     for ln in it['lines']:

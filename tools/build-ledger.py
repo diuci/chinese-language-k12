@@ -238,7 +238,10 @@ def main():
 
     quiet = '--quiet' in sys.argv
 
-    poems = V.load_poems()
+    all_poems = V.load_poems()
+    def is_extension(p):
+        return p.get('stage') == '课外' or p.get('collection') == 'extension'
+    poems = [p for p in all_poems if not is_extension(p)]
     syll_o, extra = V.parse_syllabus(V.SYLLABUS)
     syll_h, extra_h = V.parse_syllabus(V.SYLLABUS_HS)
     extra = extra | extra_h  # 高中那张「教材内但不在课标」附表也算教材拓展
@@ -275,14 +278,17 @@ def main():
     extra_ids = {p['id'] for p in poems if V.canon_title(p['title']) in extra}
 
     rows = []
-    for p in poems:
+    for p in all_poems:
         path = ROOT / p['_path']
         sec = body_sections(path)
         fm = frontmatter(path)
         lines = p.get('lines') or []
         chars = sum(len(x) for x in lines)
         syl = matched.get(p['id'])
-        if syl:
+        if is_extension(p):
+            group, no, stitle, sauthor = (None, None, None, None)
+            category = '课外名篇'
+        elif syl:
             group, no, stitle, sauthor, strength = syl
             category = '课标·义务教育' if group in ('小学', '初中') else '课标·高中'
         elif p['id'] in dup_ids:
@@ -438,7 +444,7 @@ def main():
             **{label: sum(1 for r in rows if r.get('textbookStatus') == label) for label in V.TEXTBOOK_LABELS},
             '没有教材收录状态': sum(1 for r in rows if not r.get('textbookStatus')),
             # 出处核对（data/text-sources.json 的逐句结果）：这三个数字以前只活在 json 里
-            **{'出处核对·' + k: v for k, v in source_check_counts({r['id'] for r in rows}).items()},
+            **{'出处核对·' + k: v for k, v in source_check_counts({p['id'] for p in poems}).items()},
         },
     }
 

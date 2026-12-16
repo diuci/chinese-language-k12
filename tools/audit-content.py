@@ -155,6 +155,12 @@ def frontmatter(t):
 
 
 
+def is_extension(c):
+    """课外名篇扩展库：原文 + 简注 + 简析的轻量档，不冒充教材篇目，按另一套口径审计。"""
+    fm = c.get('fm') or {}
+    return fm.get('collection') == 'extension' or fm.get('stage') == '课外'
+
+
 def load_corpus():
 
     corpus = {}
@@ -301,6 +307,9 @@ def audit(corpus, ledger, tsrc, defects, trad=None, trad_md=None, accuracy_md=No
     out = []
 
     ids = set(corpus)
+    std = {k: c for k, c in corpus.items() if not is_extension(c)}
+    ext = {k: c for k, c in corpus.items() if is_extension(c)}
+    std_ids = set(std)
 
 
 
@@ -363,19 +372,36 @@ def audit(corpus, ledger, tsrc, defects, trad=None, trad_md=None, accuracy_md=No
 
 
 
-    # 5 注释 / 译文 / 赏析
-
+    # 5 注释 / 译文 / 赏析（教材口径三样齐全；课外名篇是原文+简注+简析轻量档）
     lack = []
-
-    for c in corpus.values():
-
+    for c in std.values():
         for name in ('注释', '译文', '赏析'):
-
             if not c['sec'].get(name):
-
                 lack.append('%s/%s' % (c['id'], name))
-
     out.append(('注释·译文·赏析 三样齐全', not lack, '缺的项：%d' % len(lack)))
+    ext_lack = []
+    for c in ext.values():
+        for name in ('注释', '简析'):
+            if not c['sec'].get(name):
+                ext_lack.append('%s/%s' % (c['id'], name))
+    out.append(('课外名篇：原文、简注、简析齐全', not ext_lack,
+                '缺的项：%d（共 %d 篇轻量档）' % (len(ext_lack), len(ext))))
+    ext_bad = []
+    for c in ext.values():
+        fm = c['fm']
+        if not ('https://' in fm.get('sourceUrl', '') and fm.get('source')
+                and fm.get('license') == 'public-domain'
+                and 'public-domain' in fm.get('copyright', '')
+                and 'cc-by-4.0' in fm.get('copyright', '')):
+            ext_bad.append(c['id'])
+    out.append(('课外名篇：来源与版权字段齐全', not ext_bad, '不合规的篇目：%d' % len(ext_bad)))
+    ext_fake = []
+    for c in ext.values():
+        fm = c['fm']
+        if not (fm.get('textbookStatus') == '课外名篇（扩展库）' and fm.get('stage') == '课外'
+                and fm.get('collection') == 'extension' and '课外拓展' in fm.get('textbooks', '')):
+            ext_fake.append(c['id'])
+    out.append(('课外名篇：不冒充教材篇目', not ext_fake, '标识不对的篇目：%d' % len(ext_fake)))
 
 
 
@@ -393,7 +419,7 @@ def audit(corpus, ledger, tsrc, defects, trad=None, trad_md=None, accuracy_md=No
 
     bad = []
 
-    for c in corpus.values():
+    for c in std.values():
 
         if c['id'] in exempt:
 
@@ -420,11 +446,8 @@ def audit(corpus, ledger, tsrc, defects, trad=None, trad_md=None, accuracy_md=No
     rows = {r['id']: r for r in ledger['rows']}
 
     bad = []
-
-    for c in corpus.values():
-
+    for c in std.values():
         r = rows.get(c['id'], {})
-
         if r.get('stage') != '高中' or r.get('gaokaoGroup') != '选修':
 
             continue
@@ -442,14 +465,15 @@ def audit(corpus, ledger, tsrc, defects, trad=None, trad_md=None, accuracy_md=No
     # 8 出处核对：每篇都得有记录，而且记录不能是「跑挂了」
 
     recs = {r['id']: r for r in tsrc['results']}
+    no_rec = sorted(std_ids - set(recs))
+    ext_no_src = sorted(k for k, c in ext.items() if not (c['fm'].get('sourceUrl') or '').startswith('https://'))
+    out.append(('课外名篇：逐篇有公版来源链接', not ext_no_src, '缺来源链接的篇目：%d' % len(ext_no_src)))
 
-    no_rec = sorted(ids - set(recs))
+    errored = sorted(i for i, r in recs.items() if i in ids and r.get('error'))
 
-    errored = sorted(i for i, r in recs.items() if r.get('error'))
+    nopage_all, nopage = split_nopage(recs, std_ids)
 
-    nopage_all, nopage = split_nopage(recs, ids)
-
-    out.append(('每篇都有出处核对记录', not no_rec, '没有记录的篇目：%d' % len(no_rec)))
+    out.append(('每篇都有出处核对记录', not no_rec, '没有记录的篇目：%d（教材口径）' % len(no_rec)))
 
     out.append(('核对记录里没有「跑挂了」的', not errored, '带 error 的记录：%d（网络超时不是内容错误，必须重跑）' % len(errored)))
 
@@ -523,9 +547,9 @@ def audit(corpus, ledger, tsrc, defects, trad=None, trad_md=None, accuracy_md=No
     # 写死档名的检查就会悄悄少算一档，然后一直「通过」。
     keys = sorted(k for k in g if k.startswith('出处核对·'))
     total = sum(g[k] for k in keys)
-    out.append(('出处核对各档相加等于篇数', total == len(ledger['rows']),
+    out.append(('出处核对各档相加等于篇数', total == len(std_ids),
                 ' / '.join('%s %d' % (k.split('·', 1)[1], g[k]) for k in keys) +
-                ' = %d，篇数 %d' % (total, len(ledger['rows']))))
+                ' = %d，教材口径篇数 %d（另有课外名篇 %d 篇按轻量档单独审计）' % (total, len(std_ids), len(ext))))
 
 
 
