@@ -55,6 +55,7 @@ jobs:
           python3 tools/ciju.py --selftest
           python3 tools/ciju-supplement.py --selftest
           python3 tools/lexicon.py --selftest
+          python3 tools/rhetoric.py --selftest
 
       - name: 离线检查
         run: |
@@ -70,6 +71,8 @@ jobs:
           python3 tools/ciju-supplement.py --check
           python3 tools/lexicon.py --build
           python3 tools/lexicon.py --check
+          python3 tools/rhetoric.py --build
+          python3 tools/rhetoric.py --check
           python3 tools/apply-textbook-status.py
           python3 tools/apply-volume-findings.py
           # 空跑：篇内还有过期话或过期数字就红（链条里同一步）

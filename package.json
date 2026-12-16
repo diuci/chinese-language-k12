@@ -2,13 +2,13 @@
   "name": "@diuci/content",
   "version": "1.0.0",
   "private": true,
-  "description": "丢词夺理文本内容源：古诗文、好词好句与可复用词库（字谜真源已独立为 diuci/chinese-character-riddle）",
+  "description": "丢词夺理文本内容源：古诗文、好词好句、修辞语法知识卡片与可复用词库（字谜真源已独立为 diuci/chinese-character-riddle）",
   "type": "module",
   "scripts": {
     "validate": "python tools/validate.py",
-    "build": "python tools/build.py && python tools/ciju.py --build && python tools/ciju-supplement.py --build && python tools/lexicon.py --build",
-    "check": "python tools/validate.py && python tools/ciju.py --check && python tools/ciju-supplement.py --check && python tools/lexicon.py --check",
-    "test": "python tools/ciju.py --selftest && python tools/ciju-supplement.py --selftest && python tools/lexicon.py --selftest",
+    "build": "python tools/build.py && python tools/ciju.py --build && python tools/ciju-supplement.py --build && python tools/lexicon.py --build && python tools/rhetoric.py --build",
+    "check": "python tools/validate.py && python tools/ciju.py --check && python tools/ciju-supplement.py --check && python tools/lexicon.py --check && python tools/rhetoric.py --check",
+    "test": "python tools/ciju.py --selftest && python tools/ciju-supplement.py --selftest && python tools/lexicon.py --selftest && python tools/rhetoric.py --selftest",
     "ciju:migrate": "python tools/ciju.py --migrate",
     "ciju:build": "python tools/ciju.py --build",
     "ciju:check": "python tools/ciju.py --check",
@@ -17,6 +17,9 @@
     "ciju:supplement:check": "python tools/ciju-supplement.py --check",
     "lexicon:build": "python tools/lexicon.py --build",
     "lexicon:check": "python tools/lexicon.py --check",
-    "lexicon:test": "python tools/lexicon.py --selftest"
+    "lexicon:test": "python tools/lexicon.py --selftest",
+    "rhetoric:build": "python tools/rhetoric.py --build",
+    "rhetoric:check": "python tools/rhetoric.py --check",
+    "rhetoric:test": "python tools/rhetoric.py --selftest"
   }
 }
