@@ -6,9 +6,9 @@
   "type": "module",
   "scripts": {
     "validate": "python tools/validate.py",
-    "build": "python tools/build.py && python tools/ciju.py --build && python tools/ciju-supplement.py --build && python tools/lexicon.py --build && python tools/rhetoric.py --build",
-    "check": "python tools/validate.py && python tools/ciju.py --check && python tools/ciju-supplement.py --check && python tools/lexicon.py --check && python tools/rhetoric.py --check",
-    "test": "python tools/ciju.py --selftest && python tools/ciju-supplement.py --selftest && python tools/lexicon.py --selftest && python tools/rhetoric.py --selftest",
+    "build": "python tools/build.py && python tools/ciju.py --build && python tools/ciju-supplement.py --build && python tools/lexicon.py --build && python tools/rhetoric.py --build && python tools/shenglv.py --build && python tools/mingju.py --build",
+    "check": "python tools/validate.py && python tools/ciju.py --check && python tools/ciju-supplement.py --check && python tools/lexicon.py --check && python tools/rhetoric.py --check && python tools/shenglv.py --check && python tools/mingju.py --check",
+    "test": "python tools/ciju.py --selftest && python tools/ciju-supplement.py --selftest && python tools/lexicon.py --selftest && python tools/rhetoric.py --selftest && python tools/shenglv.py --selftest && python tools/mingju.py --selftest",
     "ciju:migrate": "python tools/ciju.py --migrate",
     "ciju:build": "python tools/ciju.py --build",
     "ciju:check": "python tools/ciju.py --check",
@@ -20,6 +20,12 @@
     "lexicon:test": "python tools/lexicon.py --selftest",
     "rhetoric:build": "python tools/rhetoric.py --build",
     "rhetoric:check": "python tools/rhetoric.py --check",
-    "rhetoric:test": "python tools/rhetoric.py --selftest"
+    "rhetoric:test": "python tools/rhetoric.py --selftest",
+    "shenglv:build": "python tools/shenglv.py --build",
+    "shenglv:check": "python tools/shenglv.py --check",
+    "shenglv:test": "python tools/shenglv.py --selftest",
+    "mingju:build": "python tools/mingju.py --build",
+    "mingju:check": "python tools/mingju.py --check",
+    "mingju:test": "python tools/mingju.py --selftest"
   }
 }
