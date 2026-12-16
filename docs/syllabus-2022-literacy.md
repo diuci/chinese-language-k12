@@ -80,9 +80,8 @@
 | 资产 | 来源 | 许可 | 状态 |
 |---|---|---|---|
 | `data/pinyin.txt`（3735 字拼音） | Unicode Unihan `kMandarin`（《通用规范汉字字典》） | Unicode 许可，可商用 | 已提交，站点注音用 |
-| `lexicon/idioms.md`（成语 26359） | github.com/pwxcoo/chinese-xinhua | **unverified** | 待核版权 |
-| `lexicon/polyphones.md`（多音字 3401） | 同上 | **unverified** | 待核版权 |
-| `lexicon/t2s.md`（繁转简 2899） | github.com/mollykannn/translate-big5-gbk | **unverified** | 待核版权 |
+| `lexicon/idioms.md`（成语 26359） | github.com/pwxcoo/chinese-xinhua | **unverified-degraded** | 2026-12-16 核验：释义隐藏、仅词形用于词池，列入替换池（见 `dictionary-license-review.md`） |
+| `lexicon/polyphones.md`（多音字 3401） | 同上 | **unverified-degraded** | 2026-12-16 核验：仅读音提示，不展示释义，列入替换池 |
+| `lexicon/t2s.md`（繁转简 2899） | tongwentang/tongwen-dict（经 translate-big5-gbk 转出） | **MIT** | 2026-12-16 上游许可核验通过 |
 
-> **诚实声明**：本页只确立"学段口径"，不改变现有词典的版权状态。
-> 词典的 `unverified` 是存量债，处置方案（核验/降级/移除）另行决定，不在本页范围内。
+> **诚实声明**：词典的逐项核验结论、降级执行与后续替换池见 [`dictionary-license-review.md`](dictionary-license-review.md)。

@@ -3,6 +3,7 @@ id: handle-idioms
 kind: idiom-list
 source: https://github.com/pwxcoo/chinese-xinhua/blob/master/data/idiom.json
 license: unverified
+verification: 2026-12-16 degraded — 释义隐藏且不落入派生数据，仅词形用于游戏词池，列入 docs/dictionary-license-review.md 后续替换池
 ---
 
 # 汉兜成语词库

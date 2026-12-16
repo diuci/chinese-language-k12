@@ -144,5 +144,11 @@
 |---|---|
 | 诗文原文 | **公有领域**（作者殁逾百年），自由使用 |
 | 注释 / 译文 / 赏析 / 选篇编排 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| 好词好句公开口径（6,217 条） | 5,917 条中国古典公版原文 + 300 条新产公版诗文摘句；白话与说明为 CC BY 4.0；底库其余 1,993 条仅留档不上站，见 [ciju-rights.md](ciju-rights.md) |
+| 歇后语（500 条） | 民间口传整理，逐条登记来源与 `folk-public-domain`，见各条 frontmatter 与 `data/xiehouyu.json` |
+| 成语典故（150 个） | 出处原文公版；故事、用法、例句为本站自撰（CC BY 4.0） |
+| 名言警句（200 条） | 原文公版；白话释义为本站自撰（CC BY 4.0） |
+| 对联（120 副） | 40 副传统名联 / 公版诗文句 + 80 副本站自创练习联（CC BY 4.0） |
+| 汉兜词库 / 转换表 | `t2s` 为 MIT（tongwen-dict）；`idioms`、`polyphones` 上游权利未核验，已降级为无释义词形/读音提示并列入替换池，见 [dictionary-license-review.md](dictionary-license-review.md) |
 
-使用时请署名"来源：chinese-language-k12 / 丢词大作战"。
+使用时请署名"来源：chinese-language-k12 / 丢词夺理"。

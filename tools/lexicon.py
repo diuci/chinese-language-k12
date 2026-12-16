@@ -61,7 +61,15 @@ def build(root=ROOT):
             'polyphones': poly_meta.get('source'),
             't2s': t2s_meta.get('source')
         },
-        'rights': {'status': 'unverified', 'note': '源仓库未随数据提供逐条许可证明'},
+        'rights': {
+            'idioms': {'status': 'unverified-degraded', 'license': 'unknown',
+                       'note': '上游仓库为 MIT，但 README 声明数据抓取自网络且无商业目的；逐条权利无法核验。已隐藏释义，仅保留词形用于游戏词池，列入后续替换池。'},
+            'polyphones': {'status': 'unverified-degraded', 'license': 'unknown',
+                           'note': '同成语数据上游；仅用于读音提示，不展示释义，列入后续替换池。'},
+            't2s': {'status': 'verified', 'license': 'MIT',
+                    'note': '数据经 mollykannn/translate-big5-gbk 转出，原始字典为 tongwentang/tongwen-dict（MIT License）。'},
+            'definitionsExposed': False
+        },
         'idioms': idioms,
         'polyphones': polyphones,
         't2s': t2s

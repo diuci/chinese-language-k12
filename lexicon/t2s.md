@@ -2,7 +2,9 @@
 id: handle-t2s
 kind: traditional-to-simplified
 source: https://github.com/mollykannn/translate-big5-gbk.git
-license: unverified
+dataSource: https://github.com/tongwentang/tongwen-dict
+license: MIT
+verification: 2026-12-16 上游 tongwen-dict MIT 许可核验通过，见 docs/dictionary-license-review.md
 ---
 
 # 繁体输入归一词典

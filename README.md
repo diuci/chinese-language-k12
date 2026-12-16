@@ -19,8 +19,13 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 
 | 内容 | 真源 | 派生数据 | 消费者 |
 |---|---|---|---|
-| 古诗文 313 篇 | `poems/**/*.md` | `data/poems.json` | 学古诗、连词、汉兜、主站导读 |
-| 好词好句 7,910 条（2026-12-02 质量清理后） | `ciju/**/*.md` | `data/ciju.json` | 好词好句站 |
+| 古诗文 500 篇（课内 313 + 课外名篇 187） | `poems/**/*.md` | `data/poems.json` | 学语文、连词、汉兜、主站导读 |
+| 好词好句底库 7,910 条；公开口径 6,217 条 | `ciju/**/*.md` | `data/ciju.json`（底库）、`data/ciju-public.json`（公开） | 积累馆 / 主站搜索 |
+| 歇后语 500 条 | `xiehouyu/**/*.md` | `data/xiehouyu.json` | 积累馆 |
+| 成语典故 150 个 | `chengyu/*.md` | `data/chengyu.json` | 积累馆 |
+| 名言警句 200 条 | `mingyan/**/*.md` | `data/mingyan.json` | 积累馆 |
+| 对联 120 副 | `duilian/**/*.md` | `data/duilian.json` | 积累馆 / 学语文 |
+| 文言词语 100 条、语言知识卡 20 张、修辞卡 30 张、声律 30 篇、名句 300 句 | `wenyan/` `grammar/` `rhetoric/` `shenglv/` 等 | 对应 `data/*.json` | 学语文 |
 | 汉兜词库 | `lexicon/*.md` | `data/lexicon.json` | 汉兜站 |
 
 本仓只存放内容与内容工具；站点代码、核心 UI 和游戏代码各自独立成仓。月冕与大作战不消费本仓的日常内容链。
@@ -68,7 +73,9 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 七类来源交叉校验，每篇篇目都在 frontmatter 里记录来源代号。
 完整说明见 **[docs/sources.md](docs/sources.md)**，汇总台账见 **[PROVENANCE.md](PROVENANCE.md)**，冻结快照见 **[docs/freeze.md](docs/freeze.md)**，冻结后的变更流程见 **[docs/change-process.md](docs/change-process.md)**，版本差异（异文）怎么处理与考证规则见 **[docs/variants.md](docs/variants.md)**。
 
-> **好词好句权利状态**：源 Excel 未提供逐条许可字段，因此 `ciju/` 全部保留 `license: null` 与 `rights: unverified`，不按古典、近现代或外国来源自动推定公有领域。发布前仍须确认正文、译文、用法说明、作者简介和外国引文的授权。
+> **好词好句权利状态**：源 Excel 未提供逐条许可字段，因此内部底库 `data/ciju.json` 的 7,910 条全部保留 `license: null` 与 `rights: unverified`，不自动推定公有领域。`tools/ciju-rights.py` 逐条判级后，站点与搜索只消费 `data/ciju-public.json`：5,917 条中国古典公版词句 + 300 条新产公版诗文摘句（共 6,217 条，全部 `verified_public`，`pending=0`）；现代版权、外国来源或年代缺失的 1,993 条仅以 id 清单留档于 `archive/ciju-offline/ledger.json`，不上站、不进搜索。判级规则与报告见 `docs/ciju-rights.md`。
+>
+> **积累馆新品类许可**：歇后语 500 条为民间口传整理并逐条登记来源与许可；成语典故、名言警句的出处原文为公版，故事/用法/例句/白话为本站自撰（CC BY 4.0）；对联 120 副含 40 副公版名联与 80 副本站自创练习联，逐条标注 `license` 与 `copyright`。
 
 > **公有领域逐篇核验（仅古诗文）**：判定只有一条——作者卒年 ≤ 当前年 − 50（《著作权法》
 > 自然人作品保护期）。每篇 frontmatter 记 `authorDied`，佚名类记年代上限
@@ -80,20 +87,26 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 ## 目录结构
 
 ```
-poems/                         古诗文 Markdown
-ciju/                          好词好句 Markdown（pieces / scenes / moods / places / authors / works / supplement）
-lexicon/                        汉兜词库 Markdown（idioms / polyphones / t2s）
+poems/                         古诗文 Markdown（课内 + 课外）
+ciju/                          好词好句内部底库 Markdown
+xiehouyu/ chengyu/ mingyan/ duilian/  积累馆四类新内容 Markdown
+wenyan/ grammar/ rhetoric/ shenglv/   学语文知识类内容 Markdown
+lexicon/                       汉兜词库 Markdown（idioms / polyphones / t2s）
 data/
-  poems.json                    古诗文派生数据
-  ciju.json                     好词好句派生数据
-  ciju-supplement.json          历史、节气、地名词典派生数据
-  lexicon.json                  汉兜词库派生数据
-docs/                           古诗文契约
+  poems.json                   古诗文派生数据
+  ciju.json                    好词好句内部底库（不直接公开）
+  ciju-public.json             好词好句公开口径（版权判级后）
+  ciju-rights.json             逐条版权判级台账
+  xiehouyu.json chengyu.json mingyan.json duilian.json  积累馆新品类派生数据
+  lexicon.json                 汉兜词库派生数据
+archive/ciju-offline/          下架词句 id 留档
+docs/                          古诗文契约与 ciju 版权报告
 tools/
-  build.py / validate.py        古诗文构建与校验
-  ciju.py                       好词好句迁移、构建与校验
-  lexicon.py                    词库构建与校验
-pending/                        保护期内古诗文，暂不收录
+  build.py / validate.py       古诗文构建与校验
+  ciju.py / ciju-rights.py     好词好句底库构建与版权判级
+  xiehouyu.py / chengyu.py / mingyan.py / duilian.py  积累馆新品类构建与校验
+  lexicon.py                   词库构建与校验
+pending/                       保护期内古诗文，暂不收录
 ```
 
 > 字谜内容已迁出本仓，真源见 [diuci/chinese-character-riddle](https://github.com/diuci/chinese-character-riddle)。
@@ -198,7 +211,7 @@ copyright: { text: public-domain, annotations: cc-by-4.0 }
 
 | 页面 | 内容 |
 |---|---|
-| `/` | 253 篇总览，按**学段 / 主题 / 体裁**三轴筛选 |
+| `/` | 500 篇总览（课内 313 + 课外 187），按**学段 / 主题 / 体裁**三轴筛选；含 `/wenyan/` 文言词语与 `/grammar/` 语言知识卡 |
 | `/poems/…` | 单篇页：原文（**带拼音**）+ 注释 + 译文 + 赏析 + 玩法数据 |
 | `/print` | A4 打印版，可装订成册 |
 | `/guide` | 家长指南 |

@@ -6,9 +6,9 @@
   "type": "module",
   "scripts": {
     "validate": "python tools/validate.py",
-    "build": "python tools/ext_poems.py && python tools/build.py && python tools/ciju.py --build && python tools/ciju-supplement.py --build && python tools/lexicon.py --build && python tools/rhetoric.py --build && python tools/shenglv.py --build && python tools/mingju.py --build && python tools/wenyan.py && python tools/grammar.py",
-    "check": "python tools/ext_poems.py --check && python tools/validate.py && python tools/ciju.py --check && python tools/ciju-supplement.py --check && python tools/lexicon.py --check && python tools/rhetoric.py --check && python tools/shenglv.py --check && python tools/mingju.py --check && python tools/wenyan.py --check && python tools/grammar.py --check",
-    "test": "python tools/ext_poems.py --selftest && python tools/ciju.py --selftest && python tools/ciju-supplement.py --selftest && python tools/lexicon.py --selftest && python tools/rhetoric.py --selftest && python tools/shenglv.py --selftest && python tools/mingju.py --selftest && python tools/wenyan.py --selftest && python tools/grammar.py --selftest",
+    "build": "python tools/ext_poems.py && python tools/build.py && python tools/ciju.py --build && python tools/ciju-supplement.py --build && python tools/lexicon.py --build && python tools/rhetoric.py --build && python tools/shenglv.py --build && python tools/mingju.py --build && python tools/wenyan.py && python tools/grammar.py && python tools/ciju-rights.py && python tools/xiehouyu.py && python tools/chengyu.py && python tools/mingyan.py && python tools/duilian.py",
+    "check": "python tools/ext_poems.py --check && python tools/validate.py && python tools/ciju.py --check && python tools/ciju-supplement.py --check && python tools/lexicon.py --check && python tools/rhetoric.py --check && python tools/shenglv.py --check && python tools/mingju.py --check && python tools/wenyan.py --check && python tools/grammar.py --check && python tools/ciju-rights.py --check && python tools/xiehouyu.py --check && python tools/chengyu.py --check && python tools/mingyan.py --check && python tools/duilian.py --check",
+    "test": "python tools/ext_poems.py --selftest && python tools/ciju.py --selftest && python tools/ciju-supplement.py --selftest && python tools/lexicon.py --selftest && python tools/rhetoric.py --selftest && python tools/shenglv.py --selftest && python tools/mingju.py --selftest && python tools/wenyan.py --selftest && python tools/grammar.py --selftest && python tools/ciju-rights.py --selftest && python tools/xiehouyu.py --selftest && python tools/chengyu.py --selftest && python tools/mingyan.py --selftest && python tools/duilian.py --selftest",
     "ciju:migrate": "python tools/ciju.py --migrate",
     "ciju:build": "python tools/ciju.py --build",
     "ciju:check": "python tools/ciju.py --check",
@@ -35,6 +35,20 @@
     "wenyan:test": "python tools/wenyan.py --selftest",
     "grammar:build": "python tools/grammar.py",
     "grammar:check": "python tools/grammar.py --check",
-    "grammar:test": "python tools/grammar.py --selftest"
+    "grammar:test": "python tools/grammar.py --selftest",
+    "ciju:rights": "python tools/ciju-rights.py",
+    "ciju:rights:check": "python tools/ciju-rights.py --check",
+    "xiehouyu:build": "python tools/xiehouyu.py",
+    "xiehouyu:check": "python tools/xiehouyu.py --check",
+    "xiehouyu:test": "python tools/xiehouyu.py --selftest",
+    "chengyu:build": "python tools/chengyu.py",
+    "chengyu:check": "python tools/chengyu.py --check",
+    "chengyu:test": "python tools/chengyu.py --selftest",
+    "mingyan:build": "python tools/mingyan.py",
+    "mingyan:check": "python tools/mingyan.py --check",
+    "mingyan:test": "python tools/mingyan.py --selftest",
+    "duilian:build": "python tools/duilian.py",
+    "duilian:check": "python tools/duilian.py --check",
+    "duilian:test": "python tools/duilian.py --selftest"
   }
 }

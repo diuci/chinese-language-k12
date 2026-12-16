@@ -3,6 +3,7 @@ id: handle-polyphones
 kind: polyphone-map
 source: https://github.com/pwxcoo/chinese-xinhua/blob/master/data/idiom.json
 license: unverified
+verification: 2026-12-16 degraded — 仅用于读音提示，不展示释义，列入 docs/dictionary-license-review.md 后续替换池
 ---
 
 # 汉兜多音字读音
