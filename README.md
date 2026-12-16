@@ -26,6 +26,7 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 | 名言警句 200 条 | `mingyan/**/*.md` | `data/mingyan.json` | 积累馆 |
 | 对联 120 副 | `duilian/**/*.md` | `data/duilian.json` | 积累馆 / 学语文 |
 | 文言词语 100 条、语言知识卡 20 张、修辞卡 30 张、声律 30 篇、名句 300 句 | `wenyan/` `grammar/` `rhetoric/` `shenglv/` 等 | 对应 `data/*.json` | 学语文 |
+| 二十四节气 24 篇（三候、习俗、库内诗词、一句话记忆） | `jieqi/*.md` | `data/jieqi.json` | 学语文 / 主站搜索 |
 | 汉兜词库 | `lexicon/*.md` | `data/lexicon.json` | 汉兜站 |
 
 本仓只存放内容与内容工具；站点代码、核心 UI 和游戏代码各自独立成仓。月冕与大作战不消费本仓的日常内容链。

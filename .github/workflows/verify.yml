@@ -56,6 +56,7 @@ jobs:
           python3 tools/ciju-supplement.py --selftest
           python3 tools/ciju-rights.py --selftest
           python3 tools/zibian.py --selftest
+          python3 tools/jieqi.py --selftest
           python3 tools/xiehouyu.py --selftest
           python3 tools/chengyu.py --selftest
           python3 tools/mingyan.py --selftest
@@ -77,6 +78,7 @@ jobs:
           python3 tools/ciju-supplement.py --check
           python3 tools/ciju-rights.py --check
           python3 tools/zibian.py --check
+          python3 tools/jieqi.py --check
           python3 tools/xiehouyu.py --check
           python3 tools/chengyu.py --check
           python3 tools/mingyan.py --check
