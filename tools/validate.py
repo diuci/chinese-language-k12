@@ -725,6 +725,67 @@ def check_public_domain(poems, this_year):
     return problems
 
 
+def validate_extension(ext_poems, all_poems):
+    """阶段 3 课外名篇（扩展库）轻量档校验。
+
+    不参与课标完整性 / 教材核对；只查自己的契约：配额、标签、来源与版权、
+    原文/简注/简析齐备、配对索引合法、全库原文指纹不重复。
+    """
+    import hashlib
+    problems = []
+    want = {'唐诗': 70, '宋词': 50, '诗经楚辞': 20, '汉魏六朝': 30, '元曲': 17}
+    if len(ext_poems) != sum(want.values()):
+        problems.append('扩展库应为 %d 篇，实际 %d 篇' % (sum(want.values()), len(ext_poems)))
+    counts = {}
+    for p in ext_poems:
+        counts[p.get('category')] = counts.get(p.get('category'), 0) + 1
+    for cat, n in want.items():
+        if counts.get(cat, 0) != n:
+            problems.append('扩展库 %s 应为 %d 篇，实际 %d 篇' % (cat, n, counts.get(cat, 0)))
+    fp_seen = {}
+    for p in all_poems:
+        fp = hashlib.sha256(''.join(p.get('lines') or []).encode('utf-8')).hexdigest()
+        if fp in fp_seen and (p.get('textbookStatus') == EXTENSION or fp_seen[fp].get('textbookStatus') == EXTENSION):
+            problems.append('扩展库原文与已有篇目重复：%s ↔ %s' % (p['title'], fp_seen[fp]['title']))
+        fp_seen.setdefault(fp, p)
+    for p in ext_poems:
+        title = p['title']
+        if not str(p.get('id', '')).startswith('ext-'):
+            problems.append('%s：扩展库 id 应以 ext- 开头' % title)
+        if p.get('stage') != '课外':
+            problems.append('%s：扩展库 stage 应为「课外」' % title)
+        if p.get('volume') not in want or p.get('volume') != p.get('category'):
+            problems.append('%s：扩展库 volume/category 不合规（%r/%r）' % (title, p.get('volume'), p.get('category')))
+        if p.get('textbookStatus') != EXTENSION:
+            problems.append('%s：textbookStatus 不是「%s」' % (title, EXTENSION))
+        if p.get('license') != 'public-domain':
+            problems.append('%s：license 不是 public-domain' % title)
+        if not p.get('source') or not str(p.get('sourceUrl') or '').startswith('https://'):
+            problems.append('%s：缺 source 或 sourceUrl（来源必须是 https 可核公开源）' % title)
+        if 'public-domain' not in str(p.get('copyright') or '') or 'cc-by-4.0' not in str(p.get('copyright') or ''):
+            problems.append('%s：copyright 须标明原文 public-domain、注释 cc-by-4.0' % title)
+        if not p.get('theme') or not p.get('emotion'):
+            problems.append('%s：缺 theme 或 emotion' % title)
+        if not p.get('lines') or not p.get('pairs'):
+            problems.append('%s：缺原文或 pairs（做不出玩法单元）' % title)
+        n = len(p.get('lines') or [])
+        for pair in p.get('pairs') or []:
+            if len(pair) != 2 or any(not (0 <= i < n) for i in pair):
+                problems.append('%s：pairs 下标越界 %r（共 %d 句）' % (title, pair, n))
+        txt = (ROOT / p['_path']).read_text(encoding='utf-8')
+        for sec in ('注释', '简析'):
+            if '## ' + sec not in txt:
+                problems.append('%s：缺「%s」小节' % (title, sec))
+            else:
+                body = txt.split('## ' + sec, 1)[1].split('\n## ', 1)[0]
+                if not body.strip() or '待补' in body:
+                    problems.append('%s：「%s」为空或留有占位符' % (title, sec))
+    if not problems:
+        print('扩展库校验：课外名篇 %d 篇（唐诗 70 / 宋词 50 / 诗经楚辞 20 / 汉魏六朝 30 / 元曲 17）'
+              ' 配额、来源、版权、简注简析、配对索引全部通过' % len(ext_poems))
+    return problems
+
+
 def selftest_match():
     """匹配器自己会不会漏：坏样本必须被抓到，好样本不能误报。"""
     bad = []
@@ -935,6 +996,9 @@ ONE_SOURCE = '统编教材收了（只有一条来源）'
 # 课标篇目（教材拓展）。这一档说的是「我们没找到」，不是「教材没有」——园地表里有几页只列了栏目头、
 # 没列篇名，找不到不等于没有。
 NOT_FOUND = '统编教材里没找到这一课'
+# 阶段 3 新增收录类型：课外名篇（扩展库）。不是教材篇目，不参与课标 / 教材核对，
+# 也不冒充「统编教材收录」；单独在 validate_extension() 里按轻量档规则检查。
+EXTENSION = '课外名篇（扩展库）'
 
 # 七档标签的清单只在这里写一次：apply-textbook-status 的 ALLOWED、台账的计数、审计文档的说明都从这份来。
 TEXTBOOK_LABELS = (COLLECTED, NOT_COLLECTED, NAME_CLASH, COVERED_ELSEWHERE, PARTIAL, ONE_SOURCE, NOT_FOUND)
@@ -1277,11 +1341,14 @@ def main():
     print('教材拓展：%d 篇（不在课标内，但统编教材有）' % len(extra_titles))
 
     try:
-        poems = load_poems()
+        all_poems = load_poems()
     except SystemExit:
         err('解析 poems/ 失败（frontmatter 格式错误？）')
         return report()
-    print('仓内篇目：%d 篇\n' % len(poems))
+    ext_poems = [p for p in all_poems if p.get('textbookStatus') == EXTENSION]
+    poems = [p for p in all_poems if p.get('textbookStatus') != EXTENSION]
+    print('仓内篇目：%d 篇（课内/教材口径 %d + 课外名篇扩展库 %d）\n'
+          % (len(all_poems), len(poems), len(ext_poems)))
 
     # -------------------------------------------------- 1.5 小节名必须独占一行
     for md in sorted(POEMS_DIR.rglob('*.md')):
@@ -1297,9 +1364,9 @@ def main():
         for msg in check_stale_todo(md, _txt):
             err(msg)
 
-    # -------------------------------------------------- 2. id 唯一
+    # -------------------------------------------------- 2. id 唯一（含扩展库）
     seen = {}
-    for p in poems:
+    for p in all_poems:
         if p['id'] in seen:
             err('id 重复：%s（%s 与 %s）' % (p['id'], seen[p['id']], p['_path']))
         seen[p['id']] = p['_path']
@@ -1830,18 +1897,24 @@ def main():
                 % (p['title'], vol, stage, VOLUME_HINT[stage]))
 
     # -------------------------------------------------- 8. 公有领域证据（卒年）
-    pd_problems = check_public_domain(poems, datetime.date.today().year)
+    pd_problems = check_public_domain(poems + ext_poems, datetime.date.today().year)
     for m in pd_problems:
         err(m)
     if not pd_problems:
-        print('公有领域证据：%d 篇全部可核验（卒年 + %d 年保护期）' % (len(poems), COPYRIGHT_YEARS))
+        print('公有领域证据：%d 篇全部可核验（卒年 + %d 年保护期，含扩展库）'
+              % (len(all_poems), COPYRIGHT_YEARS))
+
+    # -------------------------------------------------- 2.17 课外名篇（扩展库）
+    ext_problems = validate_extension(ext_poems, all_poems)
+    for m in ext_problems:
+        err(m)
 
     #-------------------------------------------------- 构建产物一致性
     if DATA_JSON.exists():
         built = json.loads(DATA_JSON.read_text(encoding='utf-8'))
-        if built.get('count') != len(poems):
+        if built.get('count') != len(all_poems):
             warn('data/poems.json 记录 %d 篇，当前 poems/ 有 %d 篇，'
-                 '请重跑 python tools/build.py' % (built.get('count'), len(poems)))
+                 '请重跑 python tools/build.py' % (built.get('count'), len(all_poems)))
         else:
             print('data/poems.json 与 poems/ 一致（%d 篇）' % built['count'])
     else:

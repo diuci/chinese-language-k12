@@ -291,7 +291,7 @@ def build_record(md_path, fm, body):
     if '+' in str(src):
         crosscheck = str(src).split('+', 1)[1]
 
-    return {
+    rec = {
         'id': scalar(fm, 'id', required=True, path=str(rel)),
         'title': scalar(fm, 'title', required=True, path=str(rel)),
         'subtitle': scalar(fm, 'subtitle'),
@@ -331,6 +331,12 @@ def build_record(md_path, fm, body):
         'irregular': scalar(fm, 'irregular'),
         '_path': str(rel).replace('\\', '/'),
     }
+    # 阶段 3 扩展库（课外名篇）附加字段：标准 313 篇不写这些键，保持记录与旧校验和稳定
+    for extra_key in ('collection', 'category', 'sourceUrl'):
+        val = scalar(fm, extra_key)
+        if val not in (None, ''):
+            rec[extra_key] = val
+    return rec
 
 
 # ---------------------------------------------------------------- 高考默写范围

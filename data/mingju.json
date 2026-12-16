@@ -106,7 +106,7 @@
     {
       "themeId": "sixiang",
       "theme": "思乡羁旅",
-      "quote": "遥知兄弟登高处，遍插茱萸少一人。",
+      "quote": "独在异乡为异客，每逢佳节倍思亲。",
       "poemId": "jiuyuejiuri",
       "title": "九月九日忆山东兄弟",
       "author": "王维",
@@ -132,7 +132,7 @@
     {
       "themeId": "sixiang",
       "theme": "思乡羁旅",
-      "quote": "山一程，水一程，身向榆关那畔行，夜深千帐灯。",
+      "quote": "风一更，雪一更，聒碎乡心梦不成，故园无此声。",
       "poemId": "changxiangsi",
       "title": "长相思",
       "author": "纳兰性德",
@@ -171,97 +171,6 @@
     {
       "themeId": "sixiang",
       "theme": "思乡羁旅",
-      "quote": "中庭地白树栖鸦，冷露无声湿桂花。",
-      "poemId": "shiyiwangyue",
-      "title": "十五夜望月",
-      "author": "王建",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "六年级下册",
-      "url": "/poems/小学/六年级下册/十五夜望月",
-      "id": "mingju-008"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "春风又绿江南岸，明月何时照我还。",
-      "poemId": "bochuanguazhou",
-      "title": "泊船瓜洲",
-      "author": "王安石",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "六年级下册",
-      "url": "/poems/小学/六年级下册/泊船瓜洲",
-      "id": "mingju-009"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "何当共剪西窗烛，却话巴山夜雨时。",
-      "poemId": "yeyujibei",
-      "title": "夜雨寄北",
-      "author": "李商隐",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级上册",
-      "url": "/poems/初中/七年级上册/夜雨寄北",
-      "id": "mingju-010"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "古道西风瘦马，夕阳西下。",
-      "poemId": "tianjingsha-qiusi",
-      "title": "天净沙",
-      "author": "马致远",
-      "dynasty": "元",
-      "stage": "初中",
-      "volume": "七年级上册",
-      "url": "/poems/初中/七年级上册/天净沙",
-      "id": "mingju-011"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "乡书何处达？归雁洛阳边。",
-      "poemId": "cibeigushanxia",
-      "title": "次北固山下",
-      "author": "王湾",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级上册",
-      "url": "/poems/初中/七年级上册/次北固山下",
-      "id": "mingju-012"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "不知何处吹芦管，一夜征人尽望乡。",
-      "poemId": "yeshangshouxiangchengwendi",
-      "title": "夜上受降城闻笛",
-      "author": "李益",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级上册课外诵读",
-      "url": "/poems/初中/七年级上册课外诵读/夜上受降城闻笛",
-      "id": "mingju-013"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "夜发清溪向三峡，思君不见下渝州。",
-      "poemId": "emeishanyuege",
-      "title": "峨眉山月歌",
-      "author": "李白",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级上册课外诵读",
-      "url": "/poems/初中/七年级上册课外诵读/峨眉山月歌",
-      "id": "mingju-014"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
       "quote": "遥怜故园菊，应傍战场开。",
       "poemId": "xingjunjiuri",
       "title": "行军九日思长安故园",
@@ -270,7 +179,7 @@
       "stage": "初中",
       "volume": "七年级上册课外诵读",
       "url": "/poems/初中/七年级上册课外诵读/行军九日思长安故园",
-      "id": "mingju-015"
+      "id": "mingju-008"
     },
     {
       "themeId": "sixiang",
@@ -283,33 +192,7 @@
       "stage": "初中",
       "volume": "七年级下册课外诵读",
       "url": "/poems/初中/七年级下册课外诵读/春夜洛城闻笛",
-      "id": "mingju-016"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "故园东望路漫漫，双袖龙钟泪不干。",
-      "poemId": "fengrujinshi",
-      "title": "逢入京使",
-      "author": "岑参",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级下册课外诵读",
-      "url": "/poems/初中/七年级下册课外诵读/逢入京使",
-      "id": "mingju-017"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "但愿人长久，千里共婵娟。",
-      "poemId": "shuidiaogetou",
-      "title": "水调歌头",
-      "author": "苏轼",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "九年级上册",
-      "url": "/poems/初中/九年级上册/水调歌头",
-      "id": "mingju-018"
+      "id": "mingju-009"
     },
     {
       "themeId": "sixiang",
@@ -322,20 +205,7 @@
       "stage": "初中",
       "volume": "九年级上册课外诵读",
       "url": "/poems/初中/九年级上册课外诵读/商山早行",
-      "id": "mingju-019"
-    },
-    {
-      "themeId": "sixiang",
-      "theme": "思乡羁旅",
-      "quote": "戍鼓断人行，边秋一雁声。",
-      "poemId": "yueyeyisheidi",
-      "title": "月夜忆舍弟",
-      "author": "杜甫",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "九年级上册课外诵读",
-      "url": "/poems/初中/九年级上册课外诵读/月夜忆舍弟",
-      "id": "mingju-020"
+      "id": "mingju-010"
     },
     {
       "themeId": "sixiang",
@@ -348,58 +218,188 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/十五从军征",
+      "id": "mingju-011"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "渔灯暗，客梦回，一声声滴人心碎。",
+      "poemId": "ext-yuanqu-008",
+      "title": "寿阳曲·潇湘夜雨",
+      "author": "马致远",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/寿阳曲·潇湘夜雨",
+      "id": "mingju-012"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "归雁横秋，倦客思家。",
+      "poemId": "ext-yuanqu-012",
+      "title": "折桂令·九日",
+      "author": "张可久",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/折桂令·九日",
+      "id": "mingju-013"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "长江悲已滞，万里念将归。",
+      "poemId": "ext-tang-024",
+      "title": "山中",
+      "author": "王勃",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/山中",
+      "id": "mingju-014"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "乡泪客中尽，孤帆天际看。",
+      "poemId": "ext-tang-023",
+      "title": "早寒江上有怀",
+      "author": "孟浩然",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/早寒江上有怀",
+      "id": "mingju-015"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "何时倚虚幌，双照泪痕干。",
+      "poemId": "ext-tang-012",
+      "title": "月夜",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/月夜",
+      "id": "mingju-016"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "来日绮窗前，寒梅著花未？",
+      "poemId": "ext-tang-001",
+      "title": "杂诗三首·其二",
+      "author": "王维",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/杂诗三首·其二",
+      "id": "mingju-017"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "岭外音书断，经冬复历春。",
+      "poemId": "ext-tang-021",
+      "title": "渡汉江",
+      "author": "宋之问",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/渡汉江",
+      "id": "mingju-018"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "今春看又过，何日是归年。",
+      "poemId": "ext-tang-011",
+      "title": "绝句二首·其二",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/绝句二首·其二",
+      "id": "mingju-019"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "柴门闻犬吠，风雪夜归人。",
+      "poemId": "ext-tang-054",
+      "title": "逢雪宿芙蓉山主人",
+      "author": "刘长卿",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/逢雪宿芙蓉山主人",
+      "id": "mingju-020"
+    },
+    {
+      "themeId": "sixiang",
+      "theme": "思乡羁旅",
+      "quote": "旅馆寒灯独不眠，客心何事转凄然。",
+      "poemId": "ext-tang-035",
+      "title": "除夜作",
+      "author": "高适",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/除夜作",
       "id": "mingju-021"
     },
     {
       "themeId": "sixiang",
       "theme": "思乡羁旅",
-      "quote": "浊酒一杯家万里，燕然未勒归无计。",
-      "poemId": "yujiaao-qiusi",
-      "title": "渔家傲",
-      "author": "范仲淹",
+      "quote": "何日归家洗客袍？银字笙调，心字香烧。",
+      "poemId": "ext-songci-040",
+      "title": "一剪梅·舟过吴江",
+      "author": "蒋捷",
       "dynasty": "宋",
-      "stage": "初中",
-      "volume": "九年级下册",
-      "url": "/poems/初中/九年级下册/渔家傲",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/一剪梅·舟过吴江",
       "id": "mingju-022"
     },
     {
       "themeId": "sixiang",
       "theme": "思乡羁旅",
-      "quote": "涉江采芙蓉，兰泽多芳草。",
-      "poemId": "shejiang",
-      "title": "涉江采芙蓉",
-      "author": "佚名",
-      "dynasty": "汉",
-      "stage": "高中",
-      "volume": "必修上册",
-      "url": "/poems/高中/必修上册/涉江采芙蓉",
+      "quote": "想佳人、妆楼颙望，误几回、天际识归舟。",
+      "poemId": "ext-songci-003",
+      "title": "八声甘州·对潇潇暮雨洒江天",
+      "author": "柳永",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/八声甘州·对潇潇暮雨洒江天",
       "id": "mingju-023"
     },
     {
       "themeId": "sixiang",
       "theme": "思乡羁旅",
-      "quote": "滟滟随波千万里，何处春江无月明！",
-      "poemId": "chunjianghuayue",
-      "title": "春江花月夜",
-      "author": "张若虚",
-      "dynasty": "唐",
-      "stage": "高中",
-      "volume": "选择性必修上册",
-      "url": "/poems/高中/选择性必修上册/春江花月夜",
+      "quote": "狐死归首丘，故乡安可忘！",
+      "poemId": "ext-hanwei-003",
+      "title": "却东西门行",
+      "author": "曹操",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/却东西门行",
       "id": "mingju-024"
     },
     {
       "themeId": "sixiang",
       "theme": "思乡羁旅",
-      "quote": "夜来幽梦忽还乡，小轩窗，正梳妆。",
-      "poemId": "jiangchengzi-yimao",
-      "title": "江城子",
-      "author": "苏轼",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "选择性必修上册",
-      "url": "/poems/高中/选择性必修上册/江城子",
+      "quote": "阳关万里道，不见一人归。",
+      "poemId": "ext-hanwei-023",
+      "title": "重别周尚书",
+      "author": "庾信",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/重别周尚书",
       "id": "mingju-025"
     },
     {
@@ -418,19 +418,6 @@
     {
       "themeId": "songbie",
       "theme": "送别友情",
-      "quote": "荷尽已无擎雨盖，菊残犹有傲霜枝。",
-      "poemId": "zengliujingwen",
-      "title": "赠刘景文",
-      "author": "苏轼",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "三年级上册",
-      "url": "/poems/小学/三年级上册/赠刘景文",
-      "id": "mingju-027"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
       "quote": "又送王孙去，萋萋满别情。",
       "poemId": "guyuancao",
       "title": "赋得古原草送别",
@@ -439,7 +426,7 @@
       "stage": "小学",
       "volume": "二年级下册",
       "url": "/poems/小学/二年级下册/赋得古原草送别",
-      "id": "mingju-028"
+      "id": "mingju-027"
     },
     {
       "themeId": "songbie",
@@ -452,20 +439,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/黄鹤楼送孟浩然之广陵",
-      "id": "mingju-029"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "待到重阳日，还来就菊花。",
-      "poemId": "guogurenzhuang",
-      "title": "过故人庄",
-      "author": "孟浩然",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "六年级上册",
-      "url": "/poems/小学/六年级上册/过故人庄",
-      "id": "mingju-030"
+      "id": "mingju-028"
     },
     {
       "themeId": "songbie",
@@ -478,7 +452,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/卜算子",
-      "id": "mingju-031"
+      "id": "mingju-029"
     },
     {
       "themeId": "songbie",
@@ -491,7 +465,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/送元二使安西",
-      "id": "mingju-032"
+      "id": "mingju-030"
     },
     {
       "themeId": "songbie",
@@ -504,7 +478,7 @@
       "stage": "小学",
       "volume": "四年级上册",
       "url": "/poems/小学/四年级上册/别董大",
-      "id": "mingju-033"
+      "id": "mingju-031"
     },
     {
       "themeId": "songbie",
@@ -517,7 +491,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/芙蓉楼送辛渐",
-      "id": "mingju-034"
+      "id": "mingju-032"
     },
     {
       "themeId": "songbie",
@@ -530,46 +504,7 @@
       "stage": "初中",
       "volume": "七年级上册",
       "url": "/poems/初中/七年级上册/闻王昌龄左迁龙标遥有此寄",
-      "id": "mingju-035"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "友人惭，下车引之。元方入门不顾。",
-      "poemId": "chentaiqiyuyouqixing",
-      "title": "陈太丘与友期行",
-      "author": "刘义庆",
-      "dynasty": "南朝宋",
-      "stage": "初中",
-      "volume": "七年级上册",
-      "url": "/poems/初中/七年级上册/陈太丘与友期行",
-      "id": "mingju-036"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "峨眉山月半轮秋，影入平羌江水流。",
-      "poemId": "emeishanyuege",
-      "title": "峨眉山月歌",
-      "author": "李白",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级上册课外诵读",
-      "url": "/poems/初中/七年级上册课外诵读/峨眉山月歌",
-      "id": "mingju-037"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "沉舟侧畔千帆过，病树前头万木春。",
-      "poemId": "choulitian",
-      "title": "酬乐天扬州初逢席上见赠",
-      "author": "刘禹锡",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "九年级上册",
-      "url": "/poems/初中/九年级上册/酬乐天扬州初逢席上见赠",
-      "id": "mingju-038"
+      "id": "mingju-033"
     },
     {
       "themeId": "songbie",
@@ -582,7 +517,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/《吕氏春秋》一则",
-      "id": "mingju-039"
+      "id": "mingju-034"
     },
     {
       "themeId": "songbie",
@@ -595,7 +530,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/白雪歌送武判官归京",
-      "id": "mingju-040"
+      "id": "mingju-035"
     },
     {
       "themeId": "songbie",
@@ -608,20 +543,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/送东阳马生序",
-      "id": "mingju-041"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "此物何足贵，但感别经时。",
-      "poemId": "tingzhongyouqishu",
-      "title": "庭中有奇树",
-      "author": "佚名",
-      "dynasty": "汉",
-      "stage": "初中",
-      "volume": "八年级上册课外诵读",
-      "url": "/poems/初中/八年级上册课外诵读/庭中有奇树",
-      "id": "mingju-042"
+      "id": "mingju-036"
     },
     {
       "themeId": "songbie",
@@ -634,33 +556,7 @@
       "stage": "初中",
       "volume": "八年级上册课外诵读",
       "url": "/poems/初中/八年级上册课外诵读/渡荆门送别",
-      "id": "mingju-043"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "风声一何盛，松枝一何劲！",
-      "poemId": "zengcongdi",
-      "title": "赠从弟",
-      "author": "刘桢",
-      "dynasty": "汉",
-      "stage": "初中",
-      "volume": "八年级上册课外诵读",
-      "url": "/poems/初中/八年级上册课外诵读/赠从弟",
-      "id": "mingju-044"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "八月湖水平，涵虚混太清。",
-      "poemId": "wangdongtinghuzengzhangchengxiang",
-      "title": "望洞庭湖赠张丞相",
-      "author": "孟浩然",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "八年级下册课外诵读",
-      "url": "/poems/初中/八年级下册课外诵读/望洞庭湖赠张丞相",
-      "id": "mingju-045"
+      "id": "mingju-037"
     },
     {
       "themeId": "songbie",
@@ -673,7 +569,7 @@
       "stage": "初中",
       "volume": "八年级下册课外诵读",
       "url": "/poems/初中/八年级下册课外诵读/送友人",
-      "id": "mingju-046"
+      "id": "mingju-038"
     },
     {
       "themeId": "songbie",
@@ -686,33 +582,7 @@
       "stage": "初中",
       "volume": "八年级下册课外诵读",
       "url": "/poems/初中/八年级下册课外诵读/送杜少府之任蜀州",
-      "id": "mingju-047"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "柔情似水，佳期如梦，忍顾鹊桥归路！",
-      "poemId": "qiqiaoxian",
-      "title": "鹊桥仙",
-      "author": "秦观",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "必修上册",
-      "url": "/poems/高中/必修上册/鹊桥仙",
-      "id": "mingju-048"
-    },
-    {
-      "themeId": "songbie",
-      "theme": "送别友情",
-      "quote": "舍南舍北皆春水，但见群鸥日日来。",
-      "poemId": "kezhi",
-      "title": "客至",
-      "author": "杜甫",
-      "dynasty": "唐",
-      "stage": "高中",
-      "volume": "选择性必修下册",
-      "url": "/poems/高中/选择性必修下册/客至",
-      "id": "mingju-049"
+      "id": "mingju-039"
     },
     {
       "themeId": "songbie",
@@ -725,46 +595,137 @@
       "stage": "高中",
       "volume": "选择性必修下册",
       "url": "/poems/高中/选择性必修下册/长亭送别",
-      "id": "mingju-050"
+      "id": "mingju-040"
     },
     {
-      "themeId": "shanshui",
-      "theme": "山水写景",
-      "quote": "只在此山中，云深不知处。",
-      "poemId": "xunyinzhe",
-      "title": "寻隐者不遇",
-      "author": "贾岛",
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "自送别，心难舍，一点相思几时绝？",
+      "poemId": "ext-yuanqu-001",
+      "title": "四块玉·别情",
+      "author": "关汉卿",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/四块玉·别情",
+      "id": "mingju-041"
+    },
+    {
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "昔时人已没，今日水犹寒。",
+      "poemId": "ext-tang-017",
+      "title": "于易水送人",
+      "author": "骆宾王",
       "dynasty": "唐",
-      "stage": "小学",
-      "volume": "一年级下册",
-      "url": "/poems/小学/一年级下册/寻隐者不遇",
-      "id": "mingju-051"
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/于易水送人",
+      "id": "mingju-042"
     },
     {
-      "themeId": "shanshui",
-      "theme": "山水写景",
-      "quote": "远上寒山石径斜，白云生处有人家。",
-      "poemId": "shanxing",
-      "title": "山行",
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "蜡烛有心还惜别，替人垂泪到天明。",
+      "poemId": "ext-tang-065",
+      "title": "赠别二首·其二",
       "author": "杜牧",
       "dynasty": "唐",
-      "stage": "小学",
-      "volume": "三年级上册",
-      "url": "/poems/小学/三年级上册/山行",
-      "id": "mingju-052"
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/赠别二首·其二",
+      "id": "mingju-043"
     },
     {
-      "themeId": "shanshui",
-      "theme": "山水写景",
-      "quote": "朝辞白帝彩云间，千里江陵一日还。",
-      "poemId": "zaofabaidicheng",
-      "title": "早发白帝城",
-      "author": "李白",
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "但去莫复问，白云无尽时。",
+      "poemId": "ext-tang-002",
+      "title": "送别",
+      "author": "王维",
       "dynasty": "唐",
-      "stage": "小学",
-      "volume": "三年级上册",
-      "url": "/poems/小学/三年级上册/早发白帝城",
-      "id": "mingju-053"
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/送别",
+      "id": "mingju-044"
+    },
+    {
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "鸿雁不堪愁里听，云山况是客中过。",
+      "poemId": "ext-tang-030",
+      "title": "送魏万之京",
+      "author": "李颀",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/送魏万之京",
+      "id": "mingju-045"
+    },
+    {
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "直须看尽洛城花，始共春风容易别。",
+      "poemId": "ext-songci-009",
+      "title": "玉楼春·尊前拟把归期说",
+      "author": "欧阳修",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/玉楼春·尊前拟把归期说",
+      "id": "mingju-046"
+    },
+    {
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "故人早晚上高台，赠我江南春色一枝梅。",
+      "poemId": "ext-songci-048",
+      "title": "虞美人·寄公度",
+      "author": "舒亶",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/虞美人·寄公度",
+      "id": "mingju-047"
+    },
+    {
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "多情自古伤离别，更那堪，冷落清秋节！",
+      "poemId": "ext-songci-001",
+      "title": "雨霖铃·寒蝉凄切",
+      "author": "柳永",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/雨霖铃·寒蝉凄切",
+      "id": "mingju-048"
+    },
+    {
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "浮天水送无穷树，带雨云埋一半山。",
+      "poemId": "ext-songci-030",
+      "title": "鹧鸪天·送人",
+      "author": "辛弃疾",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/鹧鸪天·送人",
+      "id": "mingju-049"
+    },
+    {
+      "themeId": "songbie",
+      "theme": "送别友情",
+      "quote": "目送归鸿，手挥五弦。",
+      "poemId": "ext-hanwei-010",
+      "title": "赠秀才入军·其十四",
+      "author": "嵇康",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/赠秀才入军·其十四",
+      "id": "mingju-050"
     },
     {
       "themeId": "shanshui",
@@ -777,7 +738,7 @@
       "stage": "小学",
       "volume": "三年级上册",
       "url": "/poems/小学/三年级上册/望天门山",
-      "id": "mingju-054"
+      "id": "mingju-051"
     },
     {
       "themeId": "shanshui",
@@ -790,7 +751,7 @@
       "stage": "小学",
       "volume": "三年级上册",
       "url": "/poems/小学/三年级上册/望洞庭",
-      "id": "mingju-055"
+      "id": "mingju-052"
     },
     {
       "themeId": "shanshui",
@@ -803,20 +764,7 @@
       "stage": "小学",
       "volume": "三年级上册",
       "url": "/poems/小学/三年级上册/饮湖上初晴后雨",
-      "id": "mingju-056"
-    },
-    {
-      "themeId": "shanshui",
-      "theme": "山水写景",
-      "quote": "江南好，风景旧曾谙。",
-      "poemId": "yijiangnan",
-      "title": "忆江南",
-      "author": "白居易",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "三年级下册",
-      "url": "/poems/小学/三年级下册/忆江南",
-      "id": "mingju-057"
+      "id": "mingju-053"
     },
     {
       "themeId": "shanshui",
@@ -829,7 +777,7 @@
       "stage": "小学",
       "volume": "二年级上册",
       "url": "/poems/小学/二年级上册/江雪",
-      "id": "mingju-058"
+      "id": "mingju-054"
     },
     {
       "themeId": "shanshui",
@@ -842,7 +790,7 @@
       "stage": "小学",
       "volume": "五年级上册",
       "url": "/poems/小学/五年级上册/山居秋暝",
-      "id": "mingju-059"
+      "id": "mingju-055"
     },
     {
       "themeId": "shanshui",
@@ -855,7 +803,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/鸟鸣涧",
-      "id": "mingju-060"
+      "id": "mingju-056"
     },
     {
       "themeId": "shanshui",
@@ -868,7 +816,7 @@
       "stage": "小学",
       "volume": "六年级上册",
       "url": "/poems/小学/六年级上册/六月二十七日望湖楼醉书",
-      "id": "mingju-061"
+      "id": "mingju-057"
     },
     {
       "themeId": "shanshui",
@@ -881,20 +829,7 @@
       "stage": "小学",
       "volume": "六年级上册",
       "url": "/poems/小学/六年级上册/江南春",
-      "id": "mingju-062"
-    },
-    {
-      "themeId": "shanshui",
-      "theme": "山水写景",
-      "quote": "野径云俱黑，江船火独明。",
-      "poemId": "chunyexiyu",
-      "title": "春夜喜雨",
-      "author": "杜甫",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "六年级下册",
-      "url": "/poems/小学/六年级下册/春夜喜雨",
-      "id": "mingju-063"
+      "id": "mingju-058"
     },
     {
       "themeId": "shanshui",
@@ -907,12 +842,12 @@
       "stage": "小学",
       "volume": "四年级上册",
       "url": "/poems/小学/四年级上册/鹿柴",
-      "id": "mingju-064"
+      "id": "mingju-059"
     },
     {
       "themeId": "shanshui",
       "theme": "山水写景",
-      "quote": "会当凌绝顶，一览众山小。",
+      "quote": "荡胸生曾云，决眦入归鸟。",
       "poemId": "wangyue",
       "title": "望岳",
       "author": "杜甫",
@@ -920,7 +855,7 @@
       "stage": "初中",
       "volume": "七年级下册",
       "url": "/poems/初中/七年级下册/望岳",
-      "id": "mingju-065"
+      "id": "mingju-060"
     },
     {
       "themeId": "shanshui",
@@ -933,7 +868,7 @@
       "stage": "初中",
       "volume": "九年级上册",
       "url": "/poems/初中/九年级上册/湖心亭看雪",
-      "id": "mingju-066"
+      "id": "mingju-061"
     },
     {
       "themeId": "shanshui",
@@ -946,7 +881,7 @@
       "stage": "初中",
       "volume": "九年级上册",
       "url": "/poems/初中/九年级上册/醉翁亭记",
-      "id": "mingju-067"
+      "id": "mingju-062"
     },
     {
       "themeId": "shanshui",
@@ -959,7 +894,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/三峡",
-      "id": "mingju-068"
+      "id": "mingju-063"
     },
     {
       "themeId": "shanshui",
@@ -972,7 +907,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/钱塘湖春行",
-      "id": "mingju-069"
+      "id": "mingju-064"
     },
     {
       "themeId": "shanshui",
@@ -985,25 +920,12 @@
       "stage": "初中",
       "volume": "八年级上册课外诵读",
       "url": "/poems/初中/八年级上册课外诵读/渡荆门送别",
-      "id": "mingju-070"
+      "id": "mingju-065"
     },
     {
       "themeId": "shanshui",
       "theme": "山水写景",
-      "quote": "隔篁竹，闻水声，如鸣珮环，心乐之。",
-      "poemId": "xiaoshitan",
-      "title": "小石潭记",
-      "author": "柳宗元",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "八年级下册",
-      "url": "/poems/初中/八年级下册/小石潭记",
-      "id": "mingju-071"
-    },
-    {
-      "themeId": "shanshui",
-      "theme": "山水写景",
-      "quote": "气蒸云梦泽，波撼岳阳城。",
+      "quote": "八月湖水平，涵虚混太清。",
       "poemId": "wangdongtinghuzengzhangchengxiang",
       "title": "望洞庭湖赠张丞相",
       "author": "孟浩然",
@@ -1011,7 +933,7 @@
       "stage": "初中",
       "volume": "八年级下册课外诵读",
       "url": "/poems/初中/八年级下册课外诵读/望洞庭湖赠张丞相",
-      "id": "mingju-072"
+      "id": "mingju-066"
     },
     {
       "themeId": "shanshui",
@@ -1024,32 +946,110 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/登泰山记",
+      "id": "mingju-067"
+    },
+    {
+      "themeId": "shanshui",
+      "theme": "山水写景",
+      "quote": "长江万里白如练，淮山数点青如淀。",
+      "poemId": "ext-yuanqu-015",
+      "title": "塞鸿秋·浔阳即景",
+      "author": "周德清",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/塞鸿秋·浔阳即景",
+      "id": "mingju-068"
+    },
+    {
+      "themeId": "shanshui",
+      "theme": "山水写景",
+      "quote": "一声画角谯门，半庭新月黄昏，雪里山前水滨。",
+      "poemId": "ext-yuanqu-004",
+      "title": "天净沙·冬",
+      "author": "白朴",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/天净沙·冬",
+      "id": "mingju-069"
+    },
+    {
+      "themeId": "shanshui",
+      "theme": "山水写景",
+      "quote": "夜静云帆月影低，载我在潇湘画里。",
+      "poemId": "ext-yuanqu-016",
+      "title": "沉醉东风·秋景",
+      "author": "卢挚",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/沉醉东风·秋景",
+      "id": "mingju-070"
+    },
+    {
+      "themeId": "shanshui",
+      "theme": "山水写景",
+      "quote": "山中习静观朝槿，松下清斋折露葵。",
+      "poemId": "ext-tang-005",
+      "title": "积雨辋川庄作",
+      "author": "王维",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/积雨辋川庄作",
+      "id": "mingju-071"
+    },
+    {
+      "themeId": "shanshui",
+      "theme": "山水写景",
+      "quote": "日暮苍山远，天寒白屋贫。",
+      "poemId": "ext-tang-054",
+      "title": "逢雪宿芙蓉山主人",
+      "author": "刘长卿",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/逢雪宿芙蓉山主人",
+      "id": "mingju-072"
+    },
+    {
+      "themeId": "shanshui",
+      "theme": "山水写景",
+      "quote": "满载一船秋色，平铺十里湖光。",
+      "poemId": "ext-songci-033",
+      "title": "西江月·阻风山峰下",
+      "author": "张孝祥",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/西江月·阻风山峰下",
       "id": "mingju-073"
     },
     {
       "themeId": "shanshui",
       "theme": "山水写景",
-      "quote": "夏宜急雨，有瀑布声；冬宜密雪，有碎玉声。",
-      "poemId": "huanggangzhulouji",
-      "title": "黄冈竹楼记",
-      "author": "王禹偁",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "选修（2026起默写）",
-      "url": "/poems/高中/选修（2026起默写）/黄冈竹楼记",
+      "quote": "鸟向檐上飞，云从窗里出。",
+      "poemId": "ext-hanwei-024",
+      "title": "山中杂诗",
+      "author": "吴均",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/山中杂诗",
       "id": "mingju-074"
     },
     {
       "themeId": "shanshui",
       "theme": "山水写景",
-      "quote": "落木千山天远大，澄江一道月分明。",
-      "poemId": "dengkuai-ge",
-      "title": "登快阁",
-      "author": "黄庭坚",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "选择性必修下册",
-      "url": "/poems/高中/选择性必修下册/登快阁",
+      "quote": "昏旦变气候，山水含清晖。",
+      "poemId": "ext-hanwei-016",
+      "title": "石壁精舍还湖中作",
+      "author": "谢灵运",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/石壁精舍还湖中作",
       "id": "mingju-075"
     },
     {
@@ -1081,32 +1081,6 @@
     {
       "themeId": "tianyuan",
       "theme": "田园闲适",
-      "quote": "乱入池中看不见，闻歌始觉有人来。",
-      "poemId": "cailianqu",
-      "title": "采莲曲",
-      "author": "王昌龄",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "三年级上册",
-      "url": "/poems/小学/三年级上册/采莲曲",
-      "id": "mingju-078"
-    },
-    {
-      "themeId": "tianyuan",
-      "theme": "田园闲适",
-      "quote": "梅子黄时日日晴，小溪泛尽却山行。",
-      "poemId": "sanqudaozhong",
-      "title": "三衢道中",
-      "author": "曾几",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "三年级下册",
-      "url": "/poems/小学/三年级下册/三衢道中",
-      "id": "mingju-079"
-    },
-    {
-      "themeId": "tianyuan",
-      "theme": "田园闲适",
       "quote": "四海无闲田，农夫犹饿死。",
       "poemId": "minnong1",
       "title": "悯农其一",
@@ -1115,7 +1089,7 @@
       "stage": "小学",
       "volume": "二年级下册",
       "url": "/poems/小学/二年级下册/悯农其一",
-      "id": "mingju-080"
+      "id": "mingju-078"
     },
     {
       "themeId": "tianyuan",
@@ -1128,7 +1102,7 @@
       "stage": "小学",
       "volume": "五年级上册",
       "url": "/poems/小学/五年级上册/山居秋暝",
-      "id": "mingju-081"
+      "id": "mingju-079"
     },
     {
       "themeId": "tianyuan",
@@ -1141,7 +1115,7 @@
       "stage": "小学",
       "volume": "五年级上册",
       "url": "/poems/小学/五年级上册/渔歌子",
-      "id": "mingju-082"
+      "id": "mingju-080"
     },
     {
       "themeId": "tianyuan",
@@ -1154,7 +1128,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/乡村四月",
-      "id": "mingju-083"
+      "id": "mingju-081"
     },
     {
       "themeId": "tianyuan",
@@ -1167,7 +1141,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/四时田园杂兴",
-      "id": "mingju-084"
+      "id": "mingju-082"
     },
     {
       "themeId": "tianyuan",
@@ -1180,7 +1154,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/村晚",
-      "id": "mingju-085"
+      "id": "mingju-083"
     },
     {
       "themeId": "tianyuan",
@@ -1193,7 +1167,7 @@
       "stage": "小学",
       "volume": "六年级上册",
       "url": "/poems/小学/六年级上册/书湖阴先生壁",
-      "id": "mingju-086"
+      "id": "mingju-084"
     },
     {
       "themeId": "tianyuan",
@@ -1206,7 +1180,7 @@
       "stage": "小学",
       "volume": "六年级上册",
       "url": "/poems/小学/六年级上册/西江月",
-      "id": "mingju-087"
+      "id": "mingju-085"
     },
     {
       "themeId": "tianyuan",
@@ -1219,7 +1193,7 @@
       "stage": "小学",
       "volume": "六年级上册",
       "url": "/poems/小学/六年级上册/过故人庄",
-      "id": "mingju-088"
+      "id": "mingju-086"
     },
     {
       "themeId": "tianyuan",
@@ -1232,7 +1206,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/四时田园杂兴",
-      "id": "mingju-089"
+      "id": "mingju-087"
     },
     {
       "themeId": "tianyuan",
@@ -1245,7 +1219,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/清平乐",
-      "id": "mingju-090"
+      "id": "mingju-088"
     },
     {
       "themeId": "tianyuan",
@@ -1258,46 +1232,7 @@
       "stage": "初中",
       "volume": "七年级下册",
       "url": "/poems/初中/七年级下册/游山西村",
-      "id": "mingju-091"
-    },
-    {
-      "themeId": "tianyuan",
-      "theme": "田园闲适",
-      "quote": "有约不来过夜半，闲敲棋子落灯花。",
-      "poemId": "yueke",
-      "title": "约客",
-      "author": "赵师秀",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "七年级下册课外诵读",
-      "url": "/poems/初中/七年级下册课外诵读/约客",
-      "id": "mingju-092"
-    },
-    {
-      "themeId": "tianyuan",
-      "theme": "田园闲适",
-      "quote": "何夜无月？何处无竹柏？但少闲人如吾两人者耳。",
-      "poemId": "jichengtiansi",
-      "title": "记承天寺夜游",
-      "author": "苏轼",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "八年级上册",
-      "url": "/poems/初中/八年级上册/记承天寺夜游",
-      "id": "mingju-093"
-    },
-    {
-      "themeId": "tianyuan",
-      "theme": "田园闲适",
-      "quote": "采菊东篱下，悠然见南山。",
-      "poemId": "yinjiujiusan",
-      "title": "饮酒",
-      "author": "陶潜",
-      "dynasty": "晋",
-      "stage": "初中",
-      "volume": "八年级上册",
-      "url": "/poems/初中/八年级上册/饮酒",
-      "id": "mingju-094"
+      "id": "mingju-089"
     },
     {
       "themeId": "tianyuan",
@@ -1310,7 +1245,7 @@
       "stage": "初中",
       "volume": "八年级上册课外诵读",
       "url": "/poems/初中/八年级上册课外诵读/野望",
-      "id": "mingju-095"
+      "id": "mingju-090"
     },
     {
       "themeId": "tianyuan",
@@ -1323,7 +1258,7 @@
       "stage": "初中",
       "volume": "八年级下册",
       "url": "/poems/初中/八年级下册/桃花源记",
-      "id": "mingju-096"
+      "id": "mingju-091"
     },
     {
       "themeId": "tianyuan",
@@ -1336,7 +1271,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/归园田居",
-      "id": "mingju-097"
+      "id": "mingju-092"
     },
     {
       "themeId": "tianyuan",
@@ -1349,20 +1284,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/插秧歌",
-      "id": "mingju-098"
-    },
-    {
-      "themeId": "tianyuan",
-      "theme": "田园闲适",
-      "quote": "花径不曾缘客扫，蓬门今始为君开。",
-      "poemId": "kezhi",
-      "title": "客至",
-      "author": "杜甫",
-      "dynasty": "唐",
-      "stage": "高中",
-      "volume": "选择性必修下册",
-      "url": "/poems/高中/选择性必修下册/客至",
-      "id": "mingju-099"
+      "id": "mingju-093"
     },
     {
       "themeId": "tianyuan",
@@ -1375,46 +1297,85 @@
       "stage": "高中",
       "volume": "选择性必修下册",
       "url": "/poems/高中/选择性必修下册/归去来兮辞",
-      "id": "mingju-100"
+      "id": "mingju-094"
     },
     {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "过江千尺浪，入竹万竿斜。",
-      "poemId": "feng",
-      "title": "风",
-      "author": "李峤",
+      "themeId": "tianyuan",
+      "theme": "田园闲适",
+      "quote": "始怜幽竹山窗下，不改清阴待我归。",
+      "poemId": "ext-tang-052",
+      "title": "暮春归故山草堂",
+      "author": "钱起",
       "dynasty": "唐",
-      "stage": "小学",
-      "volume": "一年级上册",
-      "url": "/poems/小学/一年级上册/风",
-      "id": "mingju-101"
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/暮春归故山草堂",
+      "id": "mingju-095"
     },
     {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "小荷才露尖尖角，早有蜻蜓立上头。",
-      "poemId": "xiaochi",
-      "title": "小池",
-      "author": "杨万里",
+      "themeId": "tianyuan",
+      "theme": "田园闲适",
+      "quote": "花落家童未扫，莺啼山客犹眠。",
+      "poemId": "ext-tang-003",
+      "title": "田园乐七首·其六",
+      "author": "王维",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/田园乐七首·其六",
+      "id": "mingju-096"
+    },
+    {
+      "themeId": "tianyuan",
+      "theme": "田园闲适",
+      "quote": "鹅湖山下稻粱肥，豚栅鸡栖半掩扉。",
+      "poemId": "ext-tang-047",
+      "title": "社日",
+      "author": "王驾",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/社日",
+      "id": "mingju-097"
+    },
+    {
+      "themeId": "tianyuan",
+      "theme": "田园闲适",
+      "quote": "漠漠水田飞白鹭，阴阴夏木啭黄鹂。",
+      "poemId": "ext-tang-005",
+      "title": "积雨辋川庄作",
+      "author": "王维",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/积雨辋川庄作",
+      "id": "mingju-098"
+    },
+    {
+      "themeId": "tianyuan",
+      "theme": "田园闲适",
+      "quote": "巧笑东邻女伴，采桑径里逢迎。",
+      "poemId": "ext-songci-005",
+      "title": "破阵子·燕子来时新社",
+      "author": "晏殊",
       "dynasty": "宋",
-      "stage": "小学",
-      "volume": "一年级下册",
-      "url": "/poems/小学/一年级下册/小池",
-      "id": "mingju-102"
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/破阵子·燕子来时新社",
+      "id": "mingju-099"
     },
     {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "头上红冠不用裁，满身雪白走将来。",
-      "poemId": "huaji",
-      "title": "画鸡",
-      "author": "唐寅",
-      "dynasty": "明",
-      "stage": "小学",
-      "volume": "一年级下册",
-      "url": "/poems/小学/一年级下册/画鸡",
-      "id": "mingju-103"
+      "themeId": "tianyuan",
+      "theme": "田园闲适",
+      "quote": "种豆南山下，草盛豆苗稀。",
+      "poemId": "ext-hanwei-014",
+      "title": "归园田居·其三",
+      "author": "陶渊明",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/归园田居·其三",
+      "id": "mingju-100"
     },
     {
       "themeId": "yongwu",
@@ -1427,20 +1388,7 @@
       "stage": "小学",
       "volume": "二年级上册",
       "url": "/poems/小学/二年级上册/梅花",
-      "id": "mingju-104"
-    },
-    {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "毕竟西湖六月中，风光不与四时同。",
-      "poemId": "jingcisi",
-      "title": "晓出净慈寺送林子方",
-      "author": "杨万里",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "二年级下册",
-      "url": "/poems/小学/二年级下册/晓出净慈寺送林子方",
-      "id": "mingju-105"
+      "id": "mingju-101"
     },
     {
       "themeId": "yongwu",
@@ -1453,7 +1401,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/石灰吟",
-      "id": "mingju-106"
+      "id": "mingju-102"
     },
     {
       "themeId": "yongwu",
@@ -1466,7 +1414,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/竹石",
-      "id": "mingju-107"
+      "id": "mingju-103"
     },
     {
       "themeId": "yongwu",
@@ -1479,7 +1427,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/马诗",
-      "id": "mingju-108"
+      "id": "mingju-104"
     },
     {
       "themeId": "yongwu",
@@ -1492,7 +1440,7 @@
       "stage": "小学",
       "volume": "四年级上册",
       "url": "/poems/小学/四年级上册/雪梅",
-      "id": "mingju-109"
+      "id": "mingju-105"
     },
     {
       "themeId": "yongwu",
@@ -1505,7 +1453,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/墨梅",
-      "id": "mingju-110"
+      "id": "mingju-106"
     },
     {
       "themeId": "yongwu",
@@ -1518,72 +1466,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/芙蓉楼送辛渐",
-      "id": "mingju-111"
-    },
-    {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "不论平地与山尖，无限风光尽被占。",
-      "poemId": "feng-mi",
-      "title": "蜂",
-      "author": "罗隐",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "四年级下册",
-      "url": "/poems/小学/四年级下册/蜂",
-      "id": "mingju-112"
-    },
-    {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "兄女曰：“未若柳絮因风起。”",
-      "poemId": "yongxue",
-      "title": "咏雪",
-      "author": "刘义庆",
-      "dynasty": "南朝宋",
-      "stage": "初中",
-      "volume": "七年级上册",
-      "url": "/poems/初中/七年级上册/咏雪",
-      "id": "mingju-113"
-    },
-    {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "秋风萧瑟，洪波涌起。",
-      "poemId": "guancanghai",
-      "title": "观沧海",
-      "author": "曹操",
-      "dynasty": "汉",
-      "stage": "初中",
-      "volume": "七年级上册",
-      "url": "/poems/初中/七年级上册/观沧海",
-      "id": "mingju-114"
-    },
-    {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "终古高云簇此城，秋风吹散马蹄声。",
-      "poemId": "tongguan",
-      "title": "潼关",
-      "author": "谭嗣同",
-      "dynasty": "清",
-      "stage": "初中",
-      "volume": "七年级上册课外诵读",
-      "url": "/poems/初中/七年级上册课外诵读/潼关",
-      "id": "mingju-115"
-    },
-    {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "荡胸生曾云，决眦入归鸟。",
-      "poemId": "wangyue",
-      "title": "望岳",
-      "author": "杜甫",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级下册",
-      "url": "/poems/初中/七年级下册/望岳",
-      "id": "mingju-116"
+      "id": "mingju-107"
     },
     {
       "themeId": "yongwu",
@@ -1596,7 +1479,7 @@
       "stage": "初中",
       "volume": "七年级下册",
       "url": "/poems/初中/七年级下册/爱莲说",
-      "id": "mingju-117"
+      "id": "mingju-108"
     },
     {
       "themeId": "yongwu",
@@ -1609,20 +1492,7 @@
       "stage": "初中",
       "volume": "七年级下册",
       "url": "/poems/初中/七年级下册/陋室铭",
-      "id": "mingju-118"
-    },
-    {
-      "themeId": "yongwu",
-      "theme": "咏物言志",
-      "quote": "梅花南北路，风雨湿征衣。",
-      "poemId": "nananjun",
-      "title": "南安军",
-      "author": "文天祥",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "九年级下册课外诵读",
-      "url": "/poems/初中/九年级下册课外诵读/南安军",
-      "id": "mingju-119"
+      "id": "mingju-109"
     },
     {
       "themeId": "yongwu",
@@ -1635,12 +1505,12 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/与朱元思书",
-      "id": "mingju-120"
+      "id": "mingju-110"
     },
     {
       "themeId": "yongwu",
       "theme": "咏物言志",
-      "quote": "亭亭山上松，瑟瑟谷中风。",
+      "quote": "风声一何盛，松枝一何劲！",
       "poemId": "zengcongdi",
       "title": "赠从弟",
       "author": "刘桢",
@@ -1648,71 +1518,201 @@
       "stage": "初中",
       "volume": "八年级上册课外诵读",
       "url": "/poems/初中/八年级上册课外诵读/赠从弟",
+      "id": "mingju-111"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "西陆蝉声唱，南冠客思深。",
+      "poemId": "ext-tang-018",
+      "title": "在狱咏蝉",
+      "author": "骆宾王",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/在狱咏蝉",
+      "id": "mingju-112"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "时人不识凌云木，直待凌云始道高。",
+      "poemId": "ext-tang-049",
+      "title": "小松",
+      "author": "杜荀鹤",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/小松",
+      "id": "mingju-113"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "兰叶春葳蕤，桂华秋皎洁。",
+      "poemId": "ext-tang-020",
+      "title": "感遇十二首·其一",
+      "author": "张九龄",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/感遇十二首·其一",
+      "id": "mingju-114"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "一树寒梅白玉条，迥临村路傍溪桥。",
+      "poemId": "ext-tang-038",
+      "title": "早梅",
+      "author": "张谓",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/早梅",
+      "id": "mingju-115"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "常恐秋风早，飘零君不知。",
+      "poemId": "ext-tang-026",
+      "title": "曲池荷",
+      "author": "卢照邻",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/曲池荷",
+      "id": "mingju-116"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "君自故乡来，应知故乡事。",
+      "poemId": "ext-tang-001",
+      "title": "杂诗三首·其二",
+      "author": "王维",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/杂诗三首·其二",
+      "id": "mingju-117"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "不是花中偏爱菊，此花开尽更无花。",
+      "poemId": "ext-tang-060",
+      "title": "菊花",
+      "author": "元稹",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/菊花",
+      "id": "mingju-118"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "白首为功名。旧山松竹老，阻归程。",
+      "poemId": "ext-songci-027",
+      "title": "小重山·昨夜寒蛩不住鸣",
+      "author": "岳飞",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/小重山·昨夜寒蛩不住鸣",
+      "id": "mingju-119"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "旧时月色，算几番照我，梅边吹笛。",
+      "poemId": "ext-songci-042",
+      "title": "暗香·旧时月色",
+      "author": "姜夔",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/暗香·旧时月色",
+      "id": "mingju-120"
+    },
+    {
+      "themeId": "yongwu",
+      "theme": "咏物言志",
+      "quote": "客里相逢，篱角黄昏，无言自倚修竹。",
+      "poemId": "ext-songci-043",
+      "title": "疏影·苔枝缀玉",
+      "author": "姜夔",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/疏影·苔枝缀玉",
       "id": "mingju-121"
     },
     {
       "themeId": "yongwu",
       "theme": "咏物言志",
-      "quote": "老骥伏枥，志在千里。",
-      "poemId": "guisuishou",
-      "title": "龟虽寿",
-      "author": "曹操",
-      "dynasty": "汉",
-      "stage": "初中",
-      "volume": "八年级上册课外诵读",
-      "url": "/poems/初中/八年级上册课外诵读/龟虽寿",
+      "quote": "记得去年，探梅时节。老来旧事无人说。",
+      "poemId": "ext-songci-037",
+      "title": "踏莎行·雪似梅花",
+      "author": "吕本中",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/踏莎行·雪似梅花",
       "id": "mingju-122"
     },
     {
       "themeId": "yongwu",
       "theme": "咏物言志",
-      "quote": "已是黄昏独自愁，更着风和雨。",
-      "poemId": "bosuanzi-yongmei",
-      "title": "卜算子",
-      "author": "陆游",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "八年级下册课外诵读",
-      "url": "/poems/初中/八年级下册课外诵读/卜算子·咏梅",
+      "quote": "中庭杂树多，偏为梅咨嗟。",
+      "poemId": "ext-hanwei-020",
+      "title": "梅花落",
+      "author": "鲍照",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/梅花落",
       "id": "mingju-123"
     },
     {
       "themeId": "yongwu",
       "theme": "咏物言志",
-      "quote": "山不厌高，海不厌深。周公吐哺，天下归心。",
-      "poemId": "duange",
-      "title": "短歌行",
-      "author": "曹操",
-      "dynasty": "汉",
-      "stage": "高中",
-      "volume": "必修上册",
-      "url": "/poems/高中/必修上册/短歌行",
+      "quote": "刑天舞干戚，猛志固常在。",
+      "poemId": "ext-hanwei-012",
+      "title": "读山海经十三首·其十",
+      "author": "陶渊明",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/读山海经十三首·其十",
       "id": "mingju-124"
     },
     {
       "themeId": "yongwu",
       "theme": "咏物言志",
-      "quote": "江山之外，第见风帆沙鸟、烟云竹树而已。",
-      "poemId": "huanggangzhulouji",
-      "title": "黄冈竹楼记",
-      "author": "王禹偁",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "选修（2026起默写）",
-      "url": "/poems/高中/选修（2026起默写）/黄冈竹楼记",
+      "quote": "年岁虽少，可师长兮。",
+      "poemId": "ext-shijing-019",
+      "title": "九章·橘颂",
+      "author": "屈原",
+      "dynasty": "先秦",
+      "stage": "课外",
+      "volume": "诗经楚辞",
+      "url": "/poems/课外/诗经楚辞/九章·橘颂",
       "id": "mingju-125"
     },
     {
       "themeId": "jiaoguo",
       "theme": "家国边塞",
-      "quote": "九州生气恃风雷，万马齐喑究可哀。",
-      "poemId": "jihai",
-      "title": "己亥杂诗",
-      "author": "龚自珍",
+      "quote": "山一程，水一程，身向榆关那畔行，夜深千帐灯。",
+      "poemId": "changxiangsi",
+      "title": "长相思",
+      "author": "纳兰性德",
       "dynasty": "清",
       "stage": "小学",
       "volume": "五年级上册",
-      "url": "/poems/小学/五年级上册/己亥杂诗",
+      "url": "/poems/小学/五年级上册/长相思",
       "id": "mingju-126"
     },
     {
@@ -1757,19 +1757,6 @@
     {
       "themeId": "jiaoguo",
       "theme": "家国边塞",
-      "quote": "今我来思，雨雪霏霏。",
-      "poemId": "caiwei",
-      "title": "采薇",
-      "author": "佚名",
-      "dynasty": "先秦",
-      "stage": "小学",
-      "volume": "六年级下册",
-      "url": "/poems/小学/六年级下册/采薇",
-      "id": "mingju-130"
-    },
-    {
-      "themeId": "jiaoguo",
-      "theme": "家国边塞",
       "quote": "醉卧沙场君莫笑，古来征战几人回。",
       "poemId": "liangzhouci-wanghan",
       "title": "凉州词",
@@ -1778,7 +1765,7 @@
       "stage": "小学",
       "volume": "四年级上册",
       "url": "/poems/小学/四年级上册/凉州词",
-      "id": "mingju-131"
+      "id": "mingju-130"
     },
     {
       "themeId": "jiaoguo",
@@ -1791,25 +1778,12 @@
       "stage": "小学",
       "volume": "四年级上册",
       "url": "/poems/小学/四年级上册/出塞",
-      "id": "mingju-132"
+      "id": "mingju-131"
     },
     {
       "themeId": "jiaoguo",
       "theme": "家国边塞",
-      "quote": "月黑雁飞高，单于夜遁逃。",
-      "poemId": "saixiaqu",
-      "title": "塞下曲",
-      "author": "卢纶",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "四年级下册",
-      "url": "/poems/小学/四年级下册/塞下曲",
-      "id": "mingju-133"
-    },
-    {
-      "themeId": "jiaoguo",
-      "theme": "家国边塞",
-      "quote": "回乐烽前沙似雪，受降城外月如霜。",
+      "quote": "不知何处吹芦管，一夜征人尽望乡。",
       "poemId": "yeshangshouxiangchengwendi",
       "title": "夜上受降城闻笛",
       "author": "李益",
@@ -1817,20 +1791,7 @@
       "stage": "初中",
       "volume": "七年级上册课外诵读",
       "url": "/poems/初中/七年级上册课外诵读/夜上受降城闻笛",
-      "id": "mingju-134"
-    },
-    {
-      "themeId": "jiaoguo",
-      "theme": "家国边塞",
-      "quote": "马上相逢无纸笔，凭君传语报平安。",
-      "poemId": "fengrujinshi",
-      "title": "逢入京使",
-      "author": "岑参",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级下册课外诵读",
-      "url": "/poems/初中/七年级下册课外诵读/逢入京使",
-      "id": "mingju-135"
+      "id": "mingju-132"
     },
     {
       "themeId": "jiaoguo",
@@ -1843,7 +1804,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/十五从军征",
-      "id": "mingju-136"
+      "id": "mingju-133"
     },
     {
       "themeId": "jiaoguo",
@@ -1856,7 +1817,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/南乡子",
-      "id": "mingju-137"
+      "id": "mingju-134"
     },
     {
       "themeId": "jiaoguo",
@@ -1869,7 +1830,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/江城子",
-      "id": "mingju-138"
+      "id": "mingju-135"
     },
     {
       "themeId": "jiaoguo",
@@ -1882,33 +1843,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/渔家傲",
-      "id": "mingju-139"
-    },
-    {
-      "themeId": "jiaoguo",
-      "theme": "家国边塞",
-      "quote": "四面歌残终破楚，八年风味徒思浙。",
-      "poemId": "manjianghong-xiaozhujinghua",
-      "title": "满江红",
-      "author": "秋瑾",
-      "dynasty": "清",
-      "stage": "初中",
-      "volume": "九年级下册",
-      "url": "/poems/初中/九年级下册/满江红",
-      "id": "mingju-140"
-    },
-    {
-      "themeId": "jiaoguo",
-      "theme": "家国边塞",
-      "quote": "忽如一夜春风来，千树万树梨花开。",
-      "poemId": "baixuege",
-      "title": "白雪歌送武判官归京",
-      "author": "岑参",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "九年级下册",
-      "url": "/poems/初中/九年级下册/白雪歌送武判官归京",
-      "id": "mingju-141"
+      "id": "mingju-136"
     },
     {
       "themeId": "jiaoguo",
@@ -1921,20 +1856,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/破阵子",
-      "id": "mingju-142"
-    },
-    {
-      "themeId": "jiaoguo",
-      "theme": "家国边塞",
-      "quote": "山河破碎风飘絮，身世浮沉雨打萍。",
-      "poemId": "guolingyang",
-      "title": "过零丁洋",
-      "author": "文天祥",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "九年级下册",
-      "url": "/poems/初中/九年级下册/过零丁洋",
-      "id": "mingju-143"
+      "id": "mingju-137"
     },
     {
       "themeId": "jiaoguo",
@@ -1947,7 +1869,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/使至塞上",
-      "id": "mingju-144"
+      "id": "mingju-138"
     },
     {
       "themeId": "jiaoguo",
@@ -1960,7 +1882,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/春望",
-      "id": "mingju-145"
+      "id": "mingju-139"
     },
     {
       "themeId": "jiaoguo",
@@ -1973,33 +1895,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/雁门太守行",
-      "id": "mingju-146"
-    },
-    {
-      "themeId": "jiaoguo",
-      "theme": "家国边塞",
-      "quote": "人生如梦，一尊还酹江月。",
-      "poemId": "niannujiao-chibi",
-      "title": "念奴娇·赤壁怀古",
-      "author": "苏轼",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "必修上册",
-      "url": "/poems/高中/必修上册/念奴娇·赤壁怀古",
-      "id": "mingju-147"
-    },
-    {
-      "themeId": "jiaoguo",
-      "theme": "家国边塞",
-      "quote": "王于兴师，修我甲兵。与子偕行！",
-      "poemId": "wuyi",
-      "title": "无衣",
-      "author": "佚名",
-      "dynasty": "先秦",
-      "stage": "高中",
-      "volume": "选择性必修上册",
-      "url": "/poems/高中/选择性必修上册/无衣",
-      "id": "mingju-148"
+      "id": "mingju-140"
     },
     {
       "themeId": "jiaoguo",
@@ -2012,7 +1908,7 @@
       "stage": "高中",
       "volume": "选择性必修中册",
       "url": "/poems/高中/选择性必修中册/书愤",
-      "id": "mingju-149"
+      "id": "mingju-141"
     },
     {
       "themeId": "jiaoguo",
@@ -2025,6 +1921,110 @@
       "stage": "高中",
       "volume": "选择性必修中册",
       "url": "/poems/高中/选择性必修中册/燕歌行",
+      "id": "mingju-142"
+    },
+    {
+      "themeId": "jiaoguo",
+      "theme": "家国边塞",
+      "quote": "借问梅花何处落，风吹一夜满关山。",
+      "poemId": "ext-tang-036",
+      "title": "塞上听吹笛",
+      "author": "高适",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/塞上听吹笛",
+      "id": "mingju-143"
+    },
+    {
+      "themeId": "jiaoguo",
+      "theme": "家国边塞",
+      "quote": "饮马渡秋水，水寒风似刀。",
+      "poemId": "ext-tang-032",
+      "title": "塞下曲·饮马渡秋水",
+      "author": "王昌龄",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/塞下曲·饮马渡秋水",
+      "id": "mingju-144"
+    },
+    {
+      "themeId": "jiaoguo",
+      "theme": "家国边塞",
+      "quote": "秋风吹不尽，总是玉关情。",
+      "poemId": "ext-tang-006",
+      "title": "子夜吴歌·秋歌",
+      "author": "李白",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/子夜吴歌·秋歌",
+      "id": "mingju-145"
+    },
+    {
+      "themeId": "jiaoguo",
+      "theme": "家国边塞",
+      "quote": "可怜无定河边骨，犹是春闺梦里人。",
+      "poemId": "ext-tang-070",
+      "title": "陇西行四首·其二",
+      "author": "陈陶",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/陇西行四首·其二",
+      "id": "mingju-146"
+    },
+    {
+      "themeId": "jiaoguo",
+      "theme": "家国边塞",
+      "quote": "壮志饥餐胡虏肉，笑谈渴饮匈奴血。",
+      "poemId": "ext-songci-026",
+      "title": "满江红·怒发冲冠",
+      "author": "岳飞",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/满江红·怒发冲冠",
+      "id": "mingju-147"
+    },
+    {
+      "themeId": "jiaoguo",
+      "theme": "家国边塞",
+      "quote": "关河梦断何处？尘暗旧貂裘。",
+      "poemId": "ext-songci-032",
+      "title": "诉衷情·当年万里觅封侯",
+      "author": "陆游",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/诉衷情·当年万里觅封侯",
+      "id": "mingju-148"
+    },
+    {
+      "themeId": "jiaoguo",
+      "theme": "家国边塞",
+      "quote": "少小去乡邑，扬声沙漠垂。",
+      "poemId": "ext-hanwei-005",
+      "title": "白马篇",
+      "author": "曹植",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/白马篇",
+      "id": "mingju-149"
+    },
+    {
+      "themeId": "jiaoguo",
+      "theme": "家国边塞",
+      "quote": "关东有义士，兴兵讨群凶。",
+      "poemId": "ext-hanwei-001",
+      "title": "蒿里行",
+      "author": "曹操",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/蒿里行",
       "id": "mingju-150"
     },
     {
@@ -2043,7 +2043,7 @@
     {
       "themeId": "zheli",
       "theme": "哲理励志",
-      "quote": "胜日寻芳泗水滨，无边光景一时新。",
+      "quote": "等闲识得东风面，万紫千红总是春。",
       "poemId": "chunri",
       "title": "春日",
       "author": "朱熹",
@@ -2082,32 +2082,6 @@
     {
       "themeId": "zheli",
       "theme": "哲理励志",
-      "quote": "不识庐山真面目，只缘身在此山中。",
-      "poemId": "longpo",
-      "title": "题西林壁",
-      "author": "苏轼",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "四年级上册",
-      "url": "/poems/小学/四年级上册/题西林壁",
-      "id": "mingju-155"
-    },
-    {
-      "themeId": "zheli",
-      "theme": "哲理励志",
-      "quote": "采得百花成蜜后，为谁辛苦为谁甜。",
-      "poemId": "feng-mi",
-      "title": "蜂",
-      "author": "罗隐",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "四年级下册",
-      "url": "/poems/小学/四年级下册/蜂",
-      "id": "mingju-156"
-    },
-    {
-      "themeId": "zheli",
-      "theme": "哲理励志",
       "quote": "逝者如斯夫，不舍昼夜。",
       "poemId": "lunyu12-cz",
       "title": "《论语》十二章",
@@ -2116,7 +2090,7 @@
       "stage": "初中",
       "volume": "七年级上册",
       "url": "/poems/初中/七年级上册/《论语》十二章",
-      "id": "mingju-157"
+      "id": "mingju-155"
     },
     {
       "themeId": "zheli",
@@ -2129,7 +2103,7 @@
       "stage": "初中",
       "volume": "七年级上册",
       "url": "/poems/初中/七年级上册/杞人忧天",
-      "id": "mingju-158"
+      "id": "mingju-156"
     },
     {
       "themeId": "zheli",
@@ -2142,7 +2116,7 @@
       "stage": "初中",
       "volume": "七年级上册",
       "url": "/poems/初中/七年级上册/穿井得一人",
-      "id": "mingju-159"
+      "id": "mingju-157"
     },
     {
       "themeId": "zheli",
@@ -2155,7 +2129,7 @@
       "stage": "初中",
       "volume": "七年级上册",
       "url": "/poems/初中/七年级上册/诫子书",
-      "id": "mingju-160"
+      "id": "mingju-158"
     },
     {
       "themeId": "zheli",
@@ -2168,7 +2142,7 @@
       "stage": "初中",
       "volume": "七年级下册",
       "url": "/poems/初中/七年级下册/卖油翁",
-      "id": "mingju-161"
+      "id": "mingju-159"
     },
     {
       "themeId": "zheli",
@@ -2181,7 +2155,20 @@
       "stage": "初中",
       "volume": "七年级下册",
       "url": "/poems/初中/七年级下册/孙权劝学",
-      "id": "mingju-162"
+      "id": "mingju-160"
+    },
+    {
+      "themeId": "zheli",
+      "theme": "哲理励志",
+      "quote": "商女不知亡国恨，隔江犹唱后庭花。",
+      "poemId": "boqinhuai",
+      "title": "泊秦淮",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "stage": "初中",
+      "volume": "七年级下册",
+      "url": "/poems/初中/七年级下册/泊秦淮",
+      "id": "mingju-161"
     },
     {
       "themeId": "zheli",
@@ -2194,7 +2181,7 @@
       "stage": "初中",
       "volume": "七年级下册",
       "url": "/poems/初中/七年级下册/游山西村",
-      "id": "mingju-163"
+      "id": "mingju-162"
     },
     {
       "themeId": "zheli",
@@ -2207,7 +2194,7 @@
       "stage": "初中",
       "volume": "七年级下册课外诵读",
       "url": "/poems/初中/七年级下册课外诵读/晚春",
-      "id": "mingju-164"
+      "id": "mingju-163"
     },
     {
       "themeId": "zheli",
@@ -2220,7 +2207,7 @@
       "stage": "初中",
       "volume": "七年级下册课外诵读",
       "url": "/poems/初中/七年级下册课外诵读/过松源晨炊漆公店",
-      "id": "mingju-165"
+      "id": "mingju-164"
     },
     {
       "themeId": "zheli",
@@ -2233,12 +2220,12 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/《庄子》一则",
-      "id": "mingju-166"
+      "id": "mingju-165"
     },
     {
       "themeId": "zheli",
       "theme": "哲理励志",
-      "quote": "只见草萧疏，水萦纡。",
+      "quote": "骊山四顾，阿房一炬，当时奢侈今何处？",
       "poemId": "lishanhuaigu",
       "title": "山坡羊",
       "author": "张养浩",
@@ -2246,7 +2233,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/山坡羊·骊山怀古",
-      "id": "mingju-167"
+      "id": "mingju-166"
     },
     {
       "themeId": "zheli",
@@ -2259,7 +2246,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/得道多助，失道寡助",
-      "id": "mingju-168"
+      "id": "mingju-167"
     },
     {
       "themeId": "zheli",
@@ -2272,7 +2259,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/赤壁",
-      "id": "mingju-169"
+      "id": "mingju-168"
     },
     {
       "themeId": "zheli",
@@ -2285,7 +2272,7 @@
       "stage": "初中",
       "volume": "八年级下册",
       "url": "/poems/初中/八年级下册/庄子与惠子游于濠梁之上",
-      "id": "mingju-170"
+      "id": "mingju-169"
     },
     {
       "themeId": "zheli",
@@ -2298,7 +2285,7 @@
       "stage": "初中",
       "volume": "八年级下册",
       "url": "/poems/初中/八年级下册/虽有嘉肴",
-      "id": "mingju-171"
+      "id": "mingju-170"
     },
     {
       "themeId": "zheli",
@@ -2311,7 +2298,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/劝学",
-      "id": "mingju-172"
+      "id": "mingju-171"
     },
     {
       "themeId": "zheli",
@@ -2324,7 +2311,7 @@
       "stage": "高中",
       "volume": "必修下册",
       "url": "/poems/高中/必修下册/庖丁解牛",
-      "id": "mingju-173"
+      "id": "mingju-172"
     },
     {
       "themeId": "zheli",
@@ -2337,7 +2324,7 @@
       "stage": "高中",
       "volume": "选修（2026起默写）",
       "url": "/poems/高中/选修（2026起默写）/逍遥游",
-      "id": "mingju-174"
+      "id": "mingju-173"
     },
     {
       "themeId": "zheli",
@@ -2350,20 +2337,20 @@
       "stage": "高中",
       "volume": "选择性必修上册",
       "url": "/poems/高中/选择性必修上册/《论语》十二章",
-      "id": "mingju-175"
+      "id": "mingju-174"
     },
     {
-      "themeId": "siji",
-      "theme": "四季时令",
-      "quote": "泉眼无声惜细流，树阴照水爱晴柔。",
-      "poemId": "xiaochi",
-      "title": "小池",
-      "author": "杨万里",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "一年级下册",
-      "url": "/poems/小学/一年级下册/小池",
-      "id": "mingju-176"
+      "themeId": "zheli",
+      "theme": "哲理励志",
+      "quote": "及时当勉励，岁月不待人。",
+      "poemId": "ext-hanwei-011",
+      "title": "杂诗十二首·其一",
+      "author": "陶渊明",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/杂诗十二首·其一",
+      "id": "mingju-175"
     },
     {
       "themeId": "siji",
@@ -2376,33 +2363,7 @@
       "stage": "小学",
       "volume": "一年级下册",
       "url": "/poems/小学/一年级下册/春晓",
-      "id": "mingju-177"
-    },
-    {
-      "themeId": "siji",
-      "theme": "四季时令",
-      "quote": "知有儿童挑促织，夜深篱落一灯明。",
-      "poemId": "yeshusuojian",
-      "title": "夜书所见",
-      "author": "叶绍翁",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "三年级上册",
-      "url": "/poems/小学/三年级上册/夜书所见",
-      "id": "mingju-178"
-    },
-    {
-      "themeId": "siji",
-      "theme": "四季时令",
-      "quote": "停车坐爱枫林晚，霜叶红于二月花。",
-      "poemId": "shanxing",
-      "title": "山行",
-      "author": "杜牧",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "三年级上册",
-      "url": "/poems/小学/三年级上册/山行",
-      "id": "mingju-179"
+      "id": "mingju-176"
     },
     {
       "themeId": "siji",
@@ -2415,7 +2376,7 @@
       "stage": "小学",
       "volume": "三年级下册",
       "url": "/poems/小学/三年级下册/元日",
-      "id": "mingju-180"
+      "id": "mingju-177"
     },
     {
       "themeId": "siji",
@@ -2428,7 +2389,7 @@
       "stage": "小学",
       "volume": "三年级下册",
       "url": "/poems/小学/三年级下册/大林寺桃花",
-      "id": "mingju-181"
+      "id": "mingju-178"
     },
     {
       "themeId": "siji",
@@ -2441,7 +2402,7 @@
       "stage": "小学",
       "volume": "三年级下册",
       "url": "/poems/小学/三年级下册/忆江南",
-      "id": "mingju-182"
+      "id": "mingju-179"
     },
     {
       "themeId": "siji",
@@ -2454,20 +2415,7 @@
       "stage": "小学",
       "volume": "三年级下册",
       "url": "/poems/小学/三年级下册/惠崇春江晚景",
-      "id": "mingju-183"
-    },
-    {
-      "themeId": "siji",
-      "theme": "四季时令",
-      "quote": "借问酒家何处有？牧童遥指杏花村。",
-      "poemId": "qingming",
-      "title": "清明",
-      "author": "杜牧",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "三年级下册",
-      "url": "/poems/小学/三年级下册/清明",
-      "id": "mingju-184"
+      "id": "mingju-180"
     },
     {
       "themeId": "siji",
@@ -2480,7 +2428,7 @@
       "stage": "小学",
       "volume": "三年级下册",
       "url": "/poems/小学/三年级下册/绝句",
-      "id": "mingju-185"
+      "id": "mingju-181"
     },
     {
       "themeId": "siji",
@@ -2493,7 +2441,7 @@
       "stage": "小学",
       "volume": "二年级上册",
       "url": "/poems/小学/二年级上册/梅花",
-      "id": "mingju-186"
+      "id": "mingju-182"
     },
     {
       "themeId": "siji",
@@ -2506,7 +2454,7 @@
       "stage": "小学",
       "volume": "二年级上册",
       "url": "/poems/小学/二年级上册/江雪",
-      "id": "mingju-187"
+      "id": "mingju-183"
     },
     {
       "themeId": "siji",
@@ -2519,33 +2467,7 @@
       "stage": "小学",
       "volume": "二年级下册",
       "url": "/poems/小学/二年级下册/咏柳",
-      "id": "mingju-188"
-    },
-    {
-      "themeId": "siji",
-      "theme": "四季时令",
-      "quote": "接天莲叶无穷碧，映日荷花别样红。",
-      "poemId": "jingcisi",
-      "title": "晓出净慈寺送林子方",
-      "author": "杨万里",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "二年级下册",
-      "url": "/poems/小学/二年级下册/晓出净慈寺送林子方",
-      "id": "mingju-189"
-    },
-    {
-      "themeId": "siji",
-      "theme": "四季时令",
-      "quote": "草长莺飞二月天，拂堤杨柳醉春烟。",
-      "poemId": "cunju",
-      "title": "村居",
-      "author": "高鼎",
-      "dynasty": "清",
-      "stage": "小学",
-      "volume": "二年级下册",
-      "url": "/poems/小学/二年级下册/村居",
-      "id": "mingju-190"
+      "id": "mingju-184"
     },
     {
       "themeId": "siji",
@@ -2558,33 +2480,20 @@
       "stage": "小学",
       "volume": "二年级下册",
       "url": "/poems/小学/二年级下册/绝句",
-      "id": "mingju-191"
+      "id": "mingju-185"
     },
     {
       "themeId": "siji",
       "theme": "四季时令",
-      "quote": "家家乞巧望秋月，穿尽红丝几万条。",
-      "poemId": "qiqiao",
-      "title": "乞巧",
-      "author": "林杰",
+      "quote": "今夜月明人尽望，不知秋思落谁家。",
+      "poemId": "shiyiwangyue",
+      "title": "十五夜望月",
+      "author": "王建",
       "dynasty": "唐",
       "stage": "小学",
-      "volume": "五年级上册",
-      "url": "/poems/小学/五年级上册/乞巧",
-      "id": "mingju-192"
-    },
-    {
-      "themeId": "siji",
-      "theme": "四季时令",
-      "quote": "等闲识得东风面，万紫千红总是春。",
-      "poemId": "chunri",
-      "title": "春日",
-      "author": "朱熹",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "六年级上册",
-      "url": "/poems/小学/六年级上册/春日",
-      "id": "mingju-193"
+      "volume": "六年级下册",
+      "url": "/poems/小学/六年级下册/十五夜望月",
+      "id": "mingju-186"
     },
     {
       "themeId": "siji",
@@ -2597,7 +2506,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/寒食",
-      "id": "mingju-194"
+      "id": "mingju-187"
     },
     {
       "themeId": "siji",
@@ -2610,7 +2519,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/早春呈水部张十八员外",
-      "id": "mingju-195"
+      "id": "mingju-188"
     },
     {
       "themeId": "siji",
@@ -2623,7 +2532,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/宿新市徐公店",
-      "id": "mingju-196"
+      "id": "mingju-189"
     },
     {
       "themeId": "siji",
@@ -2636,7 +2545,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/江畔独步寻花",
-      "id": "mingju-197"
+      "id": "mingju-190"
     },
     {
       "themeId": "siji",
@@ -2649,7 +2558,7 @@
       "stage": "初中",
       "volume": "七年级上册课外诵读",
       "url": "/poems/初中/七年级上册课外诵读/秋词",
-      "id": "mingju-198"
+      "id": "mingju-191"
     },
     {
       "themeId": "siji",
@@ -2662,7 +2571,7 @@
       "stage": "初中",
       "volume": "七年级下册课外诵读",
       "url": "/poems/初中/七年级下册课外诵读/晚春",
-      "id": "mingju-199"
+      "id": "mingju-192"
     },
     {
       "themeId": "siji",
@@ -2675,6 +2584,97 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/钱塘湖春行",
+      "id": "mingju-193"
+    },
+    {
+      "themeId": "siji",
+      "theme": "四季时令",
+      "quote": "春山暖日和风，阑干楼阁帘栊，杨柳秋千院中。",
+      "poemId": "ext-yuanqu-003",
+      "title": "天净沙·春",
+      "author": "白朴",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/天净沙·春",
+      "id": "mingju-194"
+    },
+    {
+      "themeId": "siji",
+      "theme": "四季时令",
+      "quote": "蜂蝶纷纷过墙去，却疑春色在邻家。",
+      "poemId": "ext-tang-048",
+      "title": "雨晴",
+      "author": "王驾",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/雨晴",
+      "id": "mingju-195"
+    },
+    {
+      "themeId": "siji",
+      "theme": "四季时令",
+      "quote": "惜春长怕花开早，何况落红无数。",
+      "poemId": "ext-songci-028",
+      "title": "摸鱼儿·更能消几番风雨",
+      "author": "辛弃疾",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/摸鱼儿·更能消几番风雨",
+      "id": "mingju-196"
+    },
+    {
+      "themeId": "siji",
+      "theme": "四季时令",
+      "quote": "泪眼问花花不语，乱红飞过秋千去。",
+      "poemId": "ext-songci-007",
+      "title": "蝶恋花·庭院深深深几许",
+      "author": "欧阳修",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/蝶恋花·庭院深深深几许",
+      "id": "mingju-197"
+    },
+    {
+      "themeId": "siji",
+      "theme": "四季时令",
+      "quote": "墙里秋千墙外道。墙外行人，墙里佳人笑。",
+      "poemId": "ext-songci-012",
+      "title": "蝶恋花·春景",
+      "author": "苏轼",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/蝶恋花·春景",
+      "id": "mingju-198"
+    },
+    {
+      "themeId": "siji",
+      "theme": "四季时令",
+      "quote": "犹自风前飘柳絮。随春且看归何处。",
+      "poemId": "ext-songci-034",
+      "title": "蝶恋花·送春",
+      "author": "朱淑真",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/蝶恋花·送春",
+      "id": "mingju-199"
+    },
+    {
+      "themeId": "siji",
+      "theme": "四季时令",
+      "quote": "孟冬十月，北风徘徊，天气肃清，繁霜霏霏。",
+      "poemId": "ext-hanwei-002",
+      "title": "步出夏门行·冬十月",
+      "author": "曹操",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/步出夏门行·冬十月",
       "id": "mingju-200"
     },
     {
@@ -2706,19 +2706,6 @@
     {
       "themeId": "huaigu",
       "theme": "怀古咏史",
-      "quote": "念天地之悠悠，独怆然而涕下。",
-      "poemId": "dengyouzhoutai",
-      "title": "登幽州台歌",
-      "author": "陈子昂",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级下册",
-      "url": "/poems/初中/七年级下册/登幽州台歌",
-      "id": "mingju-203"
-    },
-    {
-      "themeId": "huaigu",
-      "theme": "怀古咏史",
       "quote": "宣室求贤访逐臣，贾生才调更无伦。",
       "poemId": "jiasheng",
       "title": "贾生",
@@ -2727,7 +2714,7 @@
       "stage": "初中",
       "volume": "七年级下册课外诵读",
       "url": "/poems/初中/七年级下册课外诵读/贾生",
-      "id": "mingju-204"
+      "id": "mingju-203"
     },
     {
       "themeId": "huaigu",
@@ -2740,7 +2727,7 @@
       "stage": "初中",
       "volume": "九年级上册",
       "url": "/poems/初中/九年级上册/相见欢",
-      "id": "mingju-205"
+      "id": "mingju-204"
     },
     {
       "themeId": "huaigu",
@@ -2753,7 +2740,7 @@
       "stage": "初中",
       "volume": "九年级上册课外诵读",
       "url": "/poems/初中/九年级上册课外诵读/咸阳城东楼",
-      "id": "mingju-206"
+      "id": "mingju-205"
     },
     {
       "themeId": "huaigu",
@@ -2766,46 +2753,7 @@
       "stage": "初中",
       "volume": "九年级上册课外诵读",
       "url": "/poems/初中/九年级上册课外诵读/长沙过贾谊宅",
-      "id": "mingju-207"
-    },
-    {
-      "themeId": "huaigu",
-      "theme": "怀古咏史",
-      "quote": "何处望神州？满眼风光北固楼。千古兴亡多少事？悠悠。",
-      "poemId": "nangxiangzi",
-      "title": "南乡子",
-      "author": "辛弃疾",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "九年级下册",
-      "url": "/poems/初中/九年级下册/南乡子",
-      "id": "mingju-208"
-    },
-    {
-      "themeId": "huaigu",
-      "theme": "怀古咏史",
-      "quote": "峰峦如聚，波涛如怒，山河表里潼关路。",
-      "poemId": "shanpoyang",
-      "title": "山坡羊",
-      "author": "张养浩",
-      "dynasty": "元",
-      "stage": "初中",
-      "volume": "九年级下册",
-      "url": "/poems/初中/九年级下册/山坡羊",
-      "id": "mingju-209"
-    },
-    {
-      "themeId": "huaigu",
-      "theme": "怀古咏史",
-      "quote": "骊山四顾，阿房一炬，当时奢侈今何处？",
-      "poemId": "lishanhuaigu",
-      "title": "山坡羊",
-      "author": "张养浩",
-      "dynasty": "元",
-      "stage": "初中",
-      "volume": "九年级下册",
-      "url": "/poems/初中/九年级下册/山坡羊·骊山怀古",
-      "id": "mingju-210"
+      "id": "mingju-206"
     },
     {
       "themeId": "huaigu",
@@ -2818,7 +2766,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/赤壁",
-      "id": "mingju-211"
+      "id": "mingju-207"
     },
     {
       "themeId": "huaigu",
@@ -2831,7 +2779,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/念奴娇·赤壁怀古",
-      "id": "mingju-212"
+      "id": "mingju-208"
     },
     {
       "themeId": "huaigu",
@@ -2844,20 +2792,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/永遇乐·京口北固亭怀古",
-      "id": "mingju-213"
-    },
-    {
-      "themeId": "huaigu",
-      "theme": "怀古咏史",
-      "quote": "春花秋月何时了？往事知多少。",
-      "poemId": "yumeiren",
-      "title": "虞美人",
-      "author": "李煜",
-      "dynasty": "南唐",
-      "stage": "高中",
-      "volume": "必修上册",
-      "url": "/poems/高中/必修上册/虞美人",
-      "id": "mingju-214"
+      "id": "mingju-209"
     },
     {
       "themeId": "huaigu",
@@ -2870,7 +2805,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/赤壁赋",
-      "id": "mingju-215"
+      "id": "mingju-210"
     },
     {
       "themeId": "huaigu",
@@ -2883,7 +2818,7 @@
       "stage": "高中",
       "volume": "必修下册",
       "url": "/poems/高中/必修下册/六国论",
-      "id": "mingju-216"
+      "id": "mingju-211"
     },
     {
       "themeId": "huaigu",
@@ -2896,7 +2831,7 @@
       "stage": "高中",
       "volume": "必修下册",
       "url": "/poems/高中/必修下册/桂枝香·金陵怀古",
-      "id": "mingju-217"
+      "id": "mingju-212"
     },
     {
       "themeId": "huaigu",
@@ -2909,7 +2844,7 @@
       "stage": "高中",
       "volume": "必修下册",
       "url": "/poems/高中/必修下册/阿房宫赋",
-      "id": "mingju-218"
+      "id": "mingju-213"
     },
     {
       "themeId": "huaigu",
@@ -2922,20 +2857,7 @@
       "stage": "高中",
       "volume": "必修下册",
       "url": "/poems/高中/必修下册/鸿门宴",
-      "id": "mingju-219"
-    },
-    {
-      "themeId": "huaigu",
-      "theme": "怀古咏史",
-      "quote": "不患寡而患不均，不患贫而患不安。",
-      "poemId": "jishi-jiangfanjueyu",
-      "title": "季氏将伐颛臾",
-      "author": "佚名",
-      "dynasty": "先秦",
-      "stage": "高中",
-      "volume": "选修（2026起默写）",
-      "url": "/poems/高中/选修（2026起默写）/季氏将伐颛臾",
-      "id": "mingju-220"
+      "id": "mingju-214"
     },
     {
       "themeId": "huaigu",
@@ -2948,20 +2870,7 @@
       "stage": "高中",
       "volume": "选择性必修下册",
       "url": "/poems/高中/选择性必修下册/扬州慢",
-      "id": "mingju-221"
-    },
-    {
-      "themeId": "huaigu",
-      "theme": "怀古咏史",
-      "quote": "重湖叠巘清嘉，有三秋桂子，十里荷花。",
-      "poemId": "wanghaichao",
-      "title": "望海潮",
-      "author": "柳永",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "选择性必修下册",
-      "url": "/poems/高中/选择性必修下册/望海潮",
-      "id": "mingju-222"
+      "id": "mingju-215"
     },
     {
       "themeId": "huaigu",
@@ -2974,7 +2883,7 @@
       "stage": "高中",
       "volume": "选择性必修下册",
       "url": "/poems/高中/选择性必修下册/蜀相",
-      "id": "mingju-223"
+      "id": "mingju-216"
     },
     {
       "themeId": "huaigu",
@@ -2987,7 +2896,7 @@
       "stage": "高中",
       "volume": "选择性必修中册",
       "url": "/poems/高中/选择性必修中册/五代史伶官传序",
-      "id": "mingju-224"
+      "id": "mingju-217"
     },
     {
       "themeId": "huaigu",
@@ -3000,6 +2909,97 @@
       "stage": "高中",
       "volume": "选择性必修中册",
       "url": "/poems/高中/选择性必修中册/过秦论",
+      "id": "mingju-218"
+    },
+    {
+      "themeId": "huaigu",
+      "theme": "怀古咏史",
+      "quote": "把风云庆会消磨尽，都做北邙山下尘。",
+      "poemId": "ext-yuanqu-010",
+      "title": "山坡羊·北邙山怀古",
+      "author": "张养浩",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/山坡羊·北邙山怀古",
+      "id": "mingju-219"
+    },
+    {
+      "themeId": "huaigu",
+      "theme": "怀古咏史",
+      "quote": "山河犹带英雄气，试上最高处闲坐地。",
+      "poemId": "ext-yuanqu-009",
+      "title": "山坡羊·未央怀古",
+      "author": "张养浩",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/山坡羊·未央怀古",
+      "id": "mingju-220"
+    },
+    {
+      "themeId": "huaigu",
+      "theme": "怀古咏史",
+      "quote": "旧时王谢堂前燕，飞入寻常百姓家。",
+      "poemId": "ext-tang-056",
+      "title": "乌衣巷",
+      "author": "刘禹锡",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/乌衣巷",
+      "id": "mingju-221"
+    },
+    {
+      "themeId": "huaigu",
+      "theme": "怀古咏史",
+      "quote": "江流石不转，遗恨失吞吴。",
+      "poemId": "ext-tang-014",
+      "title": "八阵图",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/八阵图",
+      "id": "mingju-222"
+    },
+    {
+      "themeId": "huaigu",
+      "theme": "怀古咏史",
+      "quote": "王濬楼船下益州，金陵王气黯然收。",
+      "poemId": "ext-tang-058",
+      "title": "西塞山怀古",
+      "author": "刘禹锡",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/西塞山怀古",
+      "id": "mingju-223"
+    },
+    {
+      "themeId": "huaigu",
+      "theme": "怀古咏史",
+      "quote": "江东子弟多才俊，卷土重来未可知。",
+      "poemId": "ext-tang-066",
+      "title": "题乌江亭",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/题乌江亭",
+      "id": "mingju-224"
+    },
+    {
+      "themeId": "huaigu",
+      "theme": "怀古咏史",
+      "quote": "彼黍离离，彼稷之实。行迈靡靡，中心如噎。",
+      "poemId": "ext-shijing-011",
+      "title": "黍离",
+      "author": "佚名",
+      "dynasty": "先秦",
+      "stage": "课外",
+      "volume": "诗经楚辞",
+      "url": "/poems/课外/诗经楚辞/黍离",
       "id": "mingju-225"
     },
     {
@@ -3057,19 +3057,6 @@
     {
       "themeId": "tongqu",
       "theme": "童趣劳动",
-      "quote": "平生不敢轻言语，一叫千门万户开。",
-      "poemId": "huaji",
-      "title": "画鸡",
-      "author": "唐寅",
-      "dynasty": "明",
-      "stage": "小学",
-      "volume": "一年级下册",
-      "url": "/poems/小学/一年级下册/画鸡",
-      "id": "mingju-230"
-    },
-    {
-      "themeId": "tongqu",
-      "theme": "童趣劳动",
       "quote": "牧童骑黄牛，歌声振林樾。",
       "poemId": "suojian",
       "title": "所见",
@@ -3078,7 +3065,7 @@
       "stage": "小学",
       "volume": "三年级上册",
       "url": "/poems/小学/三年级上册/所见",
-      "id": "mingju-231"
+      "id": "mingju-230"
     },
     {
       "themeId": "tongqu",
@@ -3091,7 +3078,7 @@
       "stage": "小学",
       "volume": "三年级上册",
       "url": "/poems/小学/三年级上册/采莲曲",
-      "id": "mingju-232"
+      "id": "mingju-231"
     },
     {
       "themeId": "tongqu",
@@ -3104,7 +3091,7 @@
       "stage": "小学",
       "volume": "二年级上册",
       "url": "/poems/小学/二年级上册/小儿垂钓",
-      "id": "mingju-233"
+      "id": "mingju-232"
     },
     {
       "themeId": "tongqu",
@@ -3117,7 +3104,7 @@
       "stage": "小学",
       "volume": "二年级下册",
       "url": "/poems/小学/二年级下册/悯农其一",
-      "id": "mingju-234"
+      "id": "mingju-233"
     },
     {
       "themeId": "tongqu",
@@ -3130,7 +3117,7 @@
       "stage": "小学",
       "volume": "二年级下册",
       "url": "/poems/小学/二年级下册/村居",
-      "id": "mingju-235"
+      "id": "mingju-234"
     },
     {
       "themeId": "tongqu",
@@ -3143,7 +3130,7 @@
       "stage": "小学",
       "volume": "五年级上册",
       "url": "/poems/小学/五年级上册/渔歌子",
-      "id": "mingju-236"
+      "id": "mingju-235"
     },
     {
       "themeId": "tongqu",
@@ -3156,7 +3143,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/乡村四月",
-      "id": "mingju-237"
+      "id": "mingju-236"
     },
     {
       "themeId": "tongqu",
@@ -3169,7 +3156,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/四时田园杂兴",
-      "id": "mingju-238"
+      "id": "mingju-237"
     },
     {
       "themeId": "tongqu",
@@ -3182,7 +3169,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/村晚",
-      "id": "mingju-239"
+      "id": "mingju-238"
     },
     {
       "themeId": "tongqu",
@@ -3195,7 +3182,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/稚子弄冰",
-      "id": "mingju-240"
+      "id": "mingju-239"
     },
     {
       "themeId": "tongqu",
@@ -3208,7 +3195,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/江上渔者",
-      "id": "mingju-241"
+      "id": "mingju-240"
     },
     {
       "themeId": "tongqu",
@@ -3221,7 +3208,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/四时田园杂兴",
-      "id": "mingju-242"
+      "id": "mingju-241"
     },
     {
       "themeId": "tongqu",
@@ -3234,7 +3221,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/宿新市徐公店",
-      "id": "mingju-243"
+      "id": "mingju-242"
     },
     {
       "themeId": "tongqu",
@@ -3247,7 +3234,7 @@
       "stage": "小学",
       "volume": "四年级下册",
       "url": "/poems/小学/四年级下册/清平乐",
-      "id": "mingju-244"
+      "id": "mingju-243"
     },
     {
       "themeId": "tongqu",
@@ -3260,7 +3247,7 @@
       "stage": "初中",
       "volume": "七年级下册",
       "url": "/poems/初中/七年级下册/游山西村",
-      "id": "mingju-245"
+      "id": "mingju-244"
     },
     {
       "themeId": "tongqu",
@@ -3273,20 +3260,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/饮酒",
-      "id": "mingju-246"
-    },
-    {
-      "themeId": "tongqu",
-      "theme": "童趣劳动",
-      "quote": "可怜身上衣正单，心忧炭贱愿天寒。",
-      "poemId": "maotanshangwu",
-      "title": "卖炭翁",
-      "author": "白居易",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "八年级下册",
-      "url": "/poems/初中/八年级下册/卖炭翁",
-      "id": "mingju-247"
+      "id": "mingju-245"
     },
     {
       "themeId": "tongqu",
@@ -3299,7 +3273,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/归园田居",
-      "id": "mingju-248"
+      "id": "mingju-246"
     },
     {
       "themeId": "tongqu",
@@ -3312,7 +3286,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/插秧歌",
-      "id": "mingju-249"
+      "id": "mingju-247"
     },
     {
       "themeId": "tongqu",
@@ -3325,6 +3299,32 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/芣苢",
+      "id": "mingju-248"
+    },
+    {
+      "themeId": "tongqu",
+      "theme": "童趣劳动",
+      "quote": "蹴罢秋千，起来慵整纤纤手。",
+      "poemId": "ext-songci-025",
+      "title": "点绛唇·蹴罢秋千",
+      "author": "李清照",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/点绛唇·蹴罢秋千",
+      "id": "mingju-249"
+    },
+    {
+      "themeId": "tongqu",
+      "theme": "童趣劳动",
+      "quote": "晨兴理荒秽，带月荷锄归。",
+      "poemId": "ext-hanwei-014",
+      "title": "归园田居·其三",
+      "author": "陶渊明",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/归园田居·其三",
       "id": "mingju-250"
     },
     {
@@ -3408,32 +3408,6 @@
     {
       "themeId": "fengyu",
       "theme": "讽喻民生",
-      "quote": "夜阑卧听风吹雨，铁马冰河入梦来。",
-      "poemId": "shiyiyuesirifengyudazuo",
-      "title": "十一月四日风雨大作",
-      "author": "陆游",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "七年级上册课外诵读",
-      "url": "/poems/初中/七年级上册课外诵读/十一月四日风雨大作",
-      "id": "mingju-257"
-    },
-    {
-      "themeId": "fengyu",
-      "theme": "讽喻民生",
-      "quote": "商女不知亡国恨，隔江犹唱后庭花。",
-      "poemId": "boqinhuai",
-      "title": "泊秦淮",
-      "author": "杜牧",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级下册",
-      "url": "/poems/初中/七年级下册/泊秦淮",
-      "id": "mingju-258"
-    },
-    {
-      "themeId": "fengyu",
-      "theme": "讽喻民生",
       "quote": "兴，百姓苦；亡，百姓苦。",
       "poemId": "shanpoyang",
       "title": "山坡羊",
@@ -3442,7 +3416,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/山坡羊",
-      "id": "mingju-259"
+      "id": "mingju-257"
     },
     {
       "themeId": "fengyu",
@@ -3455,7 +3429,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/朝天子·咏喇叭",
-      "id": "mingju-260"
+      "id": "mingju-258"
     },
     {
       "themeId": "fengyu",
@@ -3468,7 +3442,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/江城子",
-      "id": "mingju-261"
+      "id": "mingju-259"
     },
     {
       "themeId": "fengyu",
@@ -3481,20 +3455,7 @@
       "stage": "初中",
       "volume": "九年级下册",
       "url": "/poems/初中/九年级下册/破阵子",
-      "id": "mingju-262"
-    },
-    {
-      "themeId": "fengyu",
-      "theme": "讽喻民生",
-      "quote": "今齐地方千里，百二十城，宫妇左右莫不私王。",
-      "poemId": "zouji",
-      "title": "邹忌讽齐王纳谏",
-      "author": "佚名",
-      "dynasty": "战国",
-      "stage": "初中",
-      "volume": "九年级下册",
-      "url": "/poems/初中/九年级下册/邹忌讽齐王纳谏",
-      "id": "mingju-263"
+      "id": "mingju-260"
     },
     {
       "themeId": "fengyu",
@@ -3507,7 +3468,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/春望",
-      "id": "mingju-264"
+      "id": "mingju-261"
     },
     {
       "themeId": "fengyu",
@@ -3520,7 +3481,7 @@
       "stage": "初中",
       "volume": "八年级上册",
       "url": "/poems/初中/八年级上册/雁门太守行",
-      "id": "mingju-265"
+      "id": "mingju-262"
     },
     {
       "themeId": "fengyu",
@@ -3533,7 +3494,7 @@
       "stage": "初中",
       "volume": "八年级上册课外诵读",
       "url": "/poems/初中/八年级上册课外诵读/梁甫行",
-      "id": "mingju-266"
+      "id": "mingju-263"
     },
     {
       "themeId": "fengyu",
@@ -3546,7 +3507,7 @@
       "stage": "初中",
       "volume": "八年级下册",
       "url": "/poems/初中/八年级下册/卖炭翁",
-      "id": "mingju-267"
+      "id": "mingju-264"
     },
     {
       "themeId": "fengyu",
@@ -3559,59 +3520,7 @@
       "stage": "初中",
       "volume": "八年级下册",
       "url": "/poems/初中/八年级下册/石壕吏",
-      "id": "mingju-268"
-    },
-    {
-      "themeId": "fengyu",
-      "theme": "讽喻民生",
-      "quote": "八月秋高风怒号，卷我屋上三重茅。",
-      "poemId": "maowu",
-      "title": "茅屋为秋风所破歌",
-      "author": "杜甫",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "八年级下册",
-      "url": "/poems/初中/八年级下册/茅屋为秋风所破歌",
-      "id": "mingju-269"
-    },
-    {
-      "themeId": "fengyu",
-      "theme": "讽喻民生",
-      "quote": "郁孤台下清江水，中间多少行人泪。",
-      "poemId": "pusaman-zaoxiang",
-      "title": "菩萨蛮·书江西造口壁",
-      "author": "辛弃疾",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "必修上册",
-      "url": "/poems/高中/必修上册/菩萨蛮·书江西造口壁",
-      "id": "mingju-270"
-    },
-    {
-      "themeId": "fengyu",
-      "theme": "讽喻民生",
-      "quote": "郦元以为下临深潭，微风鼓浪，水石相搏，声如洪钟。",
-      "poemId": "shizhongshan",
-      "title": "石钟山记",
-      "author": "苏轼",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "选择性必修下册",
-      "url": "/poems/高中/选择性必修下册/石钟山记",
-      "id": "mingju-271"
-    },
-    {
-      "themeId": "fengyu",
-      "theme": "讽喻民生",
-      "quote": "吾问养树，得养人术。",
-      "poemId": "zhongshu-guotuotuo",
-      "title": "种树郭橐驼传",
-      "author": "柳宗元",
-      "dynasty": "唐",
-      "stage": "高中",
-      "volume": "选择性必修下册",
-      "url": "/poems/高中/选择性必修下册/种树郭橐驼传",
-      "id": "mingju-272"
+      "id": "mingju-265"
     },
     {
       "themeId": "fengyu",
@@ -3624,7 +3533,7 @@
       "stage": "高中",
       "volume": "选择性必修下册",
       "url": "/poems/高中/选择性必修下册/贺新郎",
-      "id": "mingju-273"
+      "id": "mingju-266"
     },
     {
       "themeId": "fengyu",
@@ -3637,7 +3546,7 @@
       "stage": "高中",
       "volume": "选择性必修中册",
       "url": "/poems/高中/选择性必修中册/书愤",
-      "id": "mingju-274"
+      "id": "mingju-267"
     },
     {
       "themeId": "fengyu",
@@ -3650,25 +3559,103 @@
       "stage": "高中",
       "volume": "选择性必修中册",
       "url": "/poems/高中/选择性必修中册/燕歌行",
+      "id": "mingju-268"
+    },
+    {
+      "themeId": "fengyu",
+      "theme": "讽喻民生",
+      "quote": "至今窥牧马，不敢过临洮。",
+      "poemId": "ext-tang-046",
+      "title": "哥舒歌",
+      "author": "西鄙人",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/哥舒歌",
+      "id": "mingju-269"
+    },
+    {
+      "themeId": "fengyu",
+      "theme": "讽喻民生",
+      "quote": "昔日长城战，咸言意气高。",
+      "poemId": "ext-tang-032",
+      "title": "塞下曲·饮马渡秋水",
+      "author": "王昌龄",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/塞下曲·饮马渡秋水",
+      "id": "mingju-270"
+    },
+    {
+      "themeId": "fengyu",
+      "theme": "讽喻民生",
+      "quote": "时挑野菜和根煮，旋斫生柴带叶烧。",
+      "poemId": "ext-tang-050",
+      "title": "山中寡妇",
+      "author": "杜荀鹤",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/山中寡妇",
+      "id": "mingju-271"
+    },
+    {
+      "themeId": "fengyu",
+      "theme": "讽喻民生",
+      "quote": "锦江春色来天地，玉垒浮云变古今。",
+      "poemId": "ext-tang-016",
+      "title": "登楼",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/登楼",
+      "id": "mingju-272"
+    },
+    {
+      "themeId": "fengyu",
+      "theme": "讽喻民生",
+      "quote": "顾闻号泣声，挥涕独不还。",
+      "poemId": "ext-hanwei-008",
+      "title": "七哀诗三首·其一",
+      "author": "王粲",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/七哀诗三首·其一",
+      "id": "mingju-273"
+    },
+    {
+      "themeId": "fengyu",
+      "theme": "讽喻民生",
+      "quote": "捐躯赴国难，视死忽如归！",
+      "poemId": "ext-hanwei-005",
+      "title": "白马篇",
+      "author": "曹植",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/白马篇",
+      "id": "mingju-274"
+    },
+    {
+      "themeId": "fengyu",
+      "theme": "讽喻民生",
+      "quote": "白骨露于野，千里无鸡鸣。",
+      "poemId": "ext-hanwei-001",
+      "title": "蒿里行",
+      "author": "曹操",
+      "dynasty": "汉魏六朝",
+      "stage": "课外",
+      "volume": "汉魏六朝",
+      "url": "/poems/课外/汉魏六朝/蒿里行",
       "id": "mingju-275"
     },
     {
       "themeId": "qinqing",
       "theme": "亲情相思",
-      "quote": "愿君多采撷，此物最相思。",
-      "poemId": "xiangsi",
-      "title": "相思",
-      "author": "王维",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "一年级下册",
-      "url": "/poems/小学/一年级下册/相思",
-      "id": "mingju-276"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "独在异乡为异客，每逢佳节倍思亲。",
+      "quote": "遥知兄弟登高处，遍插茱萸少一人。",
       "poemId": "jiuyuejiuri",
       "title": "九月九日忆山东兄弟",
       "author": "王维",
@@ -3676,20 +3663,7 @@
       "stage": "小学",
       "volume": "三年级下册",
       "url": "/poems/小学/三年级下册/九月九日忆山东兄弟",
-      "id": "mingju-277"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "风一更，雪一更，聒碎乡心梦不成，故园无此声。",
-      "poemId": "changxiangsi",
-      "title": "长相思",
-      "author": "纳兰性德",
-      "dynasty": "清",
-      "stage": "小学",
-      "volume": "五年级上册",
-      "url": "/poems/小学/五年级上册/长相思",
-      "id": "mingju-278"
+      "id": "mingju-276"
     },
     {
       "themeId": "qinqing",
@@ -3702,20 +3676,7 @@
       "stage": "小学",
       "volume": "五年级下册",
       "url": "/poems/小学/五年级下册/游子吟",
-      "id": "mingju-279"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "今夜月明人尽望，不知秋思落谁家。",
-      "poemId": "shiyiwangyue",
-      "title": "十五夜望月",
-      "author": "王建",
-      "dynasty": "唐",
-      "stage": "小学",
-      "volume": "六年级下册",
-      "url": "/poems/小学/六年级下册/十五夜望月",
-      "id": "mingju-280"
+      "id": "mingju-277"
     },
     {
       "themeId": "qinqing",
@@ -3728,20 +3689,7 @@
       "stage": "小学",
       "volume": "六年级下册",
       "url": "/poems/小学/六年级下册/迢迢牵牛星",
-      "id": "mingju-281"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "醉里吴音相媚好，白发谁家翁媪。",
-      "poemId": "qingpingyue-cunju",
-      "title": "清平乐",
-      "author": "辛弃疾",
-      "dynasty": "宋",
-      "stage": "小学",
-      "volume": "四年级下册",
-      "url": "/poems/小学/四年级下册/清平乐",
-      "id": "mingju-282"
+      "id": "mingju-278"
     },
     {
       "themeId": "qinqing",
@@ -3754,46 +3702,7 @@
       "stage": "初中",
       "volume": "七年级上册",
       "url": "/poems/初中/七年级上册/咏雪",
-      "id": "mingju-283"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "君问归期未有期，巴山夜雨涨秋池。",
-      "poemId": "yeyujibei",
-      "title": "夜雨寄北",
-      "author": "李商隐",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "七年级上册",
-      "url": "/poems/初中/七年级上册/夜雨寄北",
-      "id": "mingju-284"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "元方时年七岁，门外戏。",
-      "poemId": "chentaiqiyuyouqixing",
-      "title": "陈太丘与友期行",
-      "author": "刘义庆",
-      "dynasty": "南朝宋",
-      "stage": "初中",
-      "volume": "七年级上册",
-      "url": "/poems/初中/七年级上册/陈太丘与友期行",
-      "id": "mingju-285"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "相见时难别亦难，东风无力百花残。",
-      "poemId": "wuti",
-      "title": "无题",
-      "author": "李商隐",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "九年级上册",
-      "url": "/poems/初中/九年级上册/无题",
-      "id": "mingju-286"
+      "id": "mingju-279"
     },
     {
       "themeId": "qinqing",
@@ -3806,72 +3715,7 @@
       "stage": "初中",
       "volume": "九年级上册",
       "url": "/poems/初中/九年级上册/水调歌头",
-      "id": "mingju-287"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "露从今夜白，月是故乡明。",
-      "poemId": "yueyeyisheidi",
-      "title": "月夜忆舍弟",
-      "author": "杜甫",
-      "dynasty": "唐",
-      "stage": "初中",
-      "volume": "九年级上册课外诵读",
-      "url": "/poems/初中/九年级上册课外诵读/月夜忆舍弟",
-      "id": "mingju-288"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "一曲新词酒一杯，去年天气旧亭台。夕阳西下几时回？",
-      "poemId": "huanxisha-yanque",
-      "title": "浣溪沙",
-      "author": "晏殊",
-      "dynasty": "宋",
-      "stage": "初中",
-      "volume": "八年级上册",
-      "url": "/poems/初中/八年级上册/浣溪沙",
-      "id": "mingju-289"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "馨香盈怀袖，路远莫致之。",
-      "poemId": "tingzhongyouqishu",
-      "title": "庭中有奇树",
-      "author": "佚名",
-      "dynasty": "汉",
-      "stage": "初中",
-      "volume": "八年级上册课外诵读",
-      "url": "/poems/初中/八年级上册课外诵读/庭中有奇树",
-      "id": "mingju-290"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "关关雎鸠，在河之洲。",
-      "poemId": "guanju",
-      "title": "关雎",
-      "author": "佚名",
-      "dynasty": "先秦",
-      "stage": "初中",
-      "volume": "八年级下册",
-      "url": "/poems/初中/八年级下册/关雎",
-      "id": "mingju-291"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "所谓伊人，在水一方。",
-      "poemId": "jianjia",
-      "title": "蒹葭",
-      "author": "佚名",
-      "dynasty": "先秦",
-      "stage": "初中",
-      "volume": "八年级下册",
-      "url": "/poems/初中/八年级下册/蒹葭",
-      "id": "mingju-292"
+      "id": "mingju-280"
     },
     {
       "themeId": "qinqing",
@@ -3884,7 +3728,7 @@
       "stage": "初中",
       "volume": "八年级下册课外诵读",
       "url": "/poems/初中/八年级下册课外诵读/子衿",
-      "id": "mingju-293"
+      "id": "mingju-281"
     },
     {
       "themeId": "qinqing",
@@ -3897,59 +3741,7 @@
       "stage": "高中",
       "volume": "必修上册",
       "url": "/poems/高中/必修上册/涉江采芙蓉",
-      "id": "mingju-294"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "东风夜放花千树。更吹落、星如雨。",
-      "poemId": "qingyu-an",
-      "title": "青玉案·元夕",
-      "author": "辛弃疾",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "必修上册",
-      "url": "/poems/高中/必修上册/青玉案·元夕",
-      "id": "mingju-295"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "自牧归荑，洵美且异。",
-      "poemId": "jingnv",
-      "title": "静女",
-      "author": "佚名",
-      "dynasty": "先秦",
-      "stage": "高中",
-      "volume": "必修上册",
-      "url": "/poems/高中/必修上册/静女",
-      "id": "mingju-296"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "料得年年肠断处，明月夜，短松冈。",
-      "poemId": "jiangchengzi-yimao",
-      "title": "江城子",
-      "author": "苏轼",
-      "dynasty": "宋",
-      "stage": "高中",
-      "volume": "选择性必修上册",
-      "url": "/poems/高中/选择性必修上册/江城子",
-      "id": "mingju-297"
-    },
-    {
-      "themeId": "qinqing",
-      "theme": "亲情相思",
-      "quote": "仰头相向鸣，夜夜达五更。",
-      "poemId": "kongque",
-      "title": "孔雀东南飞",
-      "author": "佚名",
-      "dynasty": "汉",
-      "stage": "高中",
-      "volume": "选择性必修下册",
-      "url": "/poems/高中/选择性必修下册/孔雀东南飞",
-      "id": "mingju-298"
+      "id": "mingju-282"
     },
     {
       "themeId": "qinqing",
@@ -3962,19 +3754,227 @@
       "stage": "高中",
       "volume": "选择性必修下册",
       "url": "/poems/高中/选择性必修下册/氓",
+      "id": "mingju-283"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "凭阑袖拂杨花雪。",
+      "poemId": "ext-yuanqu-001",
+      "title": "四块玉·别情",
+      "author": "关汉卿",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/四块玉·别情",
+      "id": "mingju-284"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "空一缕余香在此，盼千金游子何之。",
+      "poemId": "ext-yuanqu-013",
+      "title": "折桂令·春情",
+      "author": "徐再思",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/折桂令·春情",
+      "id": "mingju-285"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "绕清江买不得天样纸。",
+      "poemId": "ext-yuanqu-014",
+      "title": "清江引·惜别",
+      "author": "贯云石",
+      "dynasty": "元",
+      "stage": "课外",
+      "volume": "元曲",
+      "url": "/poems/课外/元曲/清江引·惜别",
+      "id": "mingju-286"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "遥怜小儿女，未解忆长安。",
+      "poemId": "ext-tang-012",
+      "title": "月夜",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/月夜",
+      "id": "mingju-287"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "情人怨遥夜，竟夕起相思。",
+      "poemId": "ext-tang-019",
+      "title": "望月怀远",
+      "author": "张九龄",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/望月怀远",
+      "id": "mingju-288"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "白狼河北音书断，丹凤城南秋夜长。",
+      "poemId": "ext-tang-029",
+      "title": "独不见",
+      "author": "沈佺期",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/独不见",
+      "id": "mingju-289"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "人面不知何处去，桃花依旧笑春风。",
+      "poemId": "ext-tang-044",
+      "title": "题都城南庄",
+      "author": "崔护",
+      "dynasty": "唐",
+      "stage": "课外",
+      "volume": "唐诗",
+      "url": "/poems/课外/唐诗/题都城南庄",
+      "id": "mingju-290"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "花自飘零水自流。一种相思，两处闲愁。",
+      "poemId": "ext-songci-023",
+      "title": "一剪梅·红藕香残玉簟秋",
+      "author": "李清照",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/一剪梅·红藕香残玉簟秋",
+      "id": "mingju-291"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "只愿君心似我心，定不负相思意。",
+      "poemId": "ext-songci-046",
+      "title": "卜算子·我住长江头",
+      "author": "李之仪",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/卜算子·我住长江头",
+      "id": "mingju-292"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "年事梦中休，花空烟水流。",
+      "poemId": "ext-songci-045",
+      "title": "唐多令·惜别",
+      "author": "吴文英",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/唐多令·惜别",
+      "id": "mingju-293"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "并刀如水，吴盐胜雪，纤手破新橙。",
+      "poemId": "ext-songci-020",
+      "title": "少年游·并刀如水",
+      "author": "周邦彦",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/少年游·并刀如水",
+      "id": "mingju-294"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "伫倚危楼风细细，望极春愁，黯黯生天际。",
+      "poemId": "ext-songci-002",
+      "title": "蝶恋花·伫倚危楼风细细",
+      "author": "柳永",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/蝶恋花·伫倚危楼风细细",
+      "id": "mingju-295"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "昨夜西风凋碧树，独上高楼，望尽天涯路。",
+      "poemId": "ext-songci-004",
+      "title": "蝶恋花·槛菊愁烟兰泣露",
+      "author": "晏殊",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/蝶恋花·槛菊愁烟兰泣露",
+      "id": "mingju-296"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "莫道不销魂，帘卷西风，人比黄花瘦。",
+      "poemId": "ext-songci-022",
+      "title": "醉花阴·薄雾浓云愁永昼",
+      "author": "李清照",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/醉花阴·薄雾浓云愁永昼",
+      "id": "mingju-297"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "黄蜂频扑秋千索，有当时、纤手香凝。",
+      "poemId": "ext-songci-044",
+      "title": "风入松·听风听雨过清明",
+      "author": "吴文英",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/风入松·听风听雨过清明",
+      "id": "mingju-298"
+    },
+    {
+      "themeId": "qinqing",
+      "theme": "亲情相思",
+      "quote": "舞低杨柳楼心月，歌尽桃花扇底风。",
+      "poemId": "ext-songci-011",
+      "title": "鹧鸪天·彩袖殷勤捧玉钟",
+      "author": "晏几道",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/鹧鸪天·彩袖殷勤捧玉钟",
       "id": "mingju-299"
     },
     {
       "themeId": "qinqing",
       "theme": "亲情相思",
-      "quote": "臣以险衅夙遭闵凶，生孩六月，慈父见背。",
-      "poemId": "chenqingbiao",
-      "title": "陈情表",
-      "author": "李密",
-      "dynasty": "晋",
-      "stage": "高中",
-      "volume": "选择性必修下册",
-      "url": "/poems/高中/选择性必修下册/陈情表",
+      "quote": "空床卧听南窗雨，谁复挑灯夜补衣。",
+      "poemId": "ext-songci-019",
+      "title": "鹧鸪天·重过阊门万事非",
+      "author": "贺铸",
+      "dynasty": "宋",
+      "stage": "课外",
+      "volume": "宋词",
+      "url": "/poems/课外/宋词/鹧鸪天·重过阊门万事非",
       "id": "mingju-300"
     }
   ]
