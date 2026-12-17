@@ -302,6 +302,7 @@
       "ext-tang2-150",
       "ext-songci2-003",
       "ext-tang2-020",
+      "ext-tang2-242",
       "ext-songci-047",
       "ext-songci-046",
       "ext-hanwei-003",
@@ -363,7 +364,6 @@
       "ext-tang2-101",
       "ext-tang2-149",
       "ext-songci2-036",
-      "ext-tang2-177",
       "ext-songci2-061",
       "ext-tang2-214",
       "ext-tang2-213",
@@ -407,6 +407,8 @@
       "ext-tang-024",
       "ext-tang-050",
       "ext-hanwei-024",
+      "ext-tang2-237",
+      "ext-tang2-239",
       "ext-yuanqu-010",
       "ext-yuanqu-009",
       "ext-tang-034",
@@ -423,7 +425,6 @@
       "ext-tang2-135",
       "ext-tang2-017",
       "ext-tang2-216",
-      "ext-tang2-185",
       "ext-hanwei-014",
       "ext-tang2-098",
       "ext-songci2-053",
@@ -494,7 +495,6 @@
       "ext-tang2-104",
       "ext-tang-001",
       "ext-hanwei-011",
-      "ext-tang2-095",
       "ext-tang2-160",
       "ext-shijing-013",
       "ext-songci2-033",
@@ -564,6 +564,7 @@
       "ext-tang2-142",
       "ext-tang-016",
       "ext-hanwei-015",
+      "ext-tang2-241",
       "ext-tang2-220",
       "ext-hanwei-005",
       "ext-tang2-176",
@@ -657,8 +658,6 @@
       "ext-tang2-096",
       "ext-songci2-023",
       "ext-tang-043",
-      "ext-tang2-051",
-      "ext-tang2-128",
       "ext-songci2-050",
       "ext-tang2-131",
       "ext-tang2-187",
@@ -666,8 +665,9 @@
       "ext-songci2-015",
       "ext-tang2-069",
       "ext-tang2-162",
-      "ext-tang2-235",
+      "ext-tang2-095",
       "ext-tang2-196",
+      "ext-tang2-238",
       "ext-tang2-044",
       "ext-tang2-070",
       "ext-tang2-035",
@@ -718,9 +718,9 @@
       "ext-hanwei-030",
       "ext-tang2-171",
       "ext-tang2-006",
-      "ext-tang2-061",
       "ext-tang-066",
       "ext-tang2-159",
+      "ext-tang2-240",
       "ext-tang-044",
       "ext-tang-042",
       "ext-tang-051",
@@ -1170,7 +1170,6 @@
     "ext-tang2-048": "ext-tang2-048",
     "ext-tang2-049": "ext-tang2-049",
     "ext-tang2-050": "ext-tang2-050",
-    "ext-tang2-051": "ext-tang2-051",
     "ext-tang2-052": "ext-tang2-052",
     "ext-tang2-053": "ext-tang2-053",
     "ext-tang2-054": "ext-tang2-054",
@@ -1180,7 +1179,6 @@
     "ext-tang2-058": "ext-tang2-058",
     "ext-tang2-059": "ext-tang2-059",
     "ext-tang2-060": "ext-tang2-060",
-    "ext-tang2-061": "ext-tang2-061",
     "ext-tang2-062": "ext-tang2-062",
     "ext-tang2-063": "ext-tang2-063",
     "ext-tang2-064": "ext-tang2-064",
@@ -1247,7 +1245,6 @@
     "ext-tang2-125": "ext-tang2-125",
     "ext-tang2-126": "ext-tang2-126",
     "ext-tang2-127": "ext-tang2-127",
-    "ext-tang2-128": "ext-tang2-128",
     "ext-tang2-129": "ext-tang2-129",
     "ext-tang2-130": "ext-tang2-130",
     "ext-tang2-131": "ext-tang2-131",
@@ -1296,7 +1293,6 @@
     "ext-tang2-174": "ext-tang2-174",
     "ext-tang2-175": "ext-tang2-175",
     "ext-tang2-176": "ext-tang2-176",
-    "ext-tang2-177": "ext-tang2-177",
     "ext-tang2-178": "ext-tang2-178",
     "ext-tang2-179": "ext-tang2-179",
     "ext-tang2-180": "ext-tang2-180",
@@ -1304,7 +1300,6 @@
     "ext-tang2-182": "ext-tang2-182",
     "ext-tang2-183": "ext-tang2-183",
     "ext-tang2-184": "ext-tang2-184",
-    "ext-tang2-185": "ext-tang2-185",
     "ext-tang2-186": "ext-tang2-186",
     "ext-tang2-187": "ext-tang2-187",
     "ext-tang2-188": "ext-tang2-188",
@@ -1354,8 +1349,13 @@
     "ext-tang2-232": "ext-tang2-232",
     "ext-tang2-233": "ext-tang2-233",
     "ext-tang2-234": "ext-tang2-234",
-    "ext-tang2-235": "ext-tang2-235",
     "ext-tang2-236": "ext-tang2-236",
+    "ext-tang2-237": "ext-tang2-237",
+    "ext-tang2-238": "ext-tang2-238",
+    "ext-tang2-239": "ext-tang2-239",
+    "ext-tang2-240": "ext-tang2-240",
+    "ext-tang2-241": "ext-tang2-241",
+    "ext-tang2-242": "ext-tang2-242",
     "ext-yuanqu-001": "ext-yuanqu-001",
     "ext-yuanqu-002": "ext-yuanqu-002",
     "ext-yuanqu-003": "ext-yuanqu-003",
@@ -1744,6 +1744,8 @@
       "ext-yuanqu-007",
       "ext-tang-024",
       "ext-hanwei-024",
+      "ext-tang2-237",
+      "ext-tang2-239",
       "ext-tang-034",
       "ext-yuanqu-017",
       "ext-tang-038",
@@ -1848,6 +1850,7 @@
       "ext-tang-002",
       "ext-tang-030",
       "ext-tang-061",
+      "ext-tang2-240",
       "kezhi"
     ],
     "反战": [
@@ -1886,6 +1889,9 @@
       "ext-tang-058",
       "ext-tang-066",
       "guizhixiang"
+    ],
+    "咏怀": [
+      "ext-tang2-242"
     ],
     "咏梅": [
       "ext-songci-043"
@@ -1987,6 +1993,7 @@
       "zengwang",
       "ext-tang2-047",
       "ext-tang-049",
+      "ext-tang2-237",
       "ext-tang2-179",
       "ext-tang2-180",
       "ext-hanwei-011",
@@ -2061,7 +2068,6 @@
       "ext-tang2-189",
       "ext-tang2-053",
       "ext-tang2-188",
-      "ext-tang2-051",
       "ext-tang2-029",
       "ext-tang2-031",
       "ext-tang2-030",
@@ -2306,7 +2312,6 @@
       "ext-tang2-046",
       "ext-tang2-049",
       "ext-tang2-216",
-      "ext-tang2-185",
       "ext-tang2-098",
       "ext-tang2-058",
       "ext-tang2-050",
@@ -2494,7 +2499,6 @@
       "ext-tang-033",
       "ext-tang2-021",
       "ext-tang-011",
-      "ext-tang2-128",
       "ext-hanwei-023",
       "ext-tang2-109",
       "ext-tang2-110",
@@ -2661,6 +2665,7 @@
       "ext-songci-026",
       "ext-tang-016",
       "ext-hanwei-015",
+      "ext-tang2-241",
       "ext-tang-010",
       "ext-tang-060",
       "ext-songci-041",
@@ -2898,7 +2903,6 @@
       "ext-tang-065",
       "ext-shijing-020",
       "ext-songci-031",
-      "ext-tang2-061",
       "ext-shijing-007",
       "ext-songci-011",
       "yuqishu",
@@ -3043,6 +3047,7 @@
       "ext-yuanqu-016"
     ],
     "科举": [
+      "ext-tang2-241",
       "ext-tang-043"
     ],
     "童趣": [
@@ -3270,6 +3275,7 @@
       "caiwei",
       "ext-tang2-205",
       "ext-tang2-163",
+      "ext-tang2-242",
       "ext-tang2-113",
       "ext-tang2-117",
       "ext-tang2-090",
@@ -3280,7 +3286,6 @@
       "ext-tang-036",
       "ext-tang-032",
       "ext-tang2-120",
-      "ext-tang2-177",
       "ext-tang-006",
       "ext-tang2-234",
       "ext-tang2-111",
@@ -3323,7 +3328,6 @@
       "ext-tang2-007",
       "ext-tang2-107",
       "ext-tang2-106",
-      "ext-tang2-095",
       "ext-tang2-160",
       "ext-tang2-075",
       "ext-tang2-223",
@@ -3346,8 +3350,9 @@
       "ext-tang-002",
       "ext-tang2-069",
       "ext-tang2-162",
-      "ext-tang2-235",
+      "ext-tang2-095",
       "ext-tang2-196",
+      "ext-tang2-238",
       "ext-tang2-044",
       "ext-tang2-070",
       "ext-tang2-035",
@@ -3419,9 +3424,11 @@
       "zhuliguan",
       "yinjiujiusan",
       "ext-yuanqu-011",
+      "ext-tang2-239",
       "ext-tang-037",
       "ext-yuanqu-005",
-      "ext-hanwei-010"
+      "ext-hanwei-010",
+      "ext-tang2-240"
     ],
     "雅趣": [
       "huxinting"
@@ -26115,6 +26122,76 @@
       "volume": "唐诗"
     },
     {
+      "_path": "poems/课外/唐诗/南园十三首·其五.md",
+      "author": "李贺",
+      "authorDied": 816,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 3,
+      "dynasty": "唐",
+      "emotion": "渴望建功立业的豪情与怀才不遇的愤激",
+      "examFreq": 0.1,
+      "form": "七绝",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-242",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "男儿何不带吴钩收取关山五十州",
+        "请君暂上凌烟阁若个书生万户侯"
+      ],
+      "linesPunct": [
+        "男儿何不带吴钩，收取关山五十州。",
+        "请君暂上凌烟阁，若个书生万户侯？"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "咏怀",
+        "边塞",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "设问",
+        "用典"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "咏怀",
+        "边塞"
+      ],
+      "title": "南园十三首·其五",
+      "volume": "唐诗"
+    },
+    {
       "_path": "poems/课外/宋词/卜算子·不是爱风尘.md",
       "author": "严蕊",
       "authorDied": null,
@@ -31103,74 +31180,6 @@
       "volume": "宋词"
     },
     {
-      "_path": "poems/课外/唐诗/婆罗门.md",
-      "author": "杨敬述进",
-      "authorDied": 907,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "由诗中景物与情怀自然生发。",
-      "examFreq": 0.1,
-      "form": "七言绝句",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-177",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "回乐峰前沙似雪受降城外月如霜",
-        "不知何处吹芦管一夜征人尽望乡"
-      ],
-      "linesPunct": [
-        "回乐峰前沙似雪，受降城外月如霜。",
-        "不知何处吹芦管？一夜征人尽望乡。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        1
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "边塞",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "边塞"
-      ],
-      "title": "婆罗门",
-      "volume": "唐诗"
-    },
-    {
       "_path": "poems/课外/宋词/婆罗门令·昨宵里恁和衣.md",
       "author": "柳永",
       "authorDied": 1053,
@@ -34586,6 +34595,146 @@
       "volume": "汉魏六朝"
     },
     {
+      "_path": "poems/课外/唐诗/山中留客.md",
+      "author": "张旭",
+      "authorDied": 759,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 2,
+      "dynasty": "唐",
+      "emotion": "对山中春色的流连与对客人的殷勤挽留",
+      "examFreq": 0.1,
+      "form": "七绝",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-237",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "山光物态弄春晖莫为轻阴便拟归",
+        "纵使晴明无雨色入云深处亦沾衣"
+      ],
+      "linesPunct": [
+        "山光物态弄春晖，莫为轻阴便拟归。",
+        "纵使晴明无雨色，入云深处亦沾衣。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "写景",
+        "哲理",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "借景说理",
+        "以景结情"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "写景",
+        "哲理"
+      ],
+      "title": "山中留客",
+      "volume": "唐诗"
+    },
+    {
+      "_path": "poems/课外/唐诗/山中问答.md",
+      "author": "李白",
+      "authorDied": 762,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 2,
+      "dynasty": "唐",
+      "emotion": "栖居山林的闲适自得与超然尘外",
+      "examFreq": 0.1,
+      "form": "七绝",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-239",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "问余何意栖碧山笑而不答心自闲",
+        "桃花流水窅然去别有天地非人间"
+      ],
+      "linesPunct": [
+        "问余何意栖碧山，笑而不答心自闲。",
+        "桃花流水窅然去，别有天地非人间。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "隐逸",
+        "山水",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "设问作答",
+        "以景结情"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "隐逸",
+        "写景"
+      ],
+      "title": "山中问答",
+      "volume": "唐诗"
+    },
+    {
       "_path": "poems/课外/元曲/山坡羊·北邙山怀古.md",
       "author": "张养浩",
       "authorDied": 1329,
@@ -35942,74 +36091,6 @@
         "山水"
       ],
       "title": "庐山谣寄卢侍御虚舟",
-      "volume": "唐诗"
-    },
-    {
-      "_path": "poems/课外/唐诗/度南涧.md",
-      "author": "蔡襄",
-      "authorDied": 907,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "由诗中景物与情怀自然生发。",
-      "examFreq": 0.1,
-      "form": "七言绝句",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-185",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "隠隠飞桥隔野烟石矶西畔问渔船",
-        "桃花尽日随流水洞在清溪何处边"
-      ],
-      "linesPunct": [
-        "隠隠飞桥隔野烟，石矶西畔问渔船。",
-        "桃花尽日随流水，洞在清溪何处边。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "山水",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "山水"
-      ],
-      "title": "度南涧",
       "volume": "唐诗"
     },
     {
@@ -41839,84 +41920,6 @@
       "volume": "汉魏六朝"
     },
     {
-      "_path": "poems/课外/唐诗/李端公.md",
-      "author": "卢纶",
-      "authorDied": 799,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "由诗中景物与情怀自然生发。",
-      "examFreq": 0.1,
-      "form": "五言律诗",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-095",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "故关衰草遍离别自堪悲",
-        "路出寒云外人归暮雪时",
-        "少孤为客早多难识君迟",
-        "掩泪空相向风尘何处期"
-      ],
-      "linesPunct": [
-        "故关衰草遍，离别自堪悲。",
-        "路出寒云外，人归暮雪时。",
-        "少孤为客早，多难识君迟。",
-        "掩泪空相向，风尘何处期。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          2,
-          3
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2,
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "送别",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "送别"
-      ],
-      "title": "李端公",
-      "volume": "唐诗"
-    },
-    {
       "_path": "poems/课外/唐诗/杜少府之任蜀州.md",
       "author": "王勃",
       "authorDied": 676,
@@ -47675,6 +47678,76 @@
       ],
       "title": "登池上楼",
       "volume": "汉魏六朝"
+    },
+    {
+      "_path": "poems/课外/唐诗/登科后.md",
+      "author": "孟郊",
+      "authorDied": 814,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 2,
+      "dynasty": "唐",
+      "emotion": "进士及第后扬眉吐气的欣喜与畅快",
+      "examFreq": 0.1,
+      "form": "七绝",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-241",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "昔日龌龊不足夸今朝放荡思无涯",
+        "春风得意马蹄疾一日看尽长安花"
+      ],
+      "linesPunct": [
+        "昔日龌龊不足夸，今朝放荡思无涯。",
+        "春风得意马蹄疾，一日看尽长安花。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "科举",
+        "抒怀",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "直抒胸臆",
+        "夸张"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "科举",
+        "抒怀"
+      ],
+      "title": "登科后",
+      "volume": "唐诗"
     },
     {
       "_path": "poems/课外/唐诗/登金陵凤凰台.md",
@@ -55501,142 +55574,6 @@
       "volume": "唐诗"
     },
     {
-      "_path": "poems/课外/唐诗/近试上张籍水部.md",
-      "author": "朱庆余",
-      "authorDied": 907,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "由诗中景物与情怀自然生发。",
-      "examFreq": 0.1,
-      "form": "七言绝句",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-051",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "洞房昨夜停红烛待晓堂前拜舅姑",
-        "[妆]罢低声问夫壻画眉深浅入时无"
-      ],
-      "linesPunct": [
-        "洞房昨夜停红烛，待晓堂前拜舅姑。",
-        "[妆]罢低声问夫壻，画眉深浅入时无。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "唐诗名篇",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "唐诗名篇"
-      ],
-      "title": "近试上张籍水部",
-      "volume": "唐诗"
-    },
-    {
-      "_path": "poems/课外/唐诗/还乡偶书  其二.md",
-      "author": "黄拱",
-      "authorDied": 907,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "由诗中景物与情怀自然生发。",
-      "examFreq": 0.1,
-      "form": "七言绝句",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-128",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "少小离家老大回乡音难改鬓毛衰",
-        "儿童相见不相识借问客从何处来"
-      ],
-      "linesPunct": [
-        "少小离家老大回，乡音难改鬓毛衰。",
-        "儿童相见不相识，借问客从何处来。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "思乡",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "思乡"
-      ],
-      "title": "还乡偶书  其二",
-      "volume": "唐诗"
-    },
-    {
       "_path": "poems/课外/宋词/迷仙引·才过笄年初绾.md",
       "author": "柳永",
       "authorDied": 1053,
@@ -56235,8 +56172,8 @@
     },
     {
       "_path": "poems/课外/唐诗/送李端.md",
-      "author": "严维",
-      "authorDied": 907,
+      "author": "卢纶",
+      "authorDied": 799,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -56254,20 +56191,20 @@
       "gaokaoSince": null,
       "grade": null,
       "hasFulltext": true,
-      "id": "ext-tang2-235",
+      "id": "ext-tang2-095",
       "irregular": null,
       "license": "public-domain",
       "lines": [
-        "故关衰草遍离别正堪悲",
+        "故关衰草遍离别自堪悲",
         "路出寒云外人归暮雪时",
         "少孤为客早多难识君迟",
-        "揜泣空相向风尘何所期"
+        "掩泪空相向风尘何处期"
       ],
       "linesPunct": [
-        "故关衰草遍，离别正堪悲。",
+        "故关衰草遍，离别自堪悲。",
         "路出寒云外，人归暮雪时。",
         "少孤为客早，多难识君迟。",
-        "揜泣空相向，风尘何所期。"
+        "掩泪空相向，风尘何处期。"
       ],
       "pairs": [
         [
@@ -56427,6 +56364,75 @@
         "送别"
       ],
       "title": "送杨氏女",
+      "volume": "唐诗"
+    },
+    {
+      "_path": "poems/课外/唐诗/送柴侍御.md",
+      "author": "王昌龄",
+      "authorDied": 757,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 2,
+      "dynasty": "唐",
+      "emotion": "送别友人的豁达慰藉与深厚情谊",
+      "examFreq": 0.1,
+      "form": "七绝",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-238",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "沅水通波接武冈送君不觉有离伤",
+        "青山一道同云雨明月何曾是两乡"
+      ],
+      "linesPunct": [
+        "沅水通波接武冈，送君不觉有离伤。",
+        "青山一道同云雨，明月何曾是两乡。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "送别",
+        "友情",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "以景寄情",
+        "反问"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "送别"
+      ],
+      "title": "送柴侍御",
       "volume": "唐诗"
     },
     {
@@ -60582,74 +60588,6 @@
       "volume": "唐诗"
     },
     {
-      "_path": "poems/课外/唐诗/颂古三十二首  其二三.md",
-      "author": "释明辩",
-      "authorDied": 907,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "由诗中景物与情怀自然生发。",
-      "examFreq": 0.1,
-      "form": "五言绝句",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-061",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "打起黄莺儿莫教枝上啼",
-        "几回惊妾梦不得到辽西"
-      ],
-      "linesPunct": [
-        "打起黄莺儿，莫教枝上啼。",
-        "几回惊妾梦，不得到辽西。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "爱情",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "爱情"
-      ],
-      "title": "颂古三十二首  其二三",
-      "volume": "唐诗"
-    },
-    {
       "_path": "poems/课外/唐诗/题乌江亭.md",
       "author": "杜牧",
       "authorDied": 852,
@@ -60788,6 +60726,86 @@
         "思乡"
       ],
       "title": "题大庾岭北驿",
+      "volume": "唐诗"
+    },
+    {
+      "_path": "poems/课外/唐诗/题李凝幽居.md",
+      "author": "贾岛",
+      "authorDied": 843,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 3,
+      "dynasty": "唐",
+      "emotion": "拜访友人不遇的怅惘与对幽居生活的向往",
+      "examFreq": 0.1,
+      "form": "五言律诗",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-240",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "闲居少邻并草径入荒园",
+        "鸟宿池边树僧敲月下门",
+        "过桥分野色移石动云根",
+        "暂去还来此幽期不负言"
+      ],
+      "linesPunct": [
+        "闲居少邻并，草径入荒园。",
+        "鸟宿池边树，僧敲月下门。",
+        "过桥分野色，移石动云根。",
+        "暂去还来此，幽期不负言。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "隐逸",
+        "友情",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "以动衬静",
+        "炼字"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "隐逸",
+        "友情"
+      ],
+      "title": "题李凝幽居",
       "volume": "唐诗"
     },
     {
