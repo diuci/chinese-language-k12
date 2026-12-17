@@ -1,0 +1,21 @@
+{
+  "items": [
+    { "id": "work-shiji", "title": "史记", "workType": "史书", "author": "司马迁", "era": "西汉", "oneLine": "中国第一部纪传体通史，记了从上古到汉武帝时期的历史。", "classicsGuideId": "classic-shiji", "literatureNodeIds": ["lit-05-shiji-hanshu"], "sourceUrl": "https://zh.wikisource.org/wiki/史記" },
+    { "id": "work-zhanguoce", "title": "战国策", "workType": "史书", "author": "刘向 编订", "era": "西汉", "oneLine": "记录战国时期谋臣策士言行的国别体史书，也保存了许多寓言故事。", "classicsGuideId": "", "literatureNodeIds": ["lit-02-xianqin-prose"], "sourceUrl": "https://zh.wikisource.org/wiki/戰國策" },
+    { "id": "work-shanhaijing", "title": "山海经", "workType": "神话地理", "author": "佚名", "era": "先秦", "oneLine": "保存大量上古神话与地理物产传说的古代典籍。", "classicsGuideId": "", "literatureNodeIds": ["lit-01-xianqin-myth"], "sourceUrl": "https://zh.wikisource.org/wiki/山海經" },
+    { "id": "work-sanwuliji", "title": "三五历纪", "workType": "古籍", "author": "徐整", "era": "三国吴", "oneLine": "记载盘古开天神话的早期文献，原书已散佚，今存辑本。", "classicsGuideId": "", "literatureNodeIds": ["lit-01-xianqin-myth"], "sourceUrl": "" },
+    { "id": "work-huainanzi", "title": "淮南子", "workType": "诸子", "author": "刘安及门客", "era": "西汉", "oneLine": "西汉淮南王刘安组织编撰的著作，保存了女娲补天等神话。", "classicsGuideId": "", "literatureNodeIds": ["lit-02-xianqin-prose"], "sourceUrl": "https://zh.wikisource.org/wiki/淮南子" },
+    { "id": "work-liezi", "title": "列子", "workType": "诸子", "author": "列御寇（传）", "era": "战国", "oneLine": "道家典籍，保存愚公移山、杞人忧天等寓言。", "classicsGuideId": "", "literatureNodeIds": ["lit-02-xianqin-prose"], "sourceUrl": "https://zh.wikisource.org/wiki/列子" },
+    { "id": "work-hanfeizi", "title": "韩非子", "workType": "诸子", "author": "韩非", "era": "战国", "oneLine": "法家代表作，用大量寓言说明治国和做事的道理。", "classicsGuideId": "", "literatureNodeIds": ["lit-02-xianqin-prose"], "sourceUrl": "https://zh.wikisource.org/wiki/韓非子" },
+    { "id": "work-lvshi-chunqiu", "title": "吕氏春秋", "workType": "诸子", "author": "吕不韦门客 编", "era": "战国末", "oneLine": "秦相吕不韦组织门客编成的著作，保存刻舟求剑、掩耳盗铃等寓言。", "classicsGuideId": "", "literatureNodeIds": ["lit-02-xianqin-prose"], "sourceUrl": "https://zh.wikisource.org/wiki/呂氏春秋" },
+    { "id": "work-zhuangzi", "title": "庄子", "workType": "诸子", "author": "庄周", "era": "战国", "oneLine": "道家经典，想象奇崛，井底之蛙、庖丁解牛等寓言都出自这里。", "classicsGuideId": "classic-zhuangzi", "literatureNodeIds": ["lit-02-xianqin-prose"], "sourceUrl": "https://zh.wikisource.org/wiki/莊子" },
+    { "id": "work-shishuoxinyu", "title": "世说新语", "workType": "笔记小说", "author": "刘义庆 编", "era": "南朝宋", "oneLine": "记录汉末至魏晋名士言行轶事的笔记小说，留下许多少年故事和成语。", "classicsGuideId": "classic-shishuoxinyu", "literatureNodeIds": ["lit-06-jianan"], "sourceUrl": "https://zh.wikisource.org/wiki/世說新語" },
+    { "id": "work-sanguozhi", "title": "三国志", "workType": "史书", "author": "陈寿", "era": "西晋", "oneLine": "记载魏蜀吴三国历史的纪传体史书，南朝裴松之为它作注，补充了大量材料。", "classicsGuideId": "", "literatureNodeIds": ["lit-06-jianan"], "sourceUrl": "https://zh.wikisource.org/wiki/三國志" },
+    { "id": "work-sanguoyanyi", "title": "三国演义", "workType": "古典小说", "author": "罗贯中", "era": "元末明初", "oneLine": "以三国历史为背景的长篇章回小说，许多精彩情节是文学创作，不等于史书。", "classicsGuideId": "classic-sanguo", "literatureNodeIds": ["lit-22-mingqing-fiction"], "sourceUrl": "https://zh.wikisource.org/wiki/三國演義" },
+    { "id": "work-xiyouji", "title": "西游记", "workType": "古典小说", "author": "吴承恩", "era": "明代", "oneLine": "写唐僧师徒西天取经的神魔小说，美猴王出世出自第一回。", "classicsGuideId": "classic-xiyouji", "literatureNodeIds": ["lit-22-mingqing-fiction"], "sourceUrl": "https://zh.wikisource.org/wiki/西遊記" },
+    { "id": "work-sushi-wenji", "title": "苏轼文集", "workType": "诗文", "author": "苏轼", "era": "北宋", "oneLine": "北宋文学家苏轼的诗文集，《文与可画筼筜谷偃竹记》记录了他的画竹经验。", "classicsGuideId": "", "literatureNodeIds": ["lit-16-beisong-shu"], "sourceUrl": "" },
+    { "id": "work-mengjiao-shi", "title": "孟郊诗集", "workType": "诗文", "author": "孟郊", "era": "唐", "oneLine": "唐代诗人孟郊的诗集，《登科后》写尽考中进士的喜悦。", "classicsGuideId": "", "literatureNodeIds": ["lit-13-zhongtang"], "sourceUrl": "" },
+    { "id": "work-wangbo-wenji", "title": "王子安集", "workType": "诗文", "author": "王勃", "era": "唐", "oneLine": "初唐文学家王勃的诗文集，《滕王阁序》是其中的名篇。", "classicsGuideId": "", "literatureNodeIds": ["lit-09-chutang"], "sourceUrl": "" },
+    { "id": "work-ouyangxiu-wenji", "title": "欧阳文忠公集", "workType": "诗文", "author": "欧阳修", "era": "北宋", "oneLine": "北宋文学家欧阳修的文集，《醉翁亭记》写滁州山间四时之景。", "classicsGuideId": "", "literatureNodeIds": ["lit-16-beisong-shu"], "sourceUrl": "" }
+  ]
+}
