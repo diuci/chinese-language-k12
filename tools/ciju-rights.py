@@ -4,7 +4,7 @@
 
 输入：data/ciju.json（存量 7910 条）、data/mingju.json（诗文摘句 300 条）
 输出：
-  data/ciju-public.json   公开口径（仅 verified_public + 新产公版摘句 300）
+  data/ciju-public.json   公开口径（仅 verified_public + 仓内公版古诗文摘句 300）
   data/ciju-rights.json   全量判级台账（pending 必须为 0）
   archive/ciju-offline/ledger.json  下架留档（id/作者/年代/判断依据）
   docs/ciju-rights.md     生成式核验报告
@@ -281,7 +281,7 @@ def build_all():
         '- `orphan`：**%d** 条（外国/无年代等无逐条公版凭证，留档下架）' % counts.get('orphan', 0),
         '- `pending`：**0** 条', '',
         '## 公开口径', '',
-        '积累馆只读取 `data/ciju-public.json`：存量可证公版 %d 条 + 新产公版诗文摘句 %d 条 = **%d** 条。'
+        '积累馆只读取 `data/ciju-public.json`：存量可证公版 %d 条 + 从仓内公版古诗文选编的摘句 %d 条 = **%d** 条。'
         % (counts.get('verified_public', 0), len(new_quotes), len(public_pieces)), '',
         '其余 %d 条以 id 清单形式留档于 `archive/ciju-offline/ledger.json`，不上站点、不进搜索。' % len(offline), '',
         '## 规则', '',
@@ -314,7 +314,7 @@ def build():
     if len(public['pieces']) < 300:
         die('公开词句过少')
     write_all(payload(public, ledger, archive, report))
-    print('[ciju-rights] 判级 %d 条：verified_public %d / removed %d / orphan %d，pending 0；新产公版 %d → 公开 %d'
+    print('[ciju-rights] 判级 %d 条：verified_public %d / removed %d / orphan %d，pending 0；仓内公版摘句 %d → 公开 %d'
           % (ledger['total'], ledger['tiers']['verified_public'], ledger['tiers']['removed'],
              ledger['tiers']['orphan'], ledger['newPublicQuotes'], ledger['publicTotal']))
 
