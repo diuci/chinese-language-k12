@@ -23,6 +23,7 @@ RIGHTS = ROOT / 'data' / 'ciju-rights.json'
 ARCHIVE = ROOT / 'archive' / 'ciju-offline' / 'ledger.json'
 REPORT = ROOT / 'docs' / 'ciju-rights.md'
 MINGJU = ROOT / 'data' / 'mingju.json'
+from ciju_scenes import enrich, SCENE_KEYWORDS, TARGET as SCENE_TARGET
 POEMS_DIR = ROOT / 'poems'
 
 # 中国古典（1911 年前）朝代名单：作品原文进入公有领域。
@@ -248,6 +249,7 @@ def build_all():
     public_pieces = verified + new_quotes
     public = dict(ciju)
     public['pieces'] = public_pieces
+    scene_added, scene_after = enrich(public)
     public['counts'] = dict(ciju.get('counts', {}))
     public['counts'].update({'pieces': len(public_pieces), 'publicPieces': len(public_pieces),
                              'archivedPieces': len(offline), 'newPublicQuotes': len(new_quotes)})
@@ -286,7 +288,8 @@ def build_all():
         '- L1：中国古典朝代白名单（先秦至清）→ `verified_public`；',
         '- 现代/近现代/20 世纪、21 世纪 → `removed`；',
         '- 外国来源或年代缺失 → `orphan`；',
-        '- 新产好句取自 `data/mingju.json` 300 条公版诗文摘句，逐条附作者、篇名、朝代与译文。', '',
+        '- 新产好句取自 `data/mingju.json` 300 条公版诗文摘句，逐条附作者、篇名、朝代与译文。',
+        '- 场景补短板：对 %d 个目标场景以语义关键词为既有公版名句补挂场景标签，使每场景至少 %d 句（不新增、不改写原文）。' % (len(SCENE_KEYWORDS), SCENE_TARGET), '',
     ])
     return public, ledger, archive, report
 

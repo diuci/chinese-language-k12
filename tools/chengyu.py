@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""阶段 4 · 成语典故 150 个（出处公版原文 + 自述故事 + 现代用法 + 自造例句）。
+"""阶段 4 · 成语典故 500 个（出处公版原文 + 自述故事 + 现代用法 + 自造例句）。
 
 出处原文属公版；故事、用法、例句为本站自撰（CC BY 4.0）。
 产物：chengyu/<成语>.md + data/chengyu.json + data/chengyu-checksums.json。
@@ -30,6 +30,9 @@ def load_items():
             'sourceUrl': 'https://zh.wikisource.org/wiki/' + word,
             'verification': '原文逐条核校 + 自述原创',
         })
+    extra = ROOT / 'data' / '_expansion' / 'chengyu_extra.json'
+    if extra.exists():
+        items.extend(json.loads(extra.read_text(encoding='utf-8')))
     return items
 
 def md_text(it):
@@ -53,7 +56,7 @@ def sums(items):
 
 def validate(items):
     probs = []
-    if len(items) != 150: probs.append('条数 %d != 150' % len(items))
+    if len(items) != 500: probs.append('条数 %d != 500' % len(items))
     if len({x['word'] for x in items}) != len(items): probs.append('成语重复')
     if len({x['id'] for x in items}) != len(items): probs.append('id 重复')
     for x in items:
@@ -86,12 +89,12 @@ def check():
     if probs:
         for p in probs[:12]: print('[chengyu] CHECK FAIL: ' + p)
         die('成语典故校验失败 %d 处' % len(probs))
-    print('[chengyu] --check 通过：150 个，出处原文/故事/用法/例句齐备，产物一致')
+    print('[chengyu] --check 通过：500 个，出处原文/故事/用法/例句齐备，产物一致')
 
 def selftest():
     items = load_items()
     bad = [{'id': 'x', 'word': '画蛇添足', 'pinyin': 'huà shé tiān zú', 'source': '战国策', 'sourceQuote': '', 'story': '', 'usage': '', 'example': ''}]
-    ok = [len(items) == 150, not validate(items), bool(validate(bad)), all(x['word'] in x['example'] for x in items)]
+    ok = [len(items) == 500, not validate(items), bool(validate(bad)), all(x['word'] in x['example'] for x in items)]
     if not all(ok): die('selftest 失败: %r' % ok)
     print('[chengyu] selftest 通过：配额、字段非空、坏例子拦截与例句含成语都试到了')
     return 0

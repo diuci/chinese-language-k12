@@ -733,7 +733,7 @@ def validate_extension(ext_poems, all_poems):
     """
     import hashlib
     problems = []
-    want = {'唐诗': 70, '宋词': 50, '诗经楚辞': 20, '汉魏六朝': 30, '元曲': 17}
+    want = {'唐诗': 306, '宋词': 114, '诗经楚辞': 20, '汉魏六朝': 30, '元曲': 17}
     if len(ext_poems) != sum(want.values()):
         problems.append('扩展库应为 %d 篇，实际 %d 篇' % (sum(want.values()), len(ext_poems)))
     counts = {}

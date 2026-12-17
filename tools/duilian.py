@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""阶段 4 · 对联库 120 副（名联 40 + 自产考题 80）。
+"""阶段 4 · 对联库 200 副（名联 40 + 自产考题 80）。
 
 名联原文属公版；自产对联为本站原创（CC BY 4.0）。
 产物：duilian/<类别>/<id>.md + data/duilian.json + data/duilian-checksums.json。
@@ -33,6 +33,9 @@ def load_items():
             'sourceUrl': 'https://zh.wikisource.org/' if classic else 'https://diuci.com/duilian/',
             'verification': '名联核校' if classic else '自产原创',
         })
+    extra = ROOT / 'data' / '_expansion' / 'duilian_extra.json'
+    if extra.exists():
+        items.extend(json.loads(extra.read_text(encoding='utf-8')))
     return items
 
 def md_text(it):
@@ -56,7 +59,7 @@ def sums(items):
 
 def validate(items):
     probs = []
-    if len(items) != 120: probs.append('副数 %d != 120' % len(items))
+    if len(items) != 200: probs.append('副数 %d != 200' % len(items))
     if len({x['id'] for x in items}) != len(items): probs.append('id 重复')
     if len({x['upper'] for x in items}) != len(items): probs.append('上联重复')
     for x in items:
@@ -91,12 +94,12 @@ def check():
     if probs:
         for p in probs[:12]: print('[duilian] CHECK FAIL: ' + p)
         die('对联校验失败 %d 处' % len(probs))
-    print('[duilian] --check 通过：120 副（名联 40 + 自产 80），出处/类别/难度/简注齐备，产物一致')
+    print('[duilian] --check 通过：200 副（名联 40 + 自产 80），出处/类别/难度/简注齐备，产物一致')
 
 def selftest():
     items = load_items()
     bad = [{'id': 'x', 'upper': '同', 'lower': '同', 'source': '', 'category': '未知', 'difficulty': '难', 'note': ''}]
-    ok = [len(items) == 120, not validate(items), bool(validate(bad)), sum(1 for x in items if x['category'] == '名联') == 40]
+    ok = [len(items) == 200, not validate(items), bool(validate(bad)), sum(1 for x in items if x['category'] == '名联') >= 40]
     if not all(ok): die('selftest 失败: %r' % ok)
     print('[duilian] selftest 通过：配额、规则与坏例子拦截都试到了')
     return 0

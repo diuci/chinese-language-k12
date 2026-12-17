@@ -18,6 +18,8 @@ MANIFEST = ROOT / 'data' / 'ext-poems.json'
 
 CATS = [
     ('唐诗', 'ext-tang', 'ext_data_tang', '唐', 70, 'S9', 'https://zh.wikisource.org/wiki/全唐詩', 907),
+    ('唐诗', 'ext-tang2', 'ext_data_tang2', '唐', 236, 'S9', 'https://zh.wikisource.org/wiki/全唐詩', 907),
+    ('宋词', 'ext-songci2', 'ext_data_songci2', '宋', 64, 'S9', 'https://zh.wikisource.org/wiki/全宋詞', 1279),
     ('宋词', 'ext-songci', 'ext_data_songci', '宋', 50, 'S9', 'https://zh.wikisource.org/wiki/全宋詞', 1279),
     ('诗经楚辞', 'ext-shijing', 'ext_data_shijing', '先秦', 20, 'S9', 'https://zh.wikisource.org/wiki/詩經', -476),
     ('汉魏六朝', 'ext-hanwei', 'ext_data_hanwei', '汉魏六朝', 30, 'S9', 'https://zh.wikisource.org/wiki/古詩源', 581),
@@ -34,7 +36,7 @@ def load_all():
     items = []
     for cat, prefix, modname, dynasty, want, src, url, era_end in CATS:
         mod = importlib.import_module(modname)
-        rows = getattr(mod, {'ext_data_tang': 'T', 'ext_data_songci': 'C',
+        rows = getattr(mod, {'ext_data_tang': 'T', 'ext_data_tang2': 'T', 'ext_data_songci': 'C', 'ext_data_songci2': 'C',
                              'ext_data_shijing': 'S', 'ext_data_hanwei': 'H',
                              'ext_data_yuanqu': 'Q'}[modname])
         if len(rows) != want:
@@ -216,9 +218,9 @@ def check(items):
 def selftest():
     items = load_all()
     must = []
-    must.append(len(items) == 187)
-    must.append(sum(1 for x in items if x['category'] == '唐诗') == 70)
-    must.append(sum(1 for x in items if x['category'] == '宋词') == 50)
+    must.append(len(items) == 487)
+    must.append(sum(1 for x in items if x['category'] == '唐诗') == 306)
+    must.append(sum(1 for x in items if x['category'] == '宋词') == 114)
     must.append(sum(1 for x in items if x['category'] == '诗经楚辞') == 20)
     must.append(sum(1 for x in items if x['category'] == '汉魏六朝') == 30)
     must.append(sum(1 for x in items if x['category'] == '元曲') == 17)
