@@ -17,6 +17,7 @@
 
 import re
 import sys
+import unicodedata
 import zipfile
 from pathlib import Path
 from urllib.request import urlretrieve
@@ -99,7 +100,8 @@ def collect_chars():
         text = md.read_text(encoding='utf-8')
         body = text.split('---', 2)[-1]
         for ch in body:
-            if '㐀' <= ch <= '鿿':
+            # 含扩展 A–I（如 𬴊 U+2CD0A、𬬻 U+2CB3B），不能只收基本区。
+            if unicodedata.name(ch, '').startswith('CJK UNIFIED IDEOGRAPH'):
                 chars.add(ch)
     return chars
 
