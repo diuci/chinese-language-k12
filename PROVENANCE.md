@@ -314,15 +314,15 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang2-165 | 丽人行 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-tang-056 | 乌衣巷 | 刘禹锡 | 唐 | 卒 842 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang-067 | 乐游原 | 李商隐 | 唐 | 卒 858 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
-| ext-tang2-078 | 九日登望仙台呈刘明府容 | 崔曙 | 唐 | 卒 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-078 | 九日登望仙台呈刘明府容 | 崔曙 | 唐 | 卒 739 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-shijing-015 | 九歌·国殇 | 屈原 | 先秦 | 卒 公元前 278 | public-domain | S9 | 楚辞 | 课外 · 诗经楚辞 |
 | ext-shijing-018 | 九歌·少司命 | 屈原 | 先秦 | 卒 公元前 278 | public-domain | S9 | 楚辞 | 课外 · 诗经楚辞 |
 | ext-shijing-016 | 九歌·山鬼 | 屈原 | 先秦 | 卒 公元前 278 | public-domain | S9 | 楚辞 | 课外 · 诗经楚辞 |
 | ext-shijing-017 | 九歌·湘夫人 | 屈原 | 先秦 | 卒 公元前 278 | public-domain | S9 | 楚辞 | 课外 · 诗经楚辞 |
 | ext-shijing-019 | 九章·橘颂 | 屈原 | 先秦 | 卒 公元前 278 | public-domain | S9 | 楚辞 | 课外 · 诗经楚辞 |
-| ext-tang2-205 | 书边事 | 张乔 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-205 | 书边事 | 张乔 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-017 | 于易水送人 | 骆宾王 | 唐 | 卒 684 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
-| ext-tang2-066 | 云阳馆与韩绅宿别 | 司空曙 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-066 | 云阳馆与韩绅宿别 | 司空曙 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-yuanqu-011 | 人月圆·山中书事 | 张可久 | 元 | 年代上限 1368 | public-domain | S9 | 曲 | 课外 · 元曲 |
 | ext-shijing-009 | 伐檀 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
 | ext-songci2-044 | 传花枝·平生自负风流 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
@@ -341,7 +341,7 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-songci2-027 | 凤衔杯·有美瑶卿能染 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-028 | 凤衔杯·追悔当初孤深 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-shijing-008 | 出其东门 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
-| ext-tang2-184 | 列女操 | 孟郊 | 唐 | 卒 907 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-184 | 列女操 | 孟郊 | 唐 | 卒 814 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-tang2-225 | 初发扬子寄元大校书 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-130 | 利州南渡 | 温庭筠 | 唐 | 卒 866 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang2-150 | 别房太尉墓 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
@@ -357,21 +357,21 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang2-117 | 古意 | 李颀 | 唐 | 卒 751 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
 | ext-tang2-034 | 古意呈补阙乔知之 | 沈佺期 | 唐 | 卒 713 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-tang2-174 | 古柏行 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
-| ext-tang2-023 | 台城 | 韦庄 | 唐 | 卒 907 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
-| ext-tang2-121 | 同从弟销南斋玩月忆山阴崔少府 | 王昌龄 | 唐 | 卒 756 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
-| ext-tang2-192 | 同题仙游观 | 韩翃 | 唐 | 卒 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-023 | 台城 | 韦庄 | 唐 | 卒 910 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
+| ext-tang2-121 | 同从弟销南斋玩月忆山阴崔少府 | 王昌龄 | 唐 | 卒 757 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
+| ext-tang2-192 | 同题仙游观 | 韩翃 | 唐 | 卒 788 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang-063 | 后宫词 | 白居易 | 唐 | 卒 846 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-shijing-005 | 君子于役 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
 | ext-tang2-116 | 听安万善吹觱篥歌 | 李颀 | 唐 | 卒 751 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
-| ext-tang2-068 | 听弹琴 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
-| ext-tang2-064 | 听筝 | 李端 | 唐 | 卒 907 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-068 | 听弹琴 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-064 | 听筝 | 李端 | 唐 | 年代上限 800 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
 | ext-tang2-118 | 听董大弹胡笳声兼寄语弄房给事 | 李颀 | 唐 | 卒 751 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
 | ext-tang-009 | 听蜀僧濬弹琴 | 李白 | 唐 | 卒 762 | public-domain | S9 | 五律 | 课外 · 唐诗 |
 | ext-tang2-183 | 和乐天春词 | 刘禹锡 | 唐 | 卒 842 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
-| ext-tang2-090 | 和张仆射塞下曲 一 | 卢纶 | 唐 | 卒 799 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
-| ext-tang2-092 | 和张仆射塞下曲 三 | 卢纶 | 唐 | 卒 799 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
-| ext-tang2-091 | 和张仆射塞下曲 二 | 卢纶 | 唐 | 卒 799 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
-| ext-tang2-093 | 和张仆射塞下曲 四 | 卢纶 | 唐 | 卒 799 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-090 | 和张仆射塞下曲 一 | 卢纶 | 唐 | 卒 780 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-092 | 和张仆射塞下曲 三 | 卢纶 | 唐 | 卒 780 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-091 | 和张仆射塞下曲 二 | 卢纶 | 唐 | 卒 780 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-093 | 和张仆射塞下曲 四 | 卢纶 | 唐 | 卒 780 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-tang2-161 | 和晋陵陆丞早春游望 | 杜审言 | 唐 | 卒 708 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-102 | 和贾舍人早朝大明宫之作 | 王维 | 唐 | 卒 761 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-hanwei-009 | 咏怀八十二首·其一 | 阮籍 | 汉魏六朝 | 卒 263 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
@@ -385,14 +385,14 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang-046 | 哥舒歌 | 西鄙人 | 唐 | 年代上限 907 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
 | ext-songci-045 | 唐多令·惜别 | 吴文英 | 宋 | 卒 1260 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci-038 | 唐多令·芦叶满汀洲 | 刘过 | 宋 | 卒 1206 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-067 | 喜外弟卢纶见宿 | 司空曙 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-062 | 喜见外弟又言别 | 李益 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-067 | 喜外弟卢纶见宿 | 司空曙 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-062 | 喜见外弟又言别 | 李益 | 唐 | 卒 829 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-yuanqu-001 | 四块玉·别情 | 关汉卿 | 元 | 年代上限 1368 | public-domain | S9 | 曲 | 课外 · 元曲 |
 | ext-tang2-001 | 在岳咏蝉 | 骆宾王 | 唐 | 卒 684 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-018 | 在狱咏蝉 | 骆宾王 | 唐 | 卒 684 | public-domain | S9 | 五律 | 课外 · 唐诗 |
 | ext-tang-036 | 塞上听吹笛 | 高适 | 唐 | 卒 765 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang-032 | 塞下曲·饮马渡秋水 | 王昌龄 | 唐 | 卒 757 | public-domain | S9 | 五古 | 课外 · 唐诗 |
-| ext-tang2-120 | 塞下曲四首 一 | 王昌龄 | 唐 | 卒 756 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-120 | 塞下曲四首 一 | 王昌龄 | 唐 | 卒 757 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-yuanqu-015 | 塞鸿秋·浔阳即景 | 周德清 | 元 | 年代上限 1368 | public-domain | S9 | 曲 | 课外 · 元曲 |
 | ext-tang2-080 | 夏日南亭怀辛大 | 孟浩然 | 唐 | 卒 740 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-198 | 夕次盱眙县 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
@@ -415,31 +415,31 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang2-212 | 子夜吴歌 春歌 | 李白 | 唐 | 卒 762 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-tang-006 | 子夜吴歌·秋歌 | 李白 | 唐 | 卒 762 | public-domain | S9 | 五古 | 课外 · 唐诗 |
 | ext-tang2-228 | 子夜四时歌四首 夏歌 | 李白 | 唐 | 卒 762 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
-| ext-tang2-134 | 孤鴈 二 | 崔涂 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-134 | 孤鴈 二 | 崔涂 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-songci2-045 | 定风波·伫立长堤淡荡 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-004 | 定风波·罗绮满城春欲 | 范仲淹 | 宋 | 卒 1052 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci-013 | 定风波·莫听穿林打叶声 | 苏轼 | 宋 | 卒 1101 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-089 | 客夜与故人偶集 | 戴叔伦 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-089 | 客夜与故人偶集 | 戴叔伦 | 唐 | 卒 789 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-218 | 宣州谢朓楼饯别校书叔云 | 李白 | 唐 | 卒 762 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
-| ext-tang2-024 | 宫词 | 薛逢 | 唐 | 卒 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
-| ext-tang2-136 | 宫词二首 一 | 张祜 | 唐 | 卒 849 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-024 | 宫词 | 薛逢 | 唐 | 年代上限 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-136 | 宫词二首 一 | 张祜 | 唐 | 卒 852 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
 | ext-tang-041 | 宫词二首·其一 | 张祜 | 唐 | 卒 852 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
-| ext-tang2-236 | 宫词五首 二 | 顾况 | 唐 | 卒 907 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
+| ext-tang2-236 | 宫词五首 二 | 顾况 | 唐 | 年代上限 907 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
 | ext-tang2-081 | 宿业师山房期丁大不至 | 孟浩然 | 唐 | 卒 740 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-151 | 宿府 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang-022 | 宿桐庐江寄广陵旧游 | 孟浩然 | 唐 | 卒 740 | public-domain | S9 | 五律 | 课外 · 唐诗 |
-| ext-tang2-124 | 宿王昌龄隐居 | 常建 | 唐 | 卒 907 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
+| ext-tang2-124 | 宿王昌龄隐居 | 常建 | 唐 | 年代上限 780 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang-068 | 宿骆氏亭寄怀崔雍崔衮 | 李商隐 | 唐 | 卒 858 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
-| ext-tang2-060 | 寄人 一 | 张泌 | 唐 | 卒 907 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-060 | 寄人 一 | 张泌 | 唐 | 年代上限 975 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang2-007 | 寄令狐郎中 | 李商隐 | 唐 | 卒 858 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang2-194 | 寄全椒山中道士 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-203 | 寄左省杜拾遗 | 岑参 | 唐 | 卒 770 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-193 | 寄李儋元锡 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-hanwei-022 | 寄王琳 | 庾信 | 汉魏六朝 | 卒 581 | public-domain | S9 | 五绝 | 课外 · 汉魏六朝 |
 | ext-tang2-173 | 寄韩谏议 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
-| ext-tang2-073 | 寻南溪常山道人隐居 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-107 | 寻西山隐者不遇 | 丘为 | 唐 | 卒 907 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
-| ext-tang2-182 | 寻陆鸿渐不遇 | 皎然 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-073 | 寻南溪常山道人隐居 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-107 | 寻西山隐者不遇 | 丘为 | 唐 | 年代上限 907 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
+| ext-tang2-182 | 寻陆鸿渐不遇 | 皎然 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-yuanqu-008 | 寿阳曲·潇湘夜雨 | 马致远 | 元 | 卒 1321 | public-domain | S9 | 曲 | 课外 · 元曲 |
 | ext-yuanqu-007 | 寿阳曲·远浦帆归 | 马致远 | 元 | 卒 1321 | public-domain | S9 | 曲 | 课外 · 元曲 |
 | ext-tang2-052 | 将赴吴兴登乐游原一绝 | 杜牧 | 唐 | 卒 852 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
@@ -460,20 +460,20 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang2-046 | 山石 | 韩愈 | 唐 | 卒 824 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
 | ext-tang2-087 | 岁暮归南山 | 孟浩然 | 唐 | 卒 740 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
 | ext-tang2-088 | 岁除夜有怀 | 孟浩然 | 唐 | 卒 740 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-106 | 崔九欲往南山马上口号与别 | 裴迪 | 唐 | 卒 907 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-106 | 崔九欲往南山马上口号与别 | 裴迪 | 唐 | 年代上限 907 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
 | ext-songci2-056 | 巫山一段云·六六真游洞三 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-058 | 巫山一段云·清旦朝金母斜 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-057 | 巫山一段云·琪树罗三殿金 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-060 | 巫山一段云·萧氏贤夫妇茅 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-059 | 巫山一段云·阆苑年华永嬉 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-049 | 已凉 | 韩偓 | 唐 | 卒 907 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
-| ext-tang2-135 | 巴山道中除夜书怀 | 崔涂 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-049 | 已凉 | 韩偓 | 唐 | 卒 923 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-135 | 巴山道中除夜书怀 | 崔涂 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-017 | 常娥 | 李商隐 | 唐 | 卒 858 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang2-216 | 庐山谣寄卢侍御虚舟 | 李白 | 唐 | 卒 762 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
 | ext-hanwei-014 | 归园田居·其三 | 陶渊明 | 汉魏六朝 | 卒 427 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
 | ext-tang2-098 | 归嵩山作 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-songci2-053 | 归朝欢·别岸扁舟三两 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-234 | 征怨 | 柳中庸 | 唐 | 卒 907 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-234 | 征怨 | 柳中庸 | 唐 | 年代上限 907 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-songci2-048 | 征部乐·雅欢幽会良辰 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-052 | 御街行·前时小饮春庭 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-051 | 御街行·燔柴烟断星河 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
@@ -496,8 +496,8 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-songci2-012 | 斗百花·满搦宫腰纤细 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-011 | 斗百花·煦色韶光明媚 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-010 | 斗百花·飒飒霜飘鸳瓦 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-004 | 新嫁娘词三首 三 | 王建 | 唐 | 卒 835 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
-| ext-tang2-071 | 新年作 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-004 | 新嫁娘词三首 三 | 王建 | 唐 | 卒 830 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-071 | 新年作 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-013 | 旅夜书怀 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 五律 | 课外 · 唐诗 |
 | ext-tang2-057 | 旅宿 | 杜牧 | 唐 | 卒 852 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-010 | 无题二首 一 | 李商隐 | 唐 | 卒 858 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
@@ -507,19 +507,19 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang-023 | 早寒江上有怀 | 孟浩然 | 唐 | 卒 740 | public-domain | S9 | 五律 | 课外 · 唐诗 |
 | ext-tang-038 | 早梅 | 张谓 | 唐 | 卒 777 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-songci2-009 | 早梅芳・喜迁莺·海霞红山烟翠 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-058 | 早秋三首 一 | 许浑 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-050 | 春宫怨 | 杜荀鹤 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-122 | 春宫曲 | 王昌龄 | 唐 | 卒 756 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-058 | 早秋三首 一 | 许浑 | 唐 | 卒 858 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-050 | 春宫怨 | 杜荀鹤 | 唐 | 卒 904 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-122 | 春宫曲 | 王昌龄 | 唐 | 卒 757 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang2-146 | 春宿左省 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-211 | 春思 | 李白 | 唐 | 卒 762 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang-045 | 春怨·打起黄莺儿 | 金昌绪 | 唐 | 年代上限 907 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
 | ext-tang-040 | 春怨·纱窗日落渐黄昏 | 刘方平 | 唐 | 年代上限 907 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
-| ext-tang2-119 | 春泛若耶溪 | 綦毋潜 | 唐 | 卒 907 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
+| ext-tang2-119 | 春泛若耶溪 | 綦毋潜 | 唐 | 年代上限 907 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-016 | 春雨 | 李商隐 | 唐 | 卒 858 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang-055 | 春雪 | 韩愈 | 唐 | 卒 824 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-songci2-016 | 昼夜乐·洞房记得初相 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-017 | 昼夜乐·秀香家住桃花 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-094 | 晚次鄂州 | 卢纶 | 唐 | 卒 799 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-094 | 晚次鄂州 | 卢纶 | 唐 | 卒 780 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-hanwei-017 | 晚登三山还望京邑 | 谢朓 | 汉魏六朝 | 卒 499 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
 | ext-tang2-141 | 晨诣超师院读禅经 | 柳宗元 | 唐 | 卒 819 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-songci-042 | 暗香·旧时月色 | 姜夔 | 宋 | 卒 1221 | public-domain | S9 | 词 | 课外 · 宋词 |
@@ -533,9 +533,9 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang-039 | 月夜·更深月色半人家 | 刘方平 | 唐 | 年代上限 907 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang-019 | 望月怀远 | 张九龄 | 唐 | 卒 740 | public-domain | S9 | 五律 | 课外 · 唐诗 |
 | ext-songci-015 | 望江南·超然台作 | 苏轼 | 宋 | 卒 1101 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-111 | 望蓟门 | 祖咏 | 唐 | 卒 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-111 | 望蓟门 | 祖咏 | 唐 | 年代上限 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-shijing-004 | 木瓜 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
-| ext-tang2-032 | 杂诗 十三 | 无名氏 | 唐 | 卒 907 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-032 | 杂诗 十三 | 无名氏 | 唐 | 年代上限 907 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang2-033 | 杂诗三首 三 | 沈佺期 | 唐 | 卒 713 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-104 | 杂诗三首 二 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
 | ext-tang-001 | 杂诗三首·其二 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
@@ -551,15 +551,15 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang2-169 | 梦李白二首 一 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
 | ext-tang2-170 | 梦李白二首 二 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-songci2-026 | 梦还京·夜来匆匆饮散 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-025 | 楚江怀古三首 一 | 马戴 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-025 | 楚江怀古三首 一 | 马戴 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-027 | 正月十五夜 | 苏味道 | 唐 | 卒 705 | public-domain | S9 | 五律 | 课外 · 唐诗 |
 | ext-hanwei-002 | 步出夏门行·冬十月 | 曹操 | 汉魏六朝 | 卒 220 | public-domain | S9 | 四言 | 课外 · 汉魏六朝 |
 | ext-songci-024 | 武陵春·风住尘香花已尽 | 李清照 | 宋 | 卒 1155 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-shijing-002 | 汉广 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
 | ext-tang2-100 | 汉江临泛 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-226 | 江南曲 | 李益 | 唐 | 卒 907 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
-| ext-tang2-063 | 江南词 | 李益 | 唐 | 卒 907 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
-| ext-tang2-075 | 江州重别薛六柳八二员外 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-226 | 江南曲 | 李益 | 唐 | 卒 829 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-063 | 江南词 | 李益 | 唐 | 卒 829 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-075 | 江州重别薛六柳八二员外 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-yuanqu-005 | 沉醉东风·渔夫 | 白朴 | 元 | 年代上限 1368 | public-domain | S9 | 曲 | 课外 · 元曲 |
 | ext-yuanqu-016 | 沉醉东风·秋景 | 卢挚 | 元 | 年代上限 1368 | public-domain | S9 | 曲 | 课外 · 元曲 |
 | ext-tang2-028 | 没蕃故人 | 张籍 | 唐 | 卒 830 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
@@ -583,11 +583,11 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang-025 | 滕王阁诗 | 王勃 | 唐 | 卒 676 | public-domain | S9 | 七古 | 课外 · 唐诗 |
 | ext-songci2-025 | 满朝欢·花隔铜壶露晞 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci-026 | 满江红·怒发冲冠 | 岳飞 | 宋 | 卒 1142 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-026 | 灞上秋居 | 马戴 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-026 | 灞上秋居 | 马戴 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-songci-025 | 点绛唇·蹴罢秋千 | 李清照 | 宋 | 卒 1155 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-hanwei-004 | 燕歌行·秋风萧瑟 | 曹丕 | 汉魏六朝 | 卒 226 | public-domain | S9 | 七古 | 课外 · 汉魏六朝 |
 | ext-tang-029 | 独不见 | 沈佺期 | 唐 | 卒 713 | public-domain | S9 | 七律 | 课外 · 唐诗 |
-| ext-tang2-045 | 玉台体十二首 十一 | 权德舆 | 唐 | 卒 907 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-045 | 玉台体十二首 十一 | 权德舆 | 唐 | 卒 818 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
 | ext-songci2-006 | 玉女摇仙佩·飞琼伴侣偶别 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-038 | 玉楼春·凤楼郁郁呈嘉 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci-009 | 玉楼春·尊前拟把归期说 | 欧阳修 | 宋 | 卒 1072 | public-domain | S9 | 词 | 课外 · 宋词 |
@@ -612,42 +612,42 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang2-241 | 登科后 | 孟郊 | 唐 | 卒 814 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang2-220 | 登金陵凤凰台 | 李白 | 唐 | 卒 762 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-hanwei-005 | 白马篇 | 曹植 | 汉魏六朝 | 卒 232 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
-| ext-tang2-176 | 盖罗缝 一 | 不详 | 唐 | 卒 907 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-176 | 盖罗缝 一 | 不详 | 唐 | 年代上限 907 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-songci-035 | 相见欢·金陵城上西楼 | 朱敦儒 | 宋 | 卒 1159 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-031 | 看花回·屈指劳生百岁 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-032 | 看花回·玉墄金阶舞舜 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-hanwei-016 | 石壁精舍还湖中作 | 谢灵运 | 汉魏六朝 | 卒 433 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
-| ext-tang2-190 | 石鱼湖上醉歌 | 元结 | 唐 | 卒 907 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
+| ext-tang2-190 | 石鱼湖上醉歌 | 元结 | 唐 | 卒 772 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
 | ext-songci-005 | 破阵子·燕子来时新社 | 晏殊 | 宋 | 卒 1055 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-shijing-003 | 硕鼠 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
 | ext-tang-033 | 碛中作 | 岑参 | 唐 | 卒 770 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang-047 | 社日 | 王驾 | 唐 | 年代上限 907 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang-064 | 秋夕 | 杜牧 | 唐 | 卒 852 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang-053 | 秋夜寄邱员外 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
-| ext-tang2-140 | 秋夜曲 | 王涯 | 唐 | 卒 907 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-140 | 秋夜曲 | 王涯 | 唐 | 卒 835 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-songci2-055 | 秋夜月・相见欢·当初聚散 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-072 | 秋日登吴公台上寺远眺寺即陈将吴明彻战场 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-059 | 秋日赴阙题潼关驿楼 | 许浑 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-072 | 秋日登吴公台上寺远眺寺即陈将吴明彻战场 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-059 | 秋日赴阙题潼关驿楼 | 许浑 | 唐 | 卒 858 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-010 | 秋浦歌十七首·其十五 | 李白 | 唐 | 卒 762 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
 | ext-tang2-079 | 秋登兰山寄张五 | 孟浩然 | 唐 | 卒 740 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-083 | 秦中感秋寄远上人 | 孟浩然 | 唐 | 卒 740 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-005 | 积雨辋川庄作 | 王维 | 唐 | 卒 761 | public-domain | S9 | 七律 | 课外 · 唐诗 |
 | ext-hanwei-013 | 移居二首·其一 | 陶渊明 | 汉魏六朝 | 卒 427 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
-| ext-tang2-021 | 章台夜思 | 韦庄 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-021 | 章台夜思 | 韦庄 | 唐 | 卒 910 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-057 | 竹枝词二首·其一 | 刘禹锡 | 唐 | 卒 842 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-songci2-021 | 笛家弄・笛家·花发西园草薰 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-tang2-009 | 筹笔驿 | 李商隐 | 唐 | 卒 858 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang2-097 | 终南别业 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-099 | 终南山 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-112 | 终南望余雪 | 祖咏 | 唐 | 卒 907 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
-| ext-tang2-002 | 经邹鲁祭孔子而叹之 | 明皇帝 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-112 | 终南望余雪 | 祖咏 | 唐 | 年代上限 907 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-002 | 经邹鲁祭孔子而叹之 | 明皇帝 | 唐 | 卒 762 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-011 | 绝句二首·其二 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
 | ext-shijing-014 | 绸缪 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
 | ext-tang2-039 | 老将行 | 王维 | 唐 | 卒 761 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
-| ext-tang2-076 | 自夏口至鹦鹉洲夕望岳阳寄源中丞 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-076 | 自夏口至鹦鹉洲夕望岳阳寄源中丞 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang2-129 | 自河南经乱关内阻饥兄弟离散各在一处因望月有感聊书所怀寄上浮梁大兄於潜七兄乌江十五兄兼示符离及下邽弟妹 | 白居易 | 唐 | 卒 846 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
 | ext-tang2-147 | 至德二载甫自京金光门出问道归凤翔乾元初从左拾遗移华州掾与亲故别因出此门有悲往事 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-123 | 芙蓉楼送辛渐二首 一 | 王昌龄 | 唐 | 卒 756 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-123 | 芙蓉楼送辛渐二首 一 | 王昌龄 | 唐 | 卒 757 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-songci2-001 | 苏幕遮·碧云天黄叶地 | 范仲淹 | 宋 | 卒 1052 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-tang2-132 | 苏武庙 | 温庭筠 | 唐 | 卒 866 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang-060 | 菊花 | 元稹 | 唐 | 卒 831 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
@@ -678,13 +678,13 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-songci-032 | 诉衷情·当年万里觅封侯 | 陆游 | 宋 | 卒 1210 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-hanwei-012 | 读山海经十三首·其十 | 陶渊明 | 汉魏六朝 | 卒 427 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
 | ext-tang2-048 | 谒衡岳庙遂宿岳寺题门楼 | 韩愈 | 唐 | 卒 824 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
-| ext-tang2-186 | 谷口书斋寄杨补阙 | 钱起 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-133 | 贫女 | 秦韬玉 | 唐 | 卒 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
-| ext-tang2-065 | 贼平后送人北归 | 司空曙 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-189 | 贼退示官吏 | 元结 | 唐 | 卒 907 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
-| ext-tang2-077 | 赋得 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-186 | 谷口书斋寄杨补阙 | 钱起 | 唐 | 卒 782 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-133 | 贫女 | 秦韬玉 | 唐 | 年代上限 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-065 | 贼平后送人北归 | 司空曙 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-189 | 贼退示官吏 | 元结 | 唐 | 卒 772 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
+| ext-tang2-077 | 赋得 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang2-195 | 赋得暮雨送李胄 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-137 | 赠内人 | 张祜 | 唐 | 卒 849 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-137 | 赠内人 | 张祜 | 唐 | 卒 852 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang2-053 | 赠别二首 一 | 杜牧 | 唐 | 卒 852 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
 | ext-tang2-054 | 赠别二首 二 | 杜牧 | 唐 | 卒 852 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang-065 | 赠别二首·其二 | 杜牧 | 唐 | 卒 852 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
@@ -692,7 +692,7 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang2-215 | 赠孟浩然 | 李白 | 唐 | 卒 762 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-hanwei-010 | 赠秀才入军·其十四 | 嵇康 | 汉魏六朝 | 卒 262 | public-domain | S9 | 四言 | 课外 · 汉魏六朝 |
 | ext-tang-015 | 赠花卿 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
-| ext-tang2-188 | 赠阙下裴舍人 | 钱起 | 唐 | 卒 907 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
+| ext-tang2-188 | 赠阙下裴舍人 | 钱起 | 唐 | 卒 782 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang2-202 | 走马川行奉送出师西征 | 岑参 | 唐 | 卒 770 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
 | ext-shijing-020 | 越人歌 | 佚名 | 先秦 | 年代上限 公元前 200 | public-domain | S9 | 楚辞 | 课外 · 诗经楚辞 |
 | ext-songci-006 | 踏莎行·小径红稀 | 晏殊 | 宋 | 卒 1055 | public-domain | S9 | 词 | 课外 · 宋词 |
@@ -705,16 +705,16 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang-043 | 近试上张水部 | 朱庆馀 | 唐 | 年代上限 907 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-songci2-050 | 迷仙引·才过笄年初绾 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-tang2-131 | 送人东游 | 温庭筠 | 唐 | 卒 866 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-187 | 送僧归日本 | 钱起 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-187 | 送僧归日本 | 钱起 | 唐 | 卒 782 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang-002 | 送别 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
 | ext-songci2-015 | 送征衣·过韶阳 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-069 | 送方外上人 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-069 | 送方外上人 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
 | ext-tang2-162 | 送李少府贬峡中王少府贬长沙 | 高适 | 唐 | 卒 765 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
-| ext-tang2-095 | 送李端 | 卢纶 | 唐 | 卒 799 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-095 | 送李端 | 卢纶 | 唐 | 卒 780 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-196 | 送杨氏女 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-238 | 送柴侍御 | 王昌龄 | 唐 | 卒 757 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang2-044 | 送梓州李使君 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-070 | 送灵澈上人 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
+| ext-tang2-070 | 送灵澈上人 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 五言绝句 | 课外 · 唐诗 |
 | ext-tang2-035 | 送綦毋潜落第还乡 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-115 | 送陈章甫 | 李颀 | 唐 | 卒 751 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
 | ext-tang-030 | 送魏万之京 | 李颀 | 唐 | 卒 751 | public-domain | S9 | 七律 | 课外 · 唐诗 |
@@ -725,20 +725,20 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang2-030 | 遣悲怀三首 二 | 元稹 | 唐 | 卒 831 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-tang2-224 | 郡斋雨中与诸文士燕集 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-043 | 酬张少府 | 王维 | 唐 | 卒 761 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-191 | 酬程延秋夜即事见赠 | 韩翃 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-191 | 酬程延秋夜即事见赠 | 韩翃 | 唐 | 卒 788 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-tang2-103 | 酬郭给事 | 王维 | 唐 | 卒 761 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
 | ext-songci-022 | 醉花阴·薄雾浓云愁永昼 | 李清照 | 宋 | 卒 1155 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-054 | 采莲令·月华收云淡霜 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-shijing-006 | 采葛 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
 | ext-hanwei-023 | 重别周尚书 | 庾信 | 汉魏六朝 | 卒 581 | public-domain | S9 | 五绝 | 课外 · 汉魏六朝 |
 | ext-hanwei-007 | 野田黄雀行 | 曹植 | 汉魏六朝 | 卒 232 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
-| ext-tang2-178 | 金缕衣 | 不详 | 唐 | 卒 907 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
+| ext-tang2-178 | 金缕衣 | 不详 | 唐 | 年代上限 907 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-songci2-042 | 金蕉叶·厌厌夜饮平阳 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-tang2-056 | 金谷园 | 杜牧 | 唐 | 卒 852 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
-| ext-tang2-022 | 金陵图 | 韦庄 | 唐 | 卒 907 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-022 | 金陵图 | 韦庄 | 唐 | 卒 910 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang2-217 | 金陵酒肆留别 | 李白 | 唐 | 卒 762 | public-domain | S9 | 七言古诗 | 课外 · 唐诗 |
 | ext-songci-031 | 钗头凤·红酥手 | 陆游 | 宋 | 卒 1210 | public-domain | S9 | 词 | 课外 · 宋词 |
-| ext-tang2-227 | 长信怨 二 | 王昌龄 | 唐 | 卒 756 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
+| ext-tang2-227 | 长信怨 二 | 王昌龄 | 唐 | 卒 757 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
 | ext-tang2-197 | 长安遇冯著 | 韦应物 | 唐 | 卒 792 | public-domain | S9 | 五言古诗 | 课外 · 唐诗 |
 | ext-tang2-109 | 长干曲四首 一 | 崔颢 | 唐 | 卒 754 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
 | ext-tang2-110 | 长干曲四首 二 | 崔颢 | 唐 | 卒 754 | public-domain | S9 | 乐府 | 课外 · 唐诗 |
@@ -748,13 +748,13 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-tang-061 | 问刘十九 | 白居易 | 唐 | 卒 846 | public-domain | S9 | 五绝 | 课外 · 唐诗 |
 | ext-tang-031 | 闺怨 | 王昌龄 | 唐 | 卒 757 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang2-152 | 阁夜 | 杜甫 | 唐 | 卒 770 | public-domain | S9 | 唐诗 | 课外 · 唐诗 |
-| ext-tang2-233 | 阙题 | 刘眘虚 | 唐 | 卒 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-233 | 阙题 | 刘眘虚 | 唐 | 年代上限 907 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
 | ext-hanwei-026 | 陇头歌辞·其三 | 佚名 | 汉魏六朝 | 年代上限 581 | public-domain | S9 | 四言 | 课外 · 汉魏六朝 |
 | ext-tang-070 | 陇西行四首·其二 | 陈陶 | 唐 | 年代上限 907 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang-035 | 除夜作 | 高适 | 唐 | 卒 765 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-tang2-008 | 隋宫 | 李商隐 | 唐 | 卒 858 | public-domain | S9 | 七言律诗 | 课外 · 唐诗 |
-| ext-tang2-138 | 集灵台二首 一 | 张祜 | 唐 | 卒 849 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
-| ext-tang2-139 | 集灵台二首 二 | 张祜 | 唐 | 卒 849 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-138 | 集灵台二首 一 | 张祜 | 唐 | 卒 852 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-139 | 集灵台二首 二 | 张祜 | 唐 | 卒 852 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-tang-048 | 雨晴 | 王驾 | 唐 | 年代上限 907 | public-domain | S9 | 七绝 | 课外 · 唐诗 |
 | ext-songci-001 | 雨霖铃·寒蝉凄切 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci2-007 | 雪梅香·景萧索危楼独 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
@@ -772,8 +772,8 @@ frontmatter `source` 字段中；本表为汇总视图，由 `tools/validate.py`
 | ext-songci-044 | 风入松·听风听雨过清明 | 吴文英 | 宋 | 卒 1260 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-shijing-007 | 风雨 | 佚名 | 先秦 | 年代上限 公元前 476 | public-domain | S9 | 四言 | 课外 · 诗经楚辞 |
 | ext-hanwei-027 | 饮马长城窟行 | 佚名 | 汉魏六朝 | 年代上限 581 | public-domain | S9 | 五古 | 课外 · 汉魏六朝 |
-| ext-tang2-074 | 饯别王十一南游 | 刘长卿 | 唐 | 卒 789 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
-| ext-tang2-027 | 马嵬坡 | 郑畋 | 唐 | 卒 907 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
+| ext-tang2-074 | 饯别王十一南游 | 刘长卿 | 唐 | 卒 790 | public-domain | S9 | 五言律诗 | 课外 · 唐诗 |
+| ext-tang2-027 | 马嵬坡 | 郑畋 | 唐 | 卒 883 | public-domain | S9 | 七言绝句 | 课外 · 唐诗 |
 | ext-songci2-029 | 鹤冲天·闲窗漏永月冷 | 柳永 | 宋 | 卒 1053 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci-011 | 鹧鸪天·彩袖殷勤捧玉钟 | 晏几道 | 宋 | 卒 1110 | public-domain | S9 | 词 | 课外 · 宋词 |
 | ext-songci-030 | 鹧鸪天·送人 | 辛弃疾 | 宋 | 卒 1207 | public-domain | S9 | 词 | 课外 · 宋词 |
