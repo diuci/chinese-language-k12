@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""阶段 3 · 语言知识卡 20 张（语法 12 + 写作 8，自产 CC BY 4.0）。
+"""阶段 3 · 语言知识卡 70 张（语法 40 + 写作 30，自产 CC BY 4.0）。
 
 产物：grammar/<类别>/<标题>.md + data/grammar.json + data/grammar-checksums.json。
 """
@@ -15,6 +15,9 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'grammar'
 DATA = ROOT / 'data' / 'grammar.json'
 SUMS = ROOT / 'data' / 'grammar-checksums.json'
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import grammar_extra as _GX
 
 
 def die(msg):
@@ -152,18 +155,19 @@ G = [
      ['改前：他非常生气地走了过去。', '改后：他把门一推，闷着头冲进雨里。'],
      '每次修改只盯一两个问题，先改结构，再改语言，最后查错别字和标点，效率最高。'),
 ]
+G = list(G) + list(_GX.G2)
 
 
 def load_items():
-    if len(G) != 20 or sum(1 for x in G if x[0] == '语法') != 12 or sum(1 for x in G if x[0] == '写作') != 8:
-        die('配额不对：需语法 12 + 写作 8')
+    if len(G) != 70 or sum(1 for x in G if x[0] == '语法') != 40 or sum(1 for x in G if x[0] == '写作') != 30:
+        die('配额不对：需语法 40 + 写作 30')
     items = []
     for i, (cat, title, summary, points, examples, tip) in enumerate(G, 1):
         items.append({
             'id': 'gr-%s-%02d' % ('yu' if cat == '语法' else 'xie', i),
             'title': title, 'category': cat, 'summary': summary,
             'points': points, 'examples': examples, 'tip': tip,
-            'stage': '小学高段' if i <= 8 else '初中',
+            'stage': '小学高段' if i <= 8 else ('初中' if i <= 48 else '高中'),
             'license': 'cc-by-4.0',
         })
     if len({x['title'] for x in items}) != len(items):
@@ -185,7 +189,7 @@ def md_text(it):
 
 
 def payload(items):
-    return json.dumps({'count': len(items), 'categories': {'语法': 12, '写作': 8}, 'items': items},
+    return json.dumps({'count': len(items), 'categories': {'语法': 40, '写作': 30}, 'items': items},
                       ensure_ascii=False, indent=1)
 
 
@@ -227,16 +231,16 @@ def check():
         for p in probs[:12]:
             print('[grammar] CHECK FAIL: ' + p)
         die('语言知识卡校验失败 %d 处' % len(probs))
-    print('[grammar] --check 通过：20 张（语法 12 + 写作 8），要点/例句/窍门齐备，产物一致')
+    print('[grammar] --check 通过：%d 张（语法 40 + 写作 30），要点/例句/窍门齐备，产物一致' % len(items))
 
 
 def selftest():
-    ok = [len(G) == 20, sum(1 for x in G if x[0] == '语法') == 12,
-          sum(1 for x in G if x[0] == '写作') == 8,
+    ok = [len(G) == 70, sum(1 for x in G if x[0] == '语法') == 40,
+          sum(1 for x in G if x[0] == '写作') == 30,
           all(len(x) == 6 and x[3] and x[4] and x[5] for x in G)]
     if not all(ok):
         die('selftest 失败: %r' % ok)
-    print('[grammar] selftest 通过：20 张配额与要点/例句/窍门非空都试到了')
+    print('[grammar] selftest 通过：70 张配额与要点/例句/窍门非空都试到了')
     return 0
 
 

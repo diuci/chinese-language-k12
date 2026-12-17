@@ -1,8 +1,8 @@
 {
  "quota": {
-  "生活": 244,
-  "寓意": 142,
-  "人物": 114
+  "生活": 450,
+  "寓意": 350,
+  "人物": 200
  },
  "items": [
   {
@@ -3502,6 +3502,3506 @@
    "id": "xy-1000",
    "riddle": "张飞唱曲子",
    "answer": "粗声粗气",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1001",
+   "riddle": "做砖的坯子、插刀的鞘子",
+   "answer": "框框套套",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1002",
+   "riddle": "做梦坐飞机",
+   "answer": "想人非非（飞飞）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1003",
+   "riddle": "做梦吃扁食（饺子）",
+   "answer": "想得香",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1004",
+   "riddle": "做个大褂丈二宽",
+   "answer": "大摇（腰）大摆",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1005",
+   "riddle": "坐上飞机吹喇叭",
+   "answer": "想（响）得高",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1006",
+   "riddle": "坐轿闷得慌，骑马嫌摇晃",
+   "answer": "有福不会享",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1007",
+   "riddle": "坐电梯上楼",
+   "answer": "不怕（爬）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1008",
+   "riddle": "左敲鼓，右打锣",
+   "answer": "旁敲侧击",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1009",
+   "riddle": "左耳朵进，右耳朵出",
+   "answer": "耳旁风",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1010",
+   "riddle": "嘴甜甜，腰里挂弯镰",
+   "answer": "心术不正",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1011",
+   "riddle": "嘴请客，手关门",
+   "answer": "虚情假意",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1012",
+   "riddle": "嘴巴一张，看得见肚肠",
+   "answer": "一贫如洗",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1013",
+   "riddle": "钻头上绑针婆（缝衣针）",
+   "answer": "尖上拔尖",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1014",
+   "riddle": "揍鸡毛",
+   "answer": "壮但（装掸）子",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1015",
+   "riddle": "走近鬼门关",
+   "answer": "离死不远了",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1016",
+   "riddle": "自行车下坡",
+   "answer": "不睬（踩）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1017",
+   "riddle": "自己挖坑埋自己",
+   "answer": "找死",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1018",
+   "riddle": "庄稼老汉背木掀",
+   "answer": "扬长（场）而去",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1019",
+   "riddle": "庄稼老不识桂圆",
+   "answer": "外行（黄）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1020",
+   "riddle": "砖窑里起火",
+   "answer": "谣言（窑烟）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1021",
+   "riddle": "拽着胡子走路",
+   "answer": "谦虚（牵须）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1022",
+   "riddle": "煮熟的饭不吃",
+   "answer": "闷（焖）起来了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1023",
+   "riddle": "属螃蟹的",
+   "answer": "横行霸（八）道",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1024",
+   "riddle": "属长虫（蛇）的",
+   "answer": "能屈能伸",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1025",
+   "riddle": "属芭蕉的",
+   "answer": "叶烂皮干心不死",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1026",
+   "riddle": "拄着拐棍下煤窑",
+   "answer": "倒霉（捣煤）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1027",
+   "riddle": "竹筒里爬长虫（蛇）",
+   "answer": "直出直入",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1028",
+   "riddle": "竹林里栽柏树",
+   "answer": "亲（青）上加亲（青）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1029",
+   "riddle": "竹竿敲竹筒",
+   "answer": "空想（响）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1030",
+   "riddle": "猪嘴里挖泥鳅",
+   "answer": "死也挖不出来",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1031",
+   "riddle": "猪向前拱，鸡住后刨",
+   "answer": "各有各的门道",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1032",
+   "riddle": "猪头抹黄连",
+   "answer": "苦恼（脑）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1033",
+   "riddle": "猪蹄子不放盐",
+   "answer": "一旦（淡）角（脚）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1034",
+   "riddle": "猪肉汤洗澡",
+   "answer": "腻死人",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1035",
+   "riddle": "猪脑壳做枕头",
+   "answer": "昏（荤）头昏（荤）脑",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1036",
+   "riddle": "猪猡（猪）出痘子",
+   "answer": "肉麻",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1037",
+   "riddle": "猪鼻子插大葱",
+   "answer": "装相（象）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1038",
+   "riddle": "重锤打锣",
+   "answer": "哨哨响¨向哨哨",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1039",
+   "riddle": "钟馗嫁妹",
+   "answer": "鬼混（婚）",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1040",
+   "riddle": "中堂里夹条幅",
+   "answer": "话（画）里有话（画）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1041",
+   "riddle": "纸糊的窗户",
+   "answer": "一点就破（比喻一经指点就明白）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1042",
+   "riddle": "只顾烧火，忘了翻锅",
+   "answer": "一处不到一处乱",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1043",
+   "riddle": "直性人发言",
+   "answer": "一有啥说啥",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1044",
+   "riddle": "蜘蛛结网，耗子打洞",
+   "answer": "各有各的主意",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1045",
+   "riddle": "知县跌粪坑",
+   "answer": "赃（脏）官",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1046",
+   "riddle": "芝麻地里的黄豆",
+   "answer": "数它最大（比喻显示自己有能耐）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1047",
+   "riddle": "正月十五打牙祭（偶尔吃顿丰盛的饭）",
+   "answer": "一年一回",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1048",
+   "riddle": "正月里生，腊月里死",
+   "answer": "两头忙",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1049",
+   "riddle": "整筐丢西瓜，满地拾芝麻",
+   "answer": "大处不算小处算",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1050",
+   "riddle": "枕着卷子（一种面食品）睡觉",
+   "answer": "不愁吃",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1051",
+   "riddle": "照相馆改底片",
+   "answer": "羞（修）人",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1052",
+   "riddle": "赵五娘“琵琶记》中人物）上京",
+   "answer": "一路辛苦",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1053",
+   "riddle": "赵括（战国时赵国名将赵奢之子）讲兵法",
+   "answer": "夸夸其谈",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1054",
+   "riddle": "赵匡胤卖包子",
+   "answer": "御驾亲征（蒸）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1055",
+   "riddle": "丈夫不打妻子",
+   "answer": "好福气（夫妻）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1056",
+   "riddle": "丈二宽的大褂",
+   "answer": "大摇（腰）大摆",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1057",
+   "riddle": "丈二宽的长袍",
+   "answer": "大摇（腰）大摆",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1058",
+   "riddle": "丈八房子，丈九菩萨",
+   "answer": "出了头",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1059",
+   "riddle": "张天师下海",
+   "answer": "莫（摸）怪",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1060",
+   "riddle": "张天师贩寿星",
+   "answer": "倚（以）老卖老",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1061",
+   "riddle": "张三和大虫（老虎）抢食",
+   "answer": "狼吞虎咽",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1062",
+   "riddle": "张三（狼的俗称）不吃死孩子",
+   "answer": "活人惯的",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1063",
+   "riddle": "张飞妈妈姓吴",
+   "answer": "无事（吴氏）生非（飞）",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1064",
+   "riddle": "张飞哈气",
+   "answer": "自我吹虚（须）",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1065",
+   "riddle": "张飞吃秤砣",
+   "answer": "铁了心、",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1066",
+   "riddle": "蘸着稀饭吃扁食（饺子）",
+   "answer": "越吃越糊涂",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1067",
+   "riddle": "站着身子正",
+   "answer": "不怕影儿斜",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1068",
+   "riddle": "站在云头吊嗓子",
+   "answer": "唱高调",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1069",
+   "riddle": "站在远洋轮上讲怪话",
+   "answer": "海外奇谈",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1070",
+   "riddle": "站在山顶赶大车",
+   "answer": "鞭长莫及",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1071",
+   "riddle": "站在河岸捞月亮",
+   "answer": "白搭工",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1072",
+   "riddle": "站在海滩望大海",
+   "answer": "宽大无边",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1073",
+   "riddle": "站在海边看鱼跳",
+   "answer": "干瞪眼",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1074",
+   "riddle": "站在海边打咳声",
+   "answer": "望洋兴叹",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1075",
+   "riddle": "站在高山看大海",
+   "answer": "远水不解近渴",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1076",
+   "riddle": "站在房顶跳伞",
+   "answer": "水平太低",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1077",
+   "riddle": "站在草席上比高低",
+   "answer": "高也有限",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1078",
+   "riddle": "站在岸边看翻船",
+   "answer": "见死不救",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1079",
+   "riddle": "战士出征",
+   "answer": "打上前去",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1080",
+   "riddle": "战场上用兵",
+   "answer": "虚虚实实",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1081",
+   "riddle": "展览会上的陈列品",
+   "answer": "样子货",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1082",
+   "riddle": "粘牙的烧饼",
+   "answer": "面生",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1083",
+   "riddle": "毡子上拔毛",
+   "answer": "不显眼",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1084",
+   "riddle": "毡匠擀毡",
+   "answer": "厚此薄彼",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1085",
+   "riddle": "债主找到了负债的",
+   "answer": "清了吧",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1086",
+   "riddle": "宅院修在城墙上",
+   "answer": "闹中取静",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1087",
+   "riddle": "摘到果子摔伤腿",
+   "answer": "得不偿失",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1088",
+   "riddle": "摘到果子捧伤腿",
+   "answer": "得不偿失",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1089",
+   "riddle": "蚱蜢撞车轮",
+   "answer": "粉身碎骨",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1090",
+   "riddle": "蚱蜢碰上鸡",
+   "answer": "在劫难逃",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1091",
+   "riddle": "炸油饼的卖冰棍",
+   "answer": "冷热结合",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1092",
+   "riddle": "炸药库里玩火",
+   "answer": "万万不可",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1093",
+   "riddle": "炸响了的炮仗（爆竹）",
+   "answer": "四分五裂",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1094",
+   "riddle": "炸蠕斗公鸡",
+   "answer": "玩命",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1095",
+   "riddle": "炸了窝的马蜂",
+   "answer": "乱哄哄",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1096",
+   "riddle": "眨眼打哈欠",
+   "answer": "扬眉吐气",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1097",
+   "riddle": "铡刀下伸驴头",
+   "answer": "刀下找食",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1098",
+   "riddle": "铡刀锄地",
+   "answer": "管得宽",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1099",
+   "riddle": "扎鞋不拴绳结",
+   "answer": "半途而废",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1100",
+   "riddle": "赠马赠笼头",
+   "answer": "好事做到底",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1101",
+   "riddle": "造屋请箍桶匠",
+   "answer": "找错人啦",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1102",
+   "riddle": "灶王爷贴在腿肚上",
+   "answer": "人走家散",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1103",
+   "riddle": "灶王爷扫院子",
+   "answer": "多管闲事",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1104",
+   "riddle": "灶王爷扔石头",
+   "answer": "砸锅",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1105",
+   "riddle": "灶王爷跌跟头",
+   "answer": "砸锅了",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1106",
+   "riddle": "灶王爷跌到锅里",
+   "answer": "蒸神",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1107",
+   "riddle": "灶王爷打跟头",
+   "answer": "砸锅了",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1108",
+   "riddle": "灶王爷打飞脚",
+   "answer": "离板了",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1109",
+   "riddle": "灶王爷吹灯",
+   "answer": "好神气",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1110",
+   "riddle": "灶王爷不在家",
+   "answer": "没主事的人",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1111",
+   "riddle": "灶膛里抡锤子",
+   "answer": "砸锅",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1112",
+   "riddle": "灶神爷跑到院里",
+   "answer": "多管闲事",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1113",
+   "riddle": "灶神上贴门神",
+   "answer": "话（画）里有话（画）",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1114",
+   "riddle": "灶上的抹布",
+   "answer": "酸甜苦辣尝尽了",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1115",
+   "riddle": "灶上的炒勺",
+   "answer": "尝尽了酸甜苦辣",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1116",
+   "riddle": "灶前老虎",
+   "answer": "屋里凶",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1117",
+   "riddle": "灶旁的风箱",
+   "answer": "扇风点火",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1118",
+   "riddle": "灶门前拿竹筒",
+   "answer": "吹了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1119",
+   "riddle": "灶门前干活",
+   "answer": "煽（扇）风点火",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1120",
+   "riddle": "灶门前的烧火棍子",
+   "answer": "焦头烂额",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1121",
+   "riddle": "灶里煨红薯",
+   "answer": "不到熟透不外掏",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1122",
+   "riddle": "灶坑里烧王八",
+   "answer": "憋气又窝火",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1123",
+   "riddle": "灶坑里扒红薯",
+   "answer": "拣软的捏",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1124",
+   "riddle": "灶君（灶神）帖腿上",
+   "answer": "人走家搬",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1125",
+   "riddle": "灶火坑里烧山药",
+   "answer": "吃里爬（扒）外",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1126",
+   "riddle": "灶房里的砧板",
+   "answer": "油透了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1127",
+   "riddle": "澡堂里的油灯",
+   "answer": "气昏了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1128",
+   "riddle": "枣子骨头",
+   "answer": "两头奸（尖）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1129",
+   "riddle": "枣木做烧柴",
+   "answer": "难劈",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1130",
+   "riddle": "枣木疙瘩",
+   "answer": "不开窍",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1131",
+   "riddle": "枣核儿解板",
+   "answer": "没有几句（锯）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1132",
+   "riddle": "枣骨子（枣核）解板",
+   "answer": "不是正经材料",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1133",
+   "riddle": "早天刮西北风",
+   "answer": "干吹",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1134",
+   "riddle": "早上的林中鸟",
+   "answer": "各唱各的调",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1135",
+   "riddle": "早日里的泥鳅",
+   "answer": "钻得深",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1136",
+   "riddle": "早起碰见抬轿的",
+   "answer": "出门见喜",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1137",
+   "riddle": "早起开门窗",
+   "answer": "换换空气",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1138",
+   "riddle": "早开的红梅",
+   "answer": "一枝独秀",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1139",
+   "riddle": "早春的桃花",
+   "answer": "红不久",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1140",
+   "riddle": "早晨吃晌午",
+   "answer": "打破常规",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1141",
+   "riddle": "早餐啃馒头",
+   "answer": "一口一口地吃",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1142",
+   "riddle": "糟鼻子不吃酒",
+   "answer": "枉担其名",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1143",
+   "riddle": "葬瓶里的骨灰",
+   "answer": "是不自由的鬼",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1144",
+   "riddle": "脏拖布擦地板",
+   "answer": "不干不净",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1145",
+   "riddle": "脏水罐子掉到茅坑里",
+   "answer": "越闹越臭",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1146",
+   "riddle": "脏水灌到茅坑里",
+   "answer": "越闹越臭",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1147",
+   "riddle": "脏水倒阴沟",
+   "answer": "同流合污",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1148",
+   "riddle": "糌粑糊了嘴",
+   "answer": "闷了口",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1149",
+   "riddle": "宰相门第元帅府",
+   "answer": "门当户对",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1150",
+   "riddle": "宰相的千金皇帝的女",
+   "answer": "不怕没人要",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1151",
+   "riddle": "宰相的千金",
+   "answer": "不愁嫁不出去",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1152",
+   "riddle": "宰个鸽子也要请屠夫提刀",
+   "answer": "小题大作",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1153",
+   "riddle": "宰鹌鹑也要请屠夫操刀",
+   "answer": "小题大做",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1154",
+   "riddle": "栽完树就想乘凉",
+   "answer": "急性子",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1155",
+   "riddle": "砸子锅碗搬了灶",
+   "answer": "散伙（火）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1156",
+   "riddle": "砸烂了的西瓜",
+   "answer": "红白相杂",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1157",
+   "riddle": "砸开的核桃",
+   "answer": "有人（仁）儿",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1158",
+   "riddle": "杂耍班子走江湖",
+   "answer": "逢场作戏",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1159",
+   "riddle": "杂交的骡子",
+   "answer": "非驴非马",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1160",
+   "riddle": "杂技团里的演员",
+   "answer": "各有拿手好戏",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1161",
+   "riddle": "杂技团里的小丑",
+   "answer": "尽走过场",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1162",
+   "riddle": "杂技团里的空竹",
+   "answer": "抖起来了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1163",
+   "riddle": "杂货铺子",
+   "answer": "无所不有",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1164",
+   "riddle": "杂货铺卸货",
+   "answer": "没进步（布）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1165",
+   "riddle": "杂货铺关门",
+   "answer": "没货了",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1166",
+   "riddle": "杂货铺的掌柜",
+   "answer": "见钱眼开",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1167",
+   "riddle": "杂货店的买卖",
+   "answer": "挑挑拣拣",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1168",
+   "riddle": "杂草包黄鳝",
+   "answer": "溜啦",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1169",
+   "riddle": "熨斗烫衣服",
+   "answer": "服服帖帖",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1170",
+   "riddle": "运动员下跑场",
+   "answer": "你追我赶",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1171",
+   "riddle": "孕妇过独木桥",
+   "answer": "铤（挺）而走险",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1172",
+   "riddle": "云头上打靶",
+   "answer": "放空炮",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1173",
+   "riddle": "云头里帖告示",
+   "answer": "空话连篇",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1174",
+   "riddle": "云南的老虎，蒙古的骆驼",
+   "answer": "谁也不认谁",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1175",
+   "riddle": "云里的浪花",
+   "answer": "高潮",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1176",
+   "riddle": "云端摘日，海底捞月",
+   "answer": "痴心妄想",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1177",
+   "riddle": "云彩里盖大厦",
+   "answer": "空中楼阁",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1178",
+   "riddle": "云彩里摆手",
+   "answer": "高招",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1179",
+   "riddle": "阅览室里翻报纸",
+   "answer": "大有文章",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1180",
+   "riddle": "钥匙挂在眉梢上",
+   "answer": "开眼界",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1181",
+   "riddle": "钥匙挂胸口",
+   "answer": "开心",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1182",
+   "riddle": "钥匙插进锁孔里",
+   "answer": "开窍了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1183",
+   "riddle": "月子婆娘挨打",
+   "answer": "不近人情",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1184",
+   "riddle": "月月红裹在绸缎里",
+   "answer": "锦上添花",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1185",
+   "riddle": "月下老人绣鸳鸯",
+   "answer": "穿针引线",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1186",
+   "riddle": "月缺花残掉眼泪",
+   "answer": "触景生情",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1187",
+   "riddle": "月亮下点油灯",
+   "answer": "多事",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1188",
+   "riddle": "月亮里的桂树",
+   "answer": "高不可攀",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1189",
+   "riddle": "月亮地里晒被单",
+   "answer": "白搭",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1190",
+   "riddle": "月亮坝里掷色子",
+   "answer": "观点模糊",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1191",
+   "riddle": "月亮坝里耍弯刀",
+   "answer": "明砍",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1192",
+   "riddle": "月光下散步",
+   "answer": "形影相随",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1193",
+   "riddle": "院子里挖陷阱",
+   "answer": "坑到家了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1194",
+   "riddle": "院子里搭戏台",
+   "answer": "有戏唱啦",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1195",
+   "riddle": "远洋轮出海",
+   "answer": "外行（航）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1196",
+   "riddle": "远路人蹬水",
+   "answer": "不知深浅",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1197",
+   "riddle": "远地得家书",
+   "answer": "陡增欢喜",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1198",
+   "riddle": "袁世凯当皇上",
+   "answer": "好景不长",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1199",
+   "riddle": "袁世凯当皇帝",
+   "answer": "短命的货",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1200",
+   "riddle": "圆珠笔蘸墨水",
+   "answer": "多事",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1201",
+   "riddle": "圆的做盖盖，方的做牌牌",
+   "answer": "各有用场",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1202",
+   "riddle": "原子弹炸鸟",
+   "answer": "大材小用",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1203",
+   "riddle": "园子里的辣椒",
+   "answer": "红到顶了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1204",
+   "riddle": "园中的韭菜",
+   "answer": "你算哪一蔸",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1205",
+   "riddle": "园艺师的手艺",
+   "answer": "移花接木",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1206",
+   "riddle": "园里挑瓜",
+   "answer": "越选越差",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1207",
+   "riddle": "园里的橡胶树",
+   "answer": "任人千刀万剐",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1208",
+   "riddle": "元宵里裹爆竹",
+   "answer": "糖衣炮弹",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1209",
+   "riddle": "元宵掉进糨糊盆",
+   "answer": "糊涂蛋",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1210",
+   "riddle": "元旦出门除夕回",
+   "answer": "满载而归",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1211",
+   "riddle": "鸳鸯一对儿",
+   "answer": "两相配",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1212",
+   "riddle": "鸳鸯戏水",
+   "answer": "成双成对",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1213",
+   "riddle": "遇见王母娘娘叫大姑",
+   "answer": "想高攀",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1214",
+   "riddle": "遇到老翁叫大哥",
+   "answer": "没大没小",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1215",
+   "riddle": "预备腊肉待亲家",
+   "answer": "久有意",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1216",
+   "riddle": "浴室里的灯",
+   "answer": "模模糊糊",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1217",
+   "riddle": "芋头叶上的水珠",
+   "answer": "滚了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1218",
+   "riddle": "玉匣记做枕头",
+   "answer": "痴人说梦",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1219",
+   "riddle": "玉石烟袋",
+   "answer": "好嘴",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1220",
+   "riddle": "玉石娃娃",
+   "answer": "宝贝蛋",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1221",
+   "riddle": "玉石店里的珍品",
+   "answer": "精雕细刻",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1222",
+   "riddle": "玉米粥里落土鳖",
+   "answer": "糊涂蛋",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1223",
+   "riddle": "玉米棵上戴凉帽",
+   "answer": "凑人头",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1224",
+   "riddle": "玉米开花",
+   "answer": "顶上见",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1225",
+   "riddle": "玉米秸里的虫",
+   "answer": "专（钻）心",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1226",
+   "riddle": "玉米地里带绿豆",
+   "answer": "杂种",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1227",
+   "riddle": "玉皇大帝做媒",
+   "answer": "天作之合",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1228",
+   "riddle": "玉皇大帝娶土地婆",
+   "answer": "惊天动地",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1229",
+   "riddle": "玉皇大帝讲天书",
+   "answer": "空谈",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1230",
+   "riddle": "玉皇大帝打跟头",
+   "answer": "天翻地覆",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1231",
+   "riddle": "玉皇大帝吃稀饭",
+   "answer": "装穷",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1232",
+   "riddle": "玉皇大帝拜财神",
+   "answer": "有钱大三辈",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1233",
+   "riddle": "玉帝爷嘴上拔胡子",
+   "answer": "胆大包天",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1234",
+   "riddle": "玉帝爷的帽子",
+   "answer": "宝贝疙瘩",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1235",
+   "riddle": "玉帝爷出告示",
+   "answer": "神话",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1236",
+   "riddle": "玉帝下请帖",
+   "answer": "天大的好事",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1237",
+   "riddle": "玉帝讨河神",
+   "answer": "尽是天兵天将",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1238",
+   "riddle": "玉帝娶亲",
+   "answer": "天大喜事",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1239",
+   "riddle": "玉帝娶亲，阎王嫁女",
+   "answer": "欢天喜地",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1240",
+   "riddle": "玉帝的手书落人间",
+   "answer": "泄露了天机",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1241",
+   "riddle": "雨天背稻草",
+   "answer": "越背越重",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1242",
+   "riddle": "雨花台的石子",
+   "answer": "五光十色",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1243",
+   "riddle": "雨后收葱",
+   "answer": "连根拔",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1244",
+   "riddle": "雨后的花园",
+   "answer": "万紫千红",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1245",
+   "riddle": "雨后的高梁苗",
+   "answer": "直往上蹿",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1246",
+   "riddle": "榆木疙瘩脑袋",
+   "answer": "死硬",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1247",
+   "riddle": "愚公移山",
+   "answer": "非一日之功",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1248",
+   "riddle": "愚公的住处",
+   "answer": "开门见山",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1249",
+   "riddle": "渔网当伞",
+   "answer": "遮不住阳光",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1250",
+   "riddle": "渔篮子提水",
+   "answer": "没一处不是漏子",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1251",
+   "riddle": "渔鼓艺人打鼓帮",
+   "answer": "敲竹杠",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1252",
+   "riddle": "渔夫听到渔汛、猎手赶上兽群",
+   "answer": "喜之不尽",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1253",
+   "riddle": "渔夫赶上鱼汛，猎手赶上兽群",
+   "answer": "喜之不尽",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1254",
+   "riddle": "渔船上打儿子",
+   "answer": "跑不了",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1255",
+   "riddle": "渔场失火",
+   "answer": "枉然（网燃）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1256",
+   "riddle": "俞伯牙摔琴",
+   "answer": "不谈（弹）了",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1257",
+   "riddle": "鱼找鱼，虾找虾，乌龟爱王八",
+   "answer": "气味相投",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1258",
+   "riddle": "鱼游锅中",
+   "answer": "好景不长",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1259",
+   "riddle": "鱼鹰下洞庭",
+   "answer": "大有作为",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1260",
+   "riddle": "鱼网里的山鸡",
+   "answer": "有翅难飞",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1261",
+   "riddle": "鱼网挡太阳",
+   "answer": "难遮盖",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1262",
+   "riddle": "鱼吞香饵",
+   "answer": "不知有钩",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1263",
+   "riddle": "鱼盆里的螃蟹",
+   "answer": "你算哪一路",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1264",
+   "riddle": "鱼苗放大海",
+   "answer": "各散四方",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1265",
+   "riddle": "鱼篓里的螃蟹",
+   "answer": "进来容易出去难",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1266",
+   "riddle": "鱼口里的水",
+   "answer": "吞吞吐吐",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1267",
+   "riddle": "鱼钩抛在河中心",
+   "answer": "放长线钓大鱼",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1268",
+   "riddle": "鱼儿钻进网眼里",
+   "answer": "进退两难",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1269",
+   "riddle": "鱼儿得水，鸟儿人林",
+   "answer": "自由自在",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1270",
+   "riddle": "鱼大吃虾，虾大吃鱼",
+   "answer": "弱肉强食",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1271",
+   "riddle": "又做巫婆又做鬼",
+   "answer": "两面装好人",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1272",
+   "riddle": "又做端公（男巫师）又做鬼",
+   "answer": "两面讨好",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1273",
+   "riddle": "又咒天子又骂娘",
+   "answer": "不忠不孝",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1274",
+   "riddle": "又娶媳妇又嫁女",
+   "answer": "双喜临门",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1275",
+   "riddle": "又敲锣鼓又放炮",
+   "answer": "想（响）到一块了",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1276",
+   "riddle": "又打收兵锣，又吹冲锋号",
+   "answer": "进退两难",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1277",
+   "riddle": "又扮巫婆又装鬼",
+   "answer": "两面讨好",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1278",
+   "riddle": "又办丧事又嫁女",
+   "answer": "一番欢喜一番愁",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1279",
+   "riddle": "有枣无枣三竿子",
+   "answer": "乱打一通",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1280",
+   "riddle": "有衣无帽",
+   "answer": "不成一套",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1281",
+   "riddle": "有西瓜不讲芝麻",
+   "answer": "光拣大的说",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1282",
+   "riddle": "有人喜欢鸡，有人喜欢鸭",
+   "answer": "各有所爱",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1283",
+   "riddle": "有人喜欢淡，有人喜欢咸",
+   "answer": "各对口味",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1284",
+   "riddle": "有钱人家的看门狗",
+   "answer": "势利眼",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1285",
+   "riddle": "有马不骑，有车不坐",
+   "answer": "练腿劲",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1286",
+   "riddle": "有骆驼不讲牛羊",
+   "answer": "光拣大的说",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1287",
+   "riddle": "有了一福想二福，有了肉：吃嫌豆腐",
+   "answer": "贪得无厌",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1288",
+   "riddle": "有了五谷想六谷",
+   "answer": "贪心不足",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1289",
+   "riddle": "有尺水，行尺船",
+   "answer": "量力而行",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1290",
+   "riddle": "有北屋，有南墙",
+   "answer": "不成东西",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1291",
+   "riddle": "游泳池里撒网",
+   "answer": "一无所获",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1292",
+   "riddle": "游方的道士",
+   "answer": "四海为家",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1293",
+   "riddle": "蚰蜒吃萤火虫",
+   "answer": "心里明白",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1294",
+   "riddle": "油炸辣椒",
+   "answer": "够戗（够受的）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1295",
+   "riddle": "油条泡汤",
+   "answer": "软瘫了",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1296",
+   "riddle": "油漆匠的家当",
+   "answer": "有两把刷子",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1297",
+   "riddle": "油瓶当鼓槌",
+   "answer": "空对空",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1298",
+   "riddle": "油篓里的西瓜",
+   "answer": "又圆又滑",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1299",
+   "riddle": "油煎冰棒",
+   "answer": "一场空",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1300",
+   "riddle": "油画里卷国画",
+   "answer": "话（画）里有话（画）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1301",
+   "riddle": "油壶里打跟头",
+   "answer": "胡（壶）闹",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1302",
+   "riddle": "邮递员进门",
+   "answer": "带信儿的来了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1303",
+   "riddle": "邮包上挂灯草",
+   "answer": "轻信",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1304",
+   "riddle": "用小虾钓鲤鱼",
+   "answer": "吃小亏占大便宜",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1305",
+   "riddle": "用人家的火做自家的饭",
+   "answer": "爱占便宜",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1306",
+   "riddle": "用了三代的钉耙",
+   "answer": "无耻（齿）",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1307",
+   "riddle": "用筷子穿针眼",
+   "answer": "难啊",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1308",
+   "riddle": "用斗量糠",
+   "answer": "不声不响",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1309",
+   "riddle": "用床单洗脸",
+   "answer": "大方",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1310",
+   "riddle": "硬要麻雀生鹅蛋",
+   "answer": "蛮不讲理",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1311",
+   "riddle": "硬牛皮",
+   "answer": "看你咋吹",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1312",
+   "riddle": "硬拿乌龟当神供",
+   "answer": "不识鳖",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1313",
+   "riddle": "硬汉子卖豆腐",
+   "answer": "人强货不硬",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1314",
+   "riddle": "硬棒槌弹棉花",
+   "answer": "越弹越乱",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1315",
+   "riddle": "硬按公鸡下蛋",
+   "answer": "指望不上",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1316",
+   "riddle": "赢得猫儿输了牛",
+   "answer": "因小失大",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1317",
+   "riddle": "蝇子见了血",
+   "answer": "走不动",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1318",
+   "riddle": "迎风吐唾沫",
+   "answer": "自作自受",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1319",
+   "riddle": "鹰嘴鸭巴掌",
+   "answer": "能吃不能拿",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1320",
+   "riddle": "鹰飞蓝天，走夜路",
+   "answer": "各走各的道",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1321",
+   "riddle": "鹰飞蓝天，狐走夜路",
+   "answer": "各走各的路",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1322",
+   "riddle": "鹰饱不抓兔，兔饱不出窝",
+   "answer": "懒对懒",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1323",
+   "riddle": "鹦鹉学舌",
+   "answer": "人云亦云",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1324",
+   "riddle": "鹦鹉的嘴巴",
+   "answer": "会说不会做",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1325",
+   "riddle": "鹦哥唱大曲",
+   "answer": "巧上加巧",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1326",
+   "riddle": "婴儿饿肚皮",
+   "answer": "有奶便是娘",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1327",
+   "riddle": "饮酒止渴",
+   "answer": "自取灭亡",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1328",
+   "riddle": "银线穿金线",
+   "answer": "两相配",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1329",
+   "riddle": "银盆打水金盆装",
+   "answer": "原谅（圆亮）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1330",
+   "riddle": "银锤对金锣",
+   "answer": "一个赛一个",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1331",
+   "riddle": "银锤打在金锣上",
+   "answer": "一声更比一声响",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1332",
+   "riddle": "淫妇唱淫曲",
+   "answer": "不堪入耳",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1333",
+   "riddle": "寅时点兵，卯时上阵",
+   "answer": "说干就干",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1334",
+   "riddle": "阴雨天拉稻草",
+   "answer": "越拖越重",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1335",
+   "riddle": "阴雨天的芝麻",
+   "answer": "难开口",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1336",
+   "riddle": "阴雨天的霹雳",
+   "answer": "大发雷火",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1337",
+   "riddle": "阴天树旗杆",
+   "answer": "四下不见影",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1338",
+   "riddle": "阴天晒褥子",
+   "answer": "不是时候",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1339",
+   "riddle": "阴天卖泥人",
+   "answer": "趁早收场",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1340",
+   "riddle": "阴天戴草帽",
+   "answer": "多此一举",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1341",
+   "riddle": "阴天打阳伞",
+   "answer": "多此一举",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1342",
+   "riddle": "阴间秀才",
+   "answer": "阴阳怪气",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1343",
+   "riddle": "阴沟里翻船",
+   "answer": "没想到的事",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1344",
+   "riddle": "阴沟里的鸭子",
+   "answer": "顾嘴不顾身",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1345",
+   "riddle": "阴沟里的旋风",
+   "answer": "刮不起来",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1346",
+   "riddle": "阴沟里的蚯蚓",
+   "answer": "成不了龙",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1347",
+   "riddle": "阴沟里的泥巴",
+   "answer": "扶不上墙",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1348",
+   "riddle": "阴沟里荡舟船",
+   "answer": "寸步难行",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1349",
+   "riddle": "阴曹地府开饭店",
+   "answer": "鬼上门",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1350",
+   "riddle": "椅子折了背",
+   "answer": "没靠头",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1351",
+   "riddle": "姨太太当家",
+   "answer": "小人得志",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1352",
+   "riddle": "姨奶奶的枕头风",
+   "answer": "软中有硬",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1353",
+   "riddle": "宜兴的壶",
+   "answer": "好嘴",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1354",
+   "riddle": "依着石碑烤火",
+   "answer": "一面热",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1355",
+   "riddle": "医院里的死人",
+   "answer": "走后门",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1356",
+   "riddle": "医院办火葬场",
+   "answer": "死活都要钱",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1357",
+   "riddle": "衣角扫死人",
+   "answer": "好威风",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1358",
+   "riddle": "一嘴吞了个鞋帮子",
+   "answer": "心里有底",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1359",
+   "riddle": "一只手遮脸",
+   "answer": "独当一面",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1360",
+   "riddle": "一只手吹笛",
+   "answer": "顾此失彼",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1361",
+   "riddle": "一只喇叭一把号",
+   "answer": "各吹各的调",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1362",
+   "riddle": "一只筷子吃面",
+   "answer": "独挑",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1363",
+   "riddle": "一只脚踩在门槛上",
+   "answer": "不知进退",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1364",
+   "riddle": "一丈厚的烧饼",
+   "answer": "吃不透",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1365",
+   "riddle": "一丈高的房子，丈八长的菩萨",
+   "answer": "盛不下",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1366",
+   "riddle": "一张嘴巴两张皮",
+   "answer": "横说竖说都有理",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1367",
+   "riddle": "一张纸画了三个鼻子",
+   "answer": "不要脸",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1368",
+   "riddle": "一月穿三十双鞋",
+   "answer": "日日新",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1369",
+   "riddle": "一网打尽天下鱼",
+   "answer": "想到办不到",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1370",
+   "riddle": "一碗白开水",
+   "answer": "淡而无味",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1371",
+   "riddle": "一头钻进风箱里",
+   "answer": "两头受气",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1372",
+   "riddle": "一头撞倒阎王爷",
+   "answer": "冒失鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1373",
+   "riddle": "一头栽到煤堆里",
+   "answer": "霉（煤）到顶了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1374",
+   "riddle": "一桶开水烫在狗身上",
+   "answer": "遍体鳞（淋）伤",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1375",
+   "riddle": "一条腿的板凳",
+   "answer": "站不住脚",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1376",
+   "riddle": "一条犁沟走到底",
+   "answer": "死不回头",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1377",
+   "riddle": "一条道走到黑",
+   "answer": "死心眼",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1378",
+   "riddle": "一天下了三场雨",
+   "answer": "缺少情（晴）意",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1379",
+   "riddle": "一天卖三根黄瓜",
+   "answer": "发不了大财",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1380",
+   "riddle": "一天到晚淡茶饭",
+   "answer": "不吃香",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1381",
+   "riddle": "一塘的鸭子",
+   "answer": "呱呱叫",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1382",
+   "riddle": "一手抓泥鳅，一手逗黄鳝",
+   "answer": "两头耍滑",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1383",
+   "riddle": "一手遮天，一手捂地",
+   "answer": "瞒上瞒下",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1384",
+   "riddle": "一手拿针，一手拿线",
+   "answer": "望眼欲穿",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1385",
+   "riddle": "一人一把号",
+   "answer": "各畋各的调",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1386",
+   "riddle": "一锹挖出个金娃娃",
+   "answer": "异想天开",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1387",
+   "riddle": "一千只麻雀炒一锅",
+   "answer": "多嘴多舌",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1388",
+   "riddle": "一千文钱分四处",
+   "answer": "二百五",
+   "category": "寓意",
+   "pun": ""
+  },
+  {
+   "id": "xy-1389",
+   "riddle": "一盘棋下了三天",
+   "answer": "棋逢对手",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1390",
+   "riddle": "一毛钱买了一筐蒜壳",
+   "answer": "贱皮子",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1391",
+   "riddle": "一雷天下响",
+   "answer": "处处皆知",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1392",
+   "riddle": "一口棺材睡两人",
+   "answer": "死对头",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1393",
+   "riddle": "一口吃下扁担",
+   "answer": "横了心",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1394",
+   "riddle": "一斤肉放进四两盐",
+   "answer": "闲（咸）人",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1395",
+   "riddle": "一斤霉面做个馍",
+   "answer": "废物点心",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1396",
+   "riddle": "一锅骨头汤",
+   "answer": "全是光棍",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1397",
+   "riddle": "一跟头栽到屋外边",
+   "answer": "门里出身",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1398",
+   "riddle": "一根筷子捡花生米",
+   "answer": "挑拨",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1399",
+   "riddle": "一根肠子通到底",
+   "answer": "直性子",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1400",
+   "riddle": "一个院里住两家",
+   "answer": "谁也知道谁",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1401",
+   "riddle": "一个媳妇几个婆",
+   "answer": "不知听谁的",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1402",
+   "riddle": "一个窝里的王八",
+   "answer": "龟子龟孙",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1403",
+   "riddle": "一个人唱台戏",
+   "answer": "独角",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1404",
+   "riddle": "一个人拜把子（朋友结为异姓兄弟）",
+   "answer": "你算老几",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1405",
+   "riddle": "一个马鞍上的人",
+   "answer": "同奔前程",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1406",
+   "riddle": "一个锅里吃饭",
+   "answer": "彼此彼此",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1407",
+   "riddle": "一个病房的病友",
+   "answer": "同病相怜",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1408",
+   "riddle": "一吊钱放在门槛上",
+   "answer": "里外半吊子",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1409",
+   "riddle": "一层布做的夹袄",
+   "answer": "反正都是理（里）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1410",
+   "riddle": "一步一个脚印",
+   "answer": "脚踏实地",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1411",
+   "riddle": "一辈子做寡妇",
+   "answer": "老手（守）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1412",
+   "riddle": "一百个和尚念经",
+   "answer": "异口同声",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1413",
+   "riddle": "一把芝麻撒上天",
+   "answer": "星星点点",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1414",
+   "riddle": "一把钥匙开一把锁",
+   "answer": "配就的",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1415",
+   "riddle": "掖着个孙悟空",
+   "answer": "憋出个猴来",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1416",
+   "riddle": "夜莺配鹦鹉",
+   "answer": "正合适",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1417",
+   "riddle": "夜明珠埋在粪堆里",
+   "answer": "屈才（财）",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1418",
+   "riddle": "夜明珠喘气",
+   "answer": "活宝",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1419",
+   "riddle": "夜壶打了把",
+   "answer": "光剩嘴了",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1420",
+   "riddle": "夜耗子偷食",
+   "answer": "黑天干事",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1421",
+   "riddle": "夜不关门",
+   "answer": "穷壮胆",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1422",
+   "riddle": "叶公好龙",
+   "answer": "口是心非",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1423",
+   "riddle": "野兽当家",
+   "answer": "荒凉",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1424",
+   "riddle": "野猫撵走家猫",
+   "answer": "喧宾夺主",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1425",
+   "riddle": "野马脱缰",
+   "answer": "横冲直撞",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1426",
+   "riddle": "野鸡生蛋",
+   "answer": "藏头露尾",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1427",
+   "riddle": "野鸡戴皮帽",
+   "answer": "冒充鹰",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1428",
+   "riddle": "野地里烧火",
+   "answer": "就地取材",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1429",
+   "riddle": "野地里撵兔子",
+   "answer": "谁逮住就属谁",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1430",
+   "riddle": "爷爷的长相",
+   "answer": "老样子",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1431",
+   "riddle": "爷俩分家",
+   "answer": "另起炉灶",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1432",
+   "riddle": "爷俩掉到河里",
+   "answer": "各扑腾各的",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1433",
+   "riddle": "要甜的拿糖罐，要酸的拿醋坛",
+   "answer": "得心应手",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1434",
+   "riddle": "要你抓鸡，你偏捉鹅",
+   "answer": "故意捣乱",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1435",
+   "riddle": "要饭花子（乞丐）放炮",
+   "answer": "穷咋呼",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1436",
+   "riddle": "要饭的走到崖边上",
+   "answer": "穷途末路",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1437",
+   "riddle": "要饭的起五更",
+   "answer": "穷忙",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1438",
+   "riddle": "要饭的拿戳子",
+   "answer": "逞（称）什么",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1439",
+   "riddle": "要饭的流眼泪",
+   "answer": "穷伤心",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1440",
+   "riddle": "要饭的看丈母娘",
+   "answer": "穷孝顺",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1441",
+   "riddle": "要饭的给龙王上供",
+   "answer": "穷人有个穷心",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1442",
+   "riddle": "要饭的打竹板",
+   "answer": "耍贫嘴",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1443",
+   "riddle": "要饭的打摆子（患疟疾）",
+   "answer": "穷哆嗦",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1444",
+   "riddle": "要饭的不见了讨口棍",
+   "answer": "受狗欺",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1445",
+   "riddle": "药铺里卖花圈",
+   "answer": "死活都要钱",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1446",
+   "riddle": "药铺里挂蛇皮",
+   "answer": "打着吓人的幌子",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1447",
+   "riddle": "药罐子里的枣子",
+   "answer": "虚胖",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1448",
+   "riddle": "舀米汤洗澡",
+   "answer": "尽办糊涂事",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1449",
+   "riddle": "摇着扇子聊天",
+   "answer": "谈笑风生",
+   "category": "生活",
+   "pun": ""
+  },
+  {
+   "id": "xy-1450",
+   "riddle": "妖怪揍和尚",
+   "answer": "精打光",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1451",
+   "riddle": "幺儿子娶媳妇",
+   "answer": "大事完毕",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1452",
+   "riddle": "养济院里的孩子",
+   "answer": "穷小子",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1453",
+   "riddle": "杨宗保和穆桂英姻缘",
+   "answer": "打出来的",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1454",
+   "riddle": "阎王桌上抓供果",
+   "answer": "送死",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1455",
+   "riddle": "阎王爷做的芝麻饼",
+   "answer": "鬼点子多",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1456",
+   "riddle": "阎王爷照相",
+   "answer": "鬼头鬼脑",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1457",
+   "riddle": "阎王爷照镜子",
+   "answer": "鬼样子",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1458",
+   "riddle": "阎王爷招手",
+   "answer": "没得救",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1459",
+   "riddle": "阎王爷下请贴",
+   "answer": "不去不行",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1460",
+   "riddle": "阎王爷吸鸦片",
+   "answer": "大烟鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1461",
+   "riddle": "阎王爷讨口（讨饭）",
+   "answer": "穷鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1462",
+   "riddle": "阎王爷死了",
+   "answer": "鬼哭神嚎",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1463",
+   "riddle": "阎王爷使计谋",
+   "answer": "诡（鬼）计多端",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1464",
+   "riddle": "阎王爷审案子",
+   "answer": "尽是鬼事",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1465",
+   "riddle": "阎王爷烧炕",
+   "answer": "点鬼火",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1466",
+   "riddle": "阎王爷上吊",
+   "answer": "短命鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1467",
+   "riddle": "阎王爷请客",
+   "answer": "净是鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1468",
+   "riddle": "阎王爷敲门",
+   "answer": "内中有鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1469",
+   "riddle": "阎王爷拉家常",
+   "answer": "讲鬼话",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1470",
+   "riddle": "阎王爷开布店",
+   "answer": "鬼扯",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1471",
+   "riddle": "阎王爷好见",
+   "answer": "小鬼难缠",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1472",
+   "riddle": "阎王爷点生死簿",
+   "answer": "一笔勾销",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1473",
+   "riddle": "阎王爷的奏折",
+   "answer": "鬼话连篇",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1474",
+   "riddle": "阎王爷的扇子",
+   "answer": "两面阴",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1475",
+   "riddle": "阎王爷的爸爸",
+   "answer": "老不死的鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1476",
+   "riddle": "阎王爷出天花",
+   "answer": "净是鬼点子",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1477",
+   "riddle": "阎王爷抽烟",
+   "answer": "鬼火直冒",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1478",
+   "riddle": "阎王爷吃黄豆",
+   "answer": "鬼吵（炒）",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1479",
+   "riddle": "阎王爷不戴帽子",
+   "answer": "鬼头鬼脑",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1480",
+   "riddle": "阎王爷变戏法",
+   "answer": "鬼把戏",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1481",
+   "riddle": "阎王写文章",
+   "answer": "鬼话连篇",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1482",
+   "riddle": "阎王吸鸦片",
+   "answer": "大烟鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1483",
+   "riddle": "阎王讨债",
+   "answer": "催命鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1484",
+   "riddle": "阎王奶奶绣荷包",
+   "answer": "鬼花招",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1485",
+   "riddle": "阎王奶奶害喜病",
+   "answer": "怀鬼胎",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1486",
+   "riddle": "阎王老子做木匠",
+   "answer": "鬼斧神工",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1487",
+   "riddle": "阎王老子谈家常",
+   "answer": "尽讲鬼话",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1488",
+   "riddle": "阎王开会",
+   "answer": "都不是人",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1489",
+   "riddle": "阎王开店",
+   "answer": "无人买",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1490",
+   "riddle": "阎王给小鬼拜年",
+   "answer": "颠倒着做",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1491",
+   "riddle": "阎王殿里玩戏法",
+   "answer": "鬼花招",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1492",
+   "riddle": "阎王殿里开染房",
+   "answer": "色鬼",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1493",
+   "riddle": "阎王的蒲扇",
+   "answer": "扇阴风",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1494",
+   "riddle": "阎王打瞌睡",
+   "answer": "点错了名",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1495",
+   "riddle": "阎王出丧",
+   "answer": "鬼哭神嚎",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1496",
+   "riddle": "阎王不戴帽",
+   "answer": "鬼头鬼脑",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1497",
+   "riddle": "阎王办事",
+   "answer": "鬼差",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1498",
+   "riddle": "鸭棚老汉睡懒觉",
+   "answer": "不简单（捡蛋）",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1499",
+   "riddle": "鸭棚的老汉睡懒觉",
+   "answer": "不简（拣）单（蛋）",
+   "category": "人物",
+   "pun": ""
+  },
+  {
+   "id": "xy-1500",
+   "riddle": "丫鬟抱孩子",
+   "answer": "人家的",
    "category": "人物",
    "pun": ""
   }

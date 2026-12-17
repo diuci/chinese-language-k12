@@ -77,11 +77,23 @@ SCENE_KEYWORDS = {
     'zaoshi': ['市', '朝', '菜', '鱼', '米', '街', '巷', '人', '卖', '买', '喧', '烟火'],
     'zhuiju': ['剧', '戏', '曲', '歌', '舞', '台', '影', '梦', '灯', '楼', '帘', '幕'],
 }
-TARGET = 8
+TARGET = 10
 
 
 def enrich(public):
     pieces = public.get('pieces', [])
+    # 先执行规则表：命中关键词必须含目标场景（与站点审计同口径，防场景错配）
+    import json, os
+    rules_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'scene-rules.json')
+    if os.path.exists(rules_path):
+        rules = json.loads(open(rules_path, encoding='utf-8').read())
+        for p in pieces:
+            text = p.get('text') or ''
+            for kws, targets in rules:
+                if any(k in text for k in kws):
+                    for sid in targets:
+                        if sid not in (p.get('scenes') or []):
+                            p.setdefault('scenes', []).append(sid)
     cnt = Counter(s for p in pieces for s in p.get('scenes', []))
     added = {}
     for sid, kws in SCENE_KEYWORDS.items():

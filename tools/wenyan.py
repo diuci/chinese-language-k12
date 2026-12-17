@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""阶段 3 · 文言词语 100 条（虚词 18 + 实词 52 + 古今异义 30）。
+"""阶段 3 · 文言词语 300 条（虚词 30 + 实词 150 + 古今异义 50 + 词类活用 20 + 特殊句式 20 + 断句翻译 15 + 文化名物 15）。
 
 例句一律走库内篇目闸门：按标题定位、按去标点文本匹配，不允许库外自造句。
 产物：wenyan/<类别>/<词>.md + data/wenyan.json（含 checksums）。
@@ -16,6 +16,10 @@ OUT = ROOT / 'wenyan'
 DATA = ROOT / 'data' / 'wenyan.json'
 POEMS = ROOT / 'data' / 'poems.json'
 CHECKSUMS = ROOT / 'data' / 'wenyan-checksums.json'
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import wenyan_extra as _EX
+
 
 
 def die(msg):
@@ -136,13 +140,22 @@ GUJIN = [
     ('夫', 'fú', '那，指示代词。', '丈夫；成年男子。', '岳阳楼记', '予观夫巴陵胜状，在洞庭一湖。', '「夫」读 fú，作指示代词，可译为「那」。'),
 ]
 
+XU = list(XU) + list(_EX.XU2)
+SHI = list(SHI) + list(_EX.SHI2)
+GUJIN = list(GUJIN) + list(_EX.GUJIN2)
+HUOYONG = list(_EX.HUOYONG)
+JUSHI = list(_EX.JUSHI)
+DUANJU = list(_EX.DUANJU)
+MINGWU = list(_EX.MINGWU)
+QUOTA = {'虚词': 30, '实词': 150, '古今异义': 50, '词类活用': 20, '特殊句式': 20, '断句翻译': 15, '文化名物': 15}
+
 
 def load_items():
-    if len(XU) != 18 or len(SHI) != 52 or len(GUJIN) != 30:
-        die('条目配额不对：虚词 %d/18，实词 %d/52，古今异义 %d/30' % (len(XU), len(SHI), len(GUJIN)))
+    if len(XU) != 30 or len(SHI) != 150 or len(GUJIN) != 50 or len(HUOYONG) != 20 or len(JUSHI) != 20 or len(DUANJU) != 15 or len(MINGWU) != 15:
+        die('条目配额不对：%d/%d/%d/%d/%d/%d/%d' % (len(XU), len(SHI), len(GUJIN), len(HUOYONG), len(JUSHI), len(DUANJU), len(MINGWU)))
     poems = json.loads(POEMS.read_text(encoding='utf-8'))['poems']
     items = []
-    specs = [('虚词', 'xu', XU), ('实词', 'shi', SHI), ('古今异义', 'gujin', GUJIN)]
+    specs = [('虚词', 'xu', XU), ('实词', 'shi', SHI), ('古今异义', 'gujin', GUJIN), ('词类活用', 'hy', HUOYONG), ('特殊句式', 'js', JUSHI), ('断句翻译', 'dj', DUANJU), ('文化名物', 'mw', MINGWU)]
     for cat, prefix, rows in specs:
         for i, row in enumerate(rows, 1):
             if cat == '古今异义':
@@ -177,6 +190,10 @@ def load_items():
     if len(gw) != len(set(gw)):
         die('古今异义词头重复')
     return items
+
+
+def fname(it):
+    return re.sub(r'[\\/:*?"<>|]', '／', it['word']) + '.md'
 
 
 def md_text(it):
@@ -215,7 +232,7 @@ def md_text(it):
 def payload(items):
     return json.dumps({
         'count': len(items),
-        'categories': {'虚词': 18, '实词': 52, '古今异义': 30},
+        'categories': dict(QUOTA),
         'items': items,
     }, ensure_ascii=False, indent=1)
 
@@ -234,7 +251,7 @@ def build():
     for it in items:
         d = OUT / it['category']
         d.mkdir(parents=True, exist_ok=True)
-        (d / (it['word'] + '.md')).write_text(md_text(it), encoding='utf-8')
+        (d / fname(it)).write_text(md_text(it), encoding='utf-8')
     DATA.write_text(payload(items), encoding='utf-8')
     CHECKSUMS.write_text(checksums(items), encoding='utf-8')
     print('[wenyan] %d 条 → %s + %s' % (len(items), OUT.relative_to(ROOT), DATA.relative_to(ROOT)))
@@ -251,24 +268,24 @@ def check():
     if len(files) != len(items):
         probs.append('文件数 %d ≠ 条目 %d' % (len(files), len(items)))
     for it in items:
-        f = OUT / it['category'] / (it['word'] + '.md')
+        f = OUT / it['category'] / fname(it)
         if not f.exists() or f.read_text(encoding='utf-8') != md_text(it):
             probs.append('%s 文件缺失或与当场生成不一致' % it['word'])
     if probs:
         for p in probs[:12]:
             print('[wenyan] CHECK FAIL: ' + p)
         die('文言词语校验失败 %d 处' % len(probs))
-    print('[wenyan] --check 通过：100 条（18/52/30），例句全部命中库内篇目，产物一致')
+    print('[wenyan] --check 通过：%d 条（%d/%d/%d/%d/%d/%d/%d），例句全部命中库内篇目，产物一致' % (len(items), len(XU), len(SHI), len(GUJIN), len(HUOYONG), len(JUSHI), len(DUANJU), len(MINGWU)))
 
 
 def selftest():
-    ok = [len(XU) == 18, len(SHI) == 52, len(GUJIN) == 30]
+    ok = [len(XU) == 30, len(SHI) == 150, len(GUJIN) == 50, len(HUOYONG) == 20, len(JUSHI) == 20, len(DUANJU) == 15, len(MINGWU) == 15]
     # 坏例：脚本必须抓出库外例句
     bad = norm('此句绝不在诗库之中')
     ok.append(bad not in norm('学而时习之不亦说乎'))
     if not all(ok):
         die('selftest 失败: %r' % ok)
-    print('[wenyan] selftest 通过：配额 18/52/30 与库外例句拦截都试到了')
+    print('[wenyan] selftest 通过：配额 30/150/50/20/20/15/15 与库外例句拦截都试到了')
     return 0
 
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""阶段 4 · 名言警句 500 条（10 主题 × 20 条，公版原文 + 主题分类 + 自述白话）。
+"""阶段 4 · 名言警句 1000 条（10 主题 × 20 条，公版原文 + 主题分类 + 自述白话）。
 
 原文属公版；白话释义为本站自撰（CC BY 4.0）。
 产物：mingyan/<主题>/<id>.md + data/mingyan.json + data/mingyan-checksums.json。
@@ -54,7 +54,7 @@ def sums(items):
 
 def validate(items):
     probs = []
-    if len(items) != 500: probs.append('条数 %d != 500' % len(items))
+    if len(items) != 1000: probs.append('条数 %d != 1000' % len(items))
     if len({x['quote'] for x in items}) != len(items): probs.append('原文重复')
     if len({x['id'] for x in items}) != len(items): probs.append('id 重复')
     for t in THEMES:
@@ -89,12 +89,12 @@ def check():
     if probs:
         for p in probs[:12]: print('[mingyan] CHECK FAIL: ' + p)
         die('名言警句校验失败 %d 处' % len(probs))
-    print('[mingyan] --check 通过：500 条（10 主题 × 20 条），原文/主题/白话齐备，产物一致')
+    print('[mingyan] --check 通过：1000 条（10 主题 × 20 条），原文/主题/白话齐备，产物一致')
 
 def selftest():
     items = load_items()
     bad = [{'id': 'x', 'quote': '短', 'source': '', 'theme': '未知', 'paraphrase': ''}]
-    ok = [len(items) == 500, not validate(items), bool(validate(bad))]
+    ok = [len(items) == 1000, not validate(items), bool(validate(bad))]
     if not all(ok): die('selftest 失败: %r' % ok)
     print('[mingyan] selftest 通过：配额、主题与坏例子拦截都试到了')
     return 0

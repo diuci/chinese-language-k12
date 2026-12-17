@@ -24,6 +24,13 @@ CATS = [
     ('诗经楚辞', 'ext-shijing', 'ext_data_shijing', '先秦', 20, 'S9', 'https://zh.wikisource.org/wiki/詩經', -476),
     ('汉魏六朝', 'ext-hanwei', 'ext_data_hanwei', '汉魏六朝', 30, 'S9', 'https://zh.wikisource.org/wiki/古詩源', 581),
     ('元曲', 'ext-yuanqu', 'ext_data_yuanqu', '元', 17, 'S9', 'https://zh.wikisource.org/wiki/全元曲', 1368),
+    # 2026-12-17 扩容：计划《全站内容丰富化计划-2026-12-17》唐诗/宋词/诗经/汉魏/元曲/明清诗文 +400
+    ('唐诗', 'ext-tang3', 'ext_data_tang3', '唐', 150, 'S3', 'https://github.com/chinese-poetry/chinese-poetry', 907),
+    ('宋词', 'ext-songci3', 'ext_data_songci3', '宋', 120, 'S3', 'https://github.com/chinese-poetry/chinese-poetry', 1279),
+    ('诗经楚辞', 'ext-shijing2', 'ext_data_shijing2', '先秦', 49, 'S3', 'https://github.com/chinese-poetry/chinese-poetry', -476),
+    ('汉魏六朝', 'ext-hanwei2', 'ext_data_hanwei2', '汉魏六朝', 6, 'S3', 'https://github.com/chinese-poetry/chinese-poetry', 581),
+    ('元曲', 'ext-yuanqu2', 'ext_data_yuanqu2', '元', 25, 'S3', 'https://github.com/chinese-poetry/chinese-poetry', 1368),
+    ('明清诗文', 'ext-mingqing', 'ext_data_mingqing', '明清', 50, 'S3', 'https://github.com/chinese-poetry/chinese-poetry', 1911),
 ]
 
 
@@ -38,13 +45,16 @@ def load_all():
         mod = importlib.import_module(modname)
         rows = getattr(mod, {'ext_data_tang': 'T', 'ext_data_tang2': 'T', 'ext_data_songci': 'C', 'ext_data_songci2': 'C',
                              'ext_data_shijing': 'S', 'ext_data_hanwei': 'H',
-                             'ext_data_yuanqu': 'Q'}[modname])
+                             'ext_data_yuanqu': 'Q', 'ext_data_tang3': 'T', 'ext_data_songci3': 'C',
+                             'ext_data_shijing2': 'S', 'ext_data_hanwei2': 'H', 'ext_data_yuanqu2': 'Q',
+                             'ext_data_mingqing': 'M'}[modname])
         if len(rows) != want:
             die('%s 应为 %d 首，实际 %d 首' % (cat, want, len(rows)))
         for i, row in enumerate(rows, 1):
-            if len(row) != 9:
+            if len(row) not in (9, 10):
                 die('%s 第 %d 首字段数不对' % (cat, i))
-            title, author, died, form, theme, emotion, lines_s, notes_s, analysis = row
+            title, author, died, form, theme, emotion, lines_s, notes_s, analysis = row[:9]
+            row_dynasty = row[9] if len(row) == 10 else dynasty
             lines = [x.strip() for x in lines_s.split('|') if x.strip()]
             notes = [x.strip() for x in notes_s.split('|') if x.strip()]
             if not lines or not notes or not analysis:
@@ -56,7 +66,7 @@ def load_all():
                 'category': cat,
                 'title': title,
                 'author': author,
-                'dynasty': dynasty,
+                'dynasty': row_dynasty,
                 'died': died,
                 'eraEnd': None if died is not None else (
                     -200 if title == '越人歌' else
@@ -206,24 +216,26 @@ def check(items):
             problems.append('%s 缺扩展库标签' % it['id'])
         if '## 注释' not in txt or '## 简析' not in txt:
             problems.append('%s 缺注释或简析' % it['id'])
-        if 'sourceUrl: https://zh.wikisource.org/wiki/' not in txt:
+        if not ('sourceUrl: https://zh.wikisource.org/wiki/' in txt
+                or 'sourceUrl: https://github.com/chinese-poetry/chinese-poetry' in txt):
             problems.append('%s 来源链接不合规' % it['id'])
     if problems:
         for p in problems[:20]:
             print('[ext-poems] CHECK FAIL: ' + p)
         die('扩展库校验失败 %d 处' % len(problems))
-    print('[ext-poems] --check 通过：%d 篇，5 类齐备，字段/来源/注释/简析一致' % len(items))
+    print('[ext-poems] --check 通过：%d 篇，9 类齐备，字段/来源/注释/简析一致' % len(items))
 
 
 def selftest():
     items = load_all()
     must = []
-    must.append(len(items) == 487)
-    must.append(sum(1 for x in items if x['category'] == '唐诗') == 306)
-    must.append(sum(1 for x in items if x['category'] == '宋词') == 114)
-    must.append(sum(1 for x in items if x['category'] == '诗经楚辞') == 20)
-    must.append(sum(1 for x in items if x['category'] == '汉魏六朝') == 30)
-    must.append(sum(1 for x in items if x['category'] == '元曲') == 17)
+    must.append(len(items) == 887)
+    must.append(sum(1 for x in items if x['category'] == '唐诗') == 456)
+    must.append(sum(1 for x in items if x['category'] == '宋词') == 234)
+    must.append(sum(1 for x in items if x['category'] == '诗经楚辞') == 69)
+    must.append(sum(1 for x in items if x['category'] == '汉魏六朝') == 36)
+    must.append(sum(1 for x in items if x['category'] == '元曲') == 42)
+    must.append(sum(1 for x in items if x['category'] == '明清诗文') == 50)
     must.append(all(x['lines'] and x['notes'] and x['analysis'] for x in items))
     # 坏例：缺注释必须拦住
     bad = dict(items[0])

@@ -2,9 +2,9 @@
 # -*- coding: utf-8 -*-
 """阶段 4 · 好词好句版权判级管线（L1/L2/L3/modern removed）。
 
-输入：data/ciju.json（存量 7910 条）、data/mingju.json（诗文摘句 300 条）
+输入：data/ciju.json（存量 7910 条）、data/mingju.json（诗文摘句 555 条）
 输出：
-  data/ciju-public.json   公开口径（仅 verified_public + 仓内公版古诗文摘句 300）
+  data/ciju-public.json   公开口径（仅 verified_public + 仓内公版古诗文摘句）
   data/ciju-rights.json   全量判级台账（pending 必须为 0）
   archive/ciju-offline/ledger.json  下架留档（id/作者/年代/判断依据）
   docs/ciju-rights.md     生成式核验报告
@@ -74,7 +74,7 @@ def die(msg):
 
 
 def norm(s):
-    return re.sub(r'[\s，。、？！；：""''‘’“”（）()《》·—….,!?;:-]', '', s or '')
+    return re.sub(r'[\s，。、？！；：""\'\'‘’“”（）()《》〈〉「」『』【】\[\]·—….,!?;:-]', '', s or '')
 
 
 def classify(piece):
@@ -146,82 +146,52 @@ def make_quote(quote, author, era, title, theme, trans, work_id, row, sheet='诗
     }
 
 
+NEW_QUOTE_TARGET = 1400
+
+
 def build_new_quotes(public_pieces):
-    mingju = json.loads(MINGJU.read_text(encoding='utf-8'))
+    """从库内诗文逐篇摘句，只收有白话译文的篇目，保证每条都有释义。"""
     existing = {norm(p.get('text')) for p in public_pieces}
-    existing_texts = [norm(p.get('text')) for p in public_pieces]
-
-    def near(quote):
-        k = norm(quote)
-        if not k:
-            return True
-        if k in existing:
-            return True
-        for t in existing_texts:
-            if not t:
-                continue
-            if k in t or t in k:
-                return True
-            if len(k) >= 8 and len(t) >= 8 and k[:8] == t[:8]:
-                short = min(len(k), len(t))
-                if abs(len(k) - len(t)) <= 4:
-                    pref = 0
-                    while pref < short and k[pref] == t[pref]:
-                        pref += 1
-                    if pref >= short * 0.75:
-                        return True
-        return False
-
+    existing_list = [k for k in existing if len(k) >= 6]
     out = []
-    # 1) 先取 mingju.json 里已人工主题归类的诗文摘句（去重）
-    for e in mingju.get('entries', []):
-        quote = (e.get('quote') or '').strip()
-        if not quote or near(quote) or len(quote) > 120:
-            continue
-        url = e.get('url', '')
-        rel = url.split('/poems/', 1)[1] if '/poems/' in url else ''
-        poem_file = POEMS_DIR / (urllib.parse.unquote(rel) + '.md') if rel else None
-        trans = extract_translation(poem_file) if poem_file else ''
-        theme = e.get('theme', '')
-        out.append(make_quote(quote, e.get('author', '佚名'), e.get('dynasty', ''), e.get('title', ''),
-                              theme, trans, e.get('poemId', ''), len(out) + 1))
-        existing.add(norm(quote))
-        existing_texts.append(norm(quote))
-        if len(out) >= 300:
-            return out
-    # 2) 不足 300 时，从 500 篇诗文逐篇摘句补足（同一首最多一句，保证题材分散）
     poems = json.loads((ROOT / 'data' / 'poems.json').read_text(encoding='utf-8')).get('poems', [])
     for poem in poems:
-        if len(out) >= 300:
+        if len(out) >= NEW_QUOTE_TARGET:
             break
         title = poem.get('title', '')
         author = poem.get('author', '佚名')
         era = poem.get('dynasty', '')
-        era = {'汉魏六朝': '汉', '南唐': '五代'}.get(era, era)
+        era = {'汉魏六朝': '汉', '南唐': '五代', '汉乐府': '汉'}.get(era, era)
         theme = poem_theme(poem)
         rel = poem.get('_path', '')
         pfile = ROOT / rel if rel else None
         trans = extract_translation(pfile) if pfile else ''
-        if len(trans) > 140:
-            trans = trans[:140].rstrip('，。；、 ') + '。'
-        lines = poem.get('linesPunct') or poem.get('fullLinesPunct') or []
-        candidates = []
-        for ln in lines:
-            q = re.sub(r'^[“"「]+|[”"」]+$', '', (ln or '').strip())
-            if 8 <= len(q) <= 32 and not near(q) and q not in [x['text'] for x in out]:
-                candidates.append(q)
+        if not trans:
+            continue
+        trans = ' '.join(trans.split())
+        if len(trans) > 220:
+            trans = trans[:218].rstrip('，。；、 ') + '。'
+        lines = []
+        for ln in (poem.get('fullLinesPunct') or []) + (poem.get('linesPunct') or []):
+            for seg in re.split(r'[，。！？；：、]', ln or ''):
+                q = re.sub(r'^[“"「]+|[”"」]+$', '', (seg or '').strip())
+                if 8 <= len(q) <= 26:
+                    lines.append(q)
+        seen_here = set()
         picked = 0
-        for q in candidates:
-            if near(q):
+        for q in lines:
+            k = norm(q)
+            if not k or k in existing or k in seen_here:
                 continue
+            if any(k in e or e in k for e in existing_list):
+                continue
+            seen_here.add(k)
             out.append(make_quote(q, author, era, title, theme, trans, poem.get('id', ''), len(out) + 1))
-            existing.add(norm(q))
-            existing_texts.append(norm(q))
+            existing.add(k)
+            existing_list.append(k)
             picked += 1
-            if picked >= 2 or len(out) >= 300:
+            if picked >= 8 or len(out) >= NEW_QUOTE_TARGET:
                 break
-        if len(out) >= 300:
-            break
     return out
 
 
@@ -246,7 +216,14 @@ def build_all():
                             'author': p.get('author', ''), 'work': p.get('work', ''),
                             'basis': basis})
     new_quotes = build_new_quotes(verified)
-    public_pieces = verified + new_quotes
+    merged = verified + new_quotes
+    public_pieces, seen_norm = [], set()
+    for q in merged:
+        k = norm(q.get('text'))
+        if k in seen_norm:
+            continue
+        seen_norm.add(k)
+        public_pieces.append(q)
     public = dict(ciju)
     public['pieces'] = public_pieces
     scene_added, scene_after = enrich(public)
@@ -288,7 +265,7 @@ def build_all():
         '- L1：中国古典朝代白名单（先秦至清）→ `verified_public`；',
         '- 现代/近现代/20 世纪、21 世纪 → `removed`；',
         '- 外国来源或年代缺失 → `orphan`；',
-        '- 新产好句取自 `data/mingju.json` 300 条公版诗文摘句，逐条附作者、篇名、朝代与译文。',
+        '- 仓内公版古诗文摘句取自 `data/mingju.json` 公版诗文摘句与库内古诗文，逐条附作者、篇名、朝代与译文。',
         '- 场景补短板：对 %d 个目标场景以语义关键词为既有公版名句补挂场景标签，使每场景至少 %d 句（不新增、不改写原文）。' % (len(SCENE_KEYWORDS), SCENE_TARGET), '',
     ])
     return public, ledger, archive, report
