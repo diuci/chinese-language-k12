@@ -6,6 +6,7 @@ work: "送杜少府之任蜀州"
 era: "唐"
 translation: null
 note: "送别时宽慰：知己虽远犹近。"
+avoid: "写送别友人、友情不受距离阻隔，不用于男女表白。"
 scenes: ["songbie"]
 moods: ["wennuan"]
 places: []

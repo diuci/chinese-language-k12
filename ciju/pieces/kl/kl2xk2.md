@@ -6,6 +6,7 @@ work: "将进酒"
 era: "唐"
 translation: "上天造就我这人才必定有用处，千金散尽了也还能再挣回来。"
 note: "被低估也不慌，终会轮到我，配自信自拍。"
+avoid: "写豪迈自信，不是鼓励挥霍钱财。"
 scenes: ["fanshen","shiye","beike","jianchi","lizhi","xianzuo","yongqi","luobang","yinjiu"]
 moods: ["haomai","jueqiang","anwei","jiaoao","zhenfen","zixin"]
 places: []

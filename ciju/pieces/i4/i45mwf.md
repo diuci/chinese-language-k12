@@ -6,6 +6,7 @@ work: "春日"
 era: "宋"
 translation: "随处都能认出东风的面貌，万紫千红都是春天。"
 note: "春天全貌的总结句，适合配一整组花。"
+avoid: "赞美春景与多样生机，不硬套在秋景、冬景上。"
 scenes: ["chuchun","chunhua"]
 moods: ["xinshang"]
 places: []

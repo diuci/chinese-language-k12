@@ -6,6 +6,7 @@ work: "蜀相"
 era: "唐"
 translation: "出兵还没取胜自己先去世了，长久地让后世英雄泪满衣襟。"
 note: "壮志未成的遗憾。"
+avoid: "叹壮志未酬，不宜用于日常小失败。"
 scenes: ["huaicai","daonian","huaigu"]
 moods: ["beiliang","beizhuang"]
 places: []

@@ -6,6 +6,7 @@ work: "龟虽寿"
 era: "汉"
 translation: "老马伏在槽边仍想驰千里，有志之士年老雄心不减。"
 note: "年纪不小又被优化，发这句说雄心还在。"
+avoid: "写年长者仍有壮志，不要用来讽刺老人。"
 scenes: ["shiye","zhongnian","jianchi"]
 moods: ["zhuangzhi","haomai","zhenfen"]
 places: []

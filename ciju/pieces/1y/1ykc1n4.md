@@ -6,6 +6,7 @@ work: "望岳"
 era: "唐"
 translation: "定要登上绝顶，看众山都显渺小。"
 note: "登顶第一句，气最足。配九宫格山景或站在山巅的背影。"
+avoid: "多写登高望远、立志与展望，不拿来形容“瞧不起别人”。"
 scenes: ["dengding","chufa"]
 moods: ["haomai","zhuangzhi","rongyao","jiaoao"]
 places: ["taishan"]

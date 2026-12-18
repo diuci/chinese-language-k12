@@ -6,6 +6,7 @@ work: "诗经·卫风·木瓜"
 era: "先秦"
 translation: "你送我木桃，我回赠美玉。不是为了回报，而是愿与你永结friendship般的情谊。"
 note: "讲礼尚往来。"
+avoid: "写礼尚往来、知恩图报，不是讲生意交换。"
 scenes: ["jiuyou","hehao","zhiji"]
 moods: ["wennuan","youyi"]
 places: []

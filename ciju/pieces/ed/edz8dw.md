@@ -6,6 +6,7 @@ work: "登飞来峰"
 era: "北宋"
 translation: "不怕浮云遮眼，只因我站在最高处。"
 note: "站高位不怕干扰、眼界开阔时引用。"
+avoid: "写站得高、看得远、不被迷惑，不要用来夸人“高高在上”。"
 scenes: ["dengding","gulou"]
 moods: ["haomai","angyang"]
 places: []

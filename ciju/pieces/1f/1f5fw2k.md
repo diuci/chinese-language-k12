@@ -6,6 +6,7 @@ work: "水调歌头·明月几时有"
 era: "宋"
 translation: "只愿人长久，隔千里共赏明月。"
 note: "异地、中秋、想和同一个人看同一个月亮。"
+avoid: "中秋怀人、祝愿平安，不限于恋人之间。"
 scenes: ["yidi","xiangnian","zhongqiu"]
 moods: ["sinian","wennuan","anwei","qidai"]
 places: []

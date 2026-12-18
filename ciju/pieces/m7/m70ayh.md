@@ -6,6 +6,7 @@ work: "静夜思"
 era: "唐"
 translation: "明月光思故乡。"
 note: "月夜思乡、借月寄情时引用，适合中秋或异乡独处时发圈。"
+avoid: "写月夜思乡，不是单纯描写月亮。"
 scenes: ["yexing","huixiang","sixiang","xiangnian"]
 moods: ["sinian","wennuan","xianchou"]
 places: ["guxiang"]

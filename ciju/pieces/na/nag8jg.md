@@ -6,6 +6,7 @@ work: "赠白马王彪"
 era: "三国"
 translation: "大丈夫志在四海，万里也如近邻。"
 note: "担子更重、格局更大，配远方的图。"
+avoid: "写志向远大、四海为家，今可用于勉励远行，不必拘泥性别。"
 scenes: ["shengzhi","chufa"]
 moods: ["zhuangzhi","haomai"]
 places: []

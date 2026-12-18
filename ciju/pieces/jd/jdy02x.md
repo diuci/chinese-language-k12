@@ -6,6 +6,7 @@ work: "蝶恋花·伫倚危楼风细细"
 era: "宋"
 translation: "衣带渐宽终不悔，为你消瘦也情愿。"
 note: "念一个念到瘦，配旧照。"
+avoid: "原词写为思念渐瘦仍不后悔，不要拿来鼓励不吃饭。"
 scenes: ["xiangnian","anlian","jianchi"]
 moods: ["sinian","jueqiang","wenrou","pianai","zhimi","chensi","chanmian"]
 places: []

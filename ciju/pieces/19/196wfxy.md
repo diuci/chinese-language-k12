@@ -6,6 +6,7 @@ work: "春晓"
 era: "唐"
 translation: "一夜风雨，不知打落多少花。"
 note: "春日清晨的慵懒。"
+avoid: "写春晨慵懒与惜春，不是写失眠。"
 scenes: ["chunhua","chuchun","shimian","qingchen"]
 moods: ["pingjing","chensi","wennuan","xinxi","xinshang"]
 places: ["jiangnan"]

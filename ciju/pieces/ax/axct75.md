@@ -6,6 +6,7 @@ work: "诗经·王风"
 era: "先秦"
 translation: "懂我的人知我心忧，不懂我的人问我求什么。"
 note: "只有懂的人才懂，配独处。"
+avoid: "写无人理解的忧思，不是抱怨别人不帮忙。"
 scenes: ["zhiji","sixiang"]
 moods: ["chensi","gudu"]
 places: []

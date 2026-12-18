@@ -6,6 +6,7 @@ work: "无题·相见时难别亦难"
 era: "唐"
 translation: "春蚕吐丝到死才吐尽，蜡烛流泪到烧成灰才流干，情意绵延至死方休。"
 note: "爱到尽头，至死方休。"
+avoid: "原诗多写深情相思，后世常用来喻奉献；写奉献时最好点明语境。"
 scenes: ["relian","anlian","xiangnian"]
 moods: ["wennuan","wenrou","zhimi","jianchi","chanmian","beiliang"]
 places: []

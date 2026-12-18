@@ -6,6 +6,7 @@ work: "题西林壁"
 era: "宋"
 translation: "之所以看不清庐山的本来面貌，只因为自己正身处这座山中。"
 note: "写山，更常用来说\"当局者迷\"，工作复盘极好用。"
+avoid: "说身处局中反而难看清全貌，不是“不认识某人”。"
 scenes: ["dengding","kaitou","zhichang","dengshan","yedu"]
 moods: ["tongche","chensi","ganwu"]
 places: ["lushan"]

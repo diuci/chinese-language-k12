@@ -6,6 +6,7 @@ work: "水调歌头·明月几时有"
 era: "宋"
 translation: "月有圆缺，人有离合，自古难全。"
 note: "接受不完美和不由己，配月。"
+avoid: "宽慰聚散得失，不拿来替自己的错误找借口。"
 scenes: ["wuchang","fenli","zhongqiu"]
 moods: ["chensi","tongche","shiran","danran","gankai"]
 places: []

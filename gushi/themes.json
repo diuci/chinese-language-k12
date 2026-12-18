@@ -1,0 +1,19 @@
+{
+  "items": [
+    { "id": "theme-zhanguo", "name": "战国风云", "desc": "秦国与赵国之间的谋略、勇气与将相之和。" },
+    { "id": "theme-chuhan", "name": "楚汉相争", "desc": "项羽与刘邦从并肩反秦到争夺天下的五个瞬间。" },
+    { "id": "theme-sanguo", "name": "三国风云", "desc": "读三顾茅庐、赤壁之战、吕蒙读书，也分辨史书与演义。" },
+    { "id": "theme-shishuo", "name": "世说新语", "desc": "魏晋名士与少年的言行片段，短小却耐读。" },
+    { "id": "theme-mingpian", "name": "古文名篇", "desc": "在苏轼、孟郊、王勃、欧阳修的名篇里认识成语。" },
+    { "id": "theme-shenhua", "name": "上古神话", "desc": "古人怎样想象天地的诞生、灾难和远行。" },
+    { "id": "theme-yuyan", "name": "诸子寓言", "desc": "用短故事讲大道理，这是先秦诸子的拿手好戏。" },
+    { "id": "theme-shaonian", "name": "少年智慧", "desc": "观察、思考、想象，故事里的小主人公也有大本领。" },
+    { "id": "theme-yongqi", "name": "勇气与担当", "desc": "在关键时刻站出来，在重要事情上不退缩。" },
+    { "id": "theme-si-kao", "name": "观察与思考", "desc": "多看一眼、多想一层，常常会有新的发现。" },
+    { "id": "theme-dushu", "name": "读书与成长", "desc": "读书怎样让人增长见识、变得更有底气？" },
+    { "id": "theme-zhenjia", "name": "史书与小说", "desc": "同一件事，史书记载和小说创作往往不一样。" },
+    { "id": "theme-xiangxiang", "name": "想象与坚持", "desc": "神话和寓言里的奇思妙想，也藏着做事的韧劲。" },
+    { "id": "theme-chengyu", "name": "成语故事", "desc": "故事读完了，成语也就记牢了。" },
+    { "id": "theme-daoli", "name": "道理与提醒", "desc": "寓言的道理不靠说教，而在故事一点就通。" }
+  ]
+}

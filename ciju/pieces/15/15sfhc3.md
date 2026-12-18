@@ -6,6 +6,7 @@ work: "酬乐天扬州初逢席上见赠"
 era: "唐"
 translation: "沉船旁千帆竞过，病树前万木逢春。"
 note: "沉舟侧畔千帆过；沉舟之侧千帆竞渡、逝者已矣时用。"
+avoid: "写新事物取代旧事物、乐观向前，不是单纯写病树。"
 scenes: ["fanshen","chonglai","shiye","dabing","jiangnan","xianzuo","chuchun"]
 moods: ["tongche","shiran","jiqing","anwei","zhenfen","danran","gankai","xingwei"]
 places: ["yangzhou"]

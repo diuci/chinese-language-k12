@@ -6,6 +6,7 @@ work: "梦游天姥吟留别"
 era: "唐"
 translation: "怎能让低眉弯腰去讨好权贵，弄丢自己的笑脸。"
 note: "不想点头哈腰跟风，用这句说清楚底线。"
+avoid: "写不屈服权贵的骨气，不要泛化成不尊重任何长辈或老师。"
 scenes: ["suibo","lizhi"]
 moods: ["jueqiang","kuangxi","jiaoao","xianqi","buping"]
 places: []

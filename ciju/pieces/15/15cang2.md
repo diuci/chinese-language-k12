@@ -6,6 +6,7 @@ work: "长恨歌"
 era: "唐"
 translation: "在天上愿化作比翼双飞的鸟，在地上愿长成枝干相连的树。"
 note: "相爱、想永远在一起。"
+avoid: "写爱情誓言，不适合用于普通友谊。"
 scenes: ["relian","changjiu"]
 moods: ["wennuan","zhenxi","zhimi","tianmi"]
 places: []

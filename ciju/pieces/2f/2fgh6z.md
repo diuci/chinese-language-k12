@@ -6,6 +6,7 @@ work: "春望"
 era: "唐"
 translation: "国都残破，只有山河还在；春天来了，城里草木丛生。感伤时局，见花也落泪；怅恨离别，听鸟鸣也惊心。"
 note: "山河依旧，人事已非时的沉痛。"
+avoid: "移情于景，写战乱中的忧思；不要当成“花会哭、鸟会怕”的童话。"
 scenes: ["chunhua","huaiwu","wuchang","zhongyuan"]
 moods: ["beiliang","sinian","shanggan"]
 places: []

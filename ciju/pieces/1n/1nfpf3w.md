@@ -6,6 +6,7 @@ work: "自京赴奉先县咏怀"
 era: "唐"
 translation: "富贵人家酒肉多得发臭，路边却躺着冻饿而死的穷人的尸骨。"
 note: "贫富悬殊的刺眼对比，配反差照。"
+avoid: "写贫富悬殊的刺眼对比，不是字面写酒肉发臭。"
 scenes: ["buping2","renqing"]
 moods: ["buping","beiliang","xianqi"]
 places: []

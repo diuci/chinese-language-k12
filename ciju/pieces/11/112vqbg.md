@@ -6,6 +6,7 @@ work: "九月九日忆山东兄弟"
 era: "唐"
 translation: "独自漂泊在他乡，每逢节日就格外思念亲人。"
 note: "过节在外地想家，配空碗或车站。"
+avoid: "写重阳思亲，“佳节”不只指春节。"
 scenes: ["sixiang","yidi","yigeren","xiangnian","zhongqiu"]
 moods: ["sinian","gudu","wuliao"]
 places: ["taxiang"]

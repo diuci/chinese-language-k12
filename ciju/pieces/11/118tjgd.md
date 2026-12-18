@@ -6,6 +6,7 @@ work: "使至塞上"
 era: "唐"
 translation: "大漠里一缕孤烟笔直升向天空，黄河边一轮落日又大又圆。"
 note: "西北、戈壁、无人区照片的标配，十个字一幅画。"
+avoid: "写塞外大漠的壮阔，不套用江南水乡。"
 scenes: ["kuangye","rilo","huaiwu","kanqiu","junlv"]
 moods: ["canglang","xinshang","haomai"]
 places: ["saiwai","jiangpan","dunhuang"]

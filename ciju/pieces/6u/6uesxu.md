@@ -6,6 +6,7 @@ work: "行路难·其一"
 era: "唐"
 translation: "总有一天能乘长风冲破万里浪，高挂云帆横渡沧海。"
 note: "低谷里给自己打气最好用的一句，不悲，是\"还有以后\"。"
+avoid: "写低谷中重拾信心、期待远航；是自勉与展望，不宜写成已经成功。"
 scenes: ["kanhai","chonglai","chufa","yongqi","shiye","lizhi","kunjing"]
 moods: ["jueqiang","jiqing","zhenfen","zixin"]
 places: []

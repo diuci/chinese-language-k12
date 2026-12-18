@@ -6,6 +6,7 @@ work: "己亥杂诗"
 era: "清"
 translation: "落花并非无情，化作春泥滋养新花。"
 note: "落花、退休、交接班、告别一段事的体面说法。"
+avoid: "写离开岗位仍愿奉献，也写师长育人；不要只解作伤春写景。"
 scenes: ["chunhua","fangxia"]
 moods: ["tongche","shiran","ganwu","ganen"]
 places: []

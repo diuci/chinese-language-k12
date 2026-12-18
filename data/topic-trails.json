@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "note": "T-04 主题学习包与故事馆路线的有限互挂清单。一条边必须能说出具体理由；每个主题最多 2 条路线，没有合适路线就留空，不为凑数硬挂。",
+  "edges": [
+    {
+      "topic": "aiguo",
+      "trail": "trail-zhanguo-fengyun",
+      "reason": "完璧归赵、渑池之会讲的是把国家尊严放在个人得失之前。",
+      "topicTitle": "爱国"
+    },
+    {
+      "topic": "youqing",
+      "trail": "trail-zhanguo-fengyun",
+      "reason": "负荆请罪里廉颇认错、蔺相如让路，是朋友之间最难得的一份担当。",
+      "topicTitle": "友情"
+    },
+    {
+      "topic": "shijian",
+      "trail": "trail-chuhan-fengyun",
+      "reason": "破釜沉舟抓住战机、暗度陈仓出其不意，读读楚汉相争里的两次关键决断。",
+      "topicTitle": "时间"
+    },
+    {
+      "topic": "shijian",
+      "trail": "trail-yuyan-tixing",
+      "reason": "守株待兔和刻舟求剑都在提醒我们：时机变了，老办法不一定还管用。",
+      "topicTitle": "时间"
+    },
+    {
+      "topic": "dushu",
+      "trail": "trail-sanguo-zhenjia",
+      "reason": "吕蒙读书让鲁肃刮目相看，看看学习怎样改变一个人。",
+      "topicTitle": "读书"
+    },
+    {
+      "topic": "dushu",
+      "trail": "trail-guwen-chengyu",
+      "reason": "胸有成竹、春风得意都来自名篇，读故事也读原文。",
+      "topicTitle": "读书"
+    },
+    {
+      "topic": "youqing",
+      "trail": "trail-sanguo-zhenjia",
+      "reason": "三顾茅庐是刘备对人才的诚意，也可以和将相和对照着读。",
+      "topicTitle": "友情"
+    },
+    {
+      "topic": "shaonian",
+      "trail": "trail-shishuo-shaonian",
+      "reason": "王戎七岁看李、咏雪里的谢道韫，都是《世说新语》里机敏的少年。",
+      "topicTitle": "少年"
+    },
+    {
+      "topic": "xuejing",
+      "trail": "trail-shishuo-shaonian",
+      "reason": "《咏雪》里一句“未若柳絮因风起”，写尽雪天的轻盈。",
+      "topicTitle": "雪景"
+    },
+    {
+      "topic": "chuntian",
+      "trail": "trail-guwen-chengyu",
+      "reason": "春风得意的“春风”不只是天气，也是诗人考中后的好心情。",
+      "topicTitle": "春天"
+    },
+    {
+      "topic": "shanshui",
+      "trail": "trail-guren-xiangxiang",
+      "reason": "盘古开天、精卫填海，古人的想象里有最高的山、最深的海。",
+      "topicTitle": "山水"
+    }
+  ]
+}

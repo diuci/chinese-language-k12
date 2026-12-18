@@ -6,6 +6,7 @@ work: "相见欢·无言独上西楼"
 era: "五代"
 translation: "剪也剪不断，理了反而更乱，这就是离愁。那是另一种说不出的滋味压在心头。"
 note: "乱糟糟的心事。"
+avoid: "写离愁别绪，不拿来形容真的线团或工作杂乱。"
 scenes: ["sixiang","gudu2","wuji","yeshi","xiangnian","fenli","mimang","fuzao"]
 moods: ["beiliang","sinian","xianchou","fuzao","jiaolv","changwang"]
 places: ["guoguo"]

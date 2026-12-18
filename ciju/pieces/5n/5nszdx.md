@@ -6,6 +6,7 @@ work: "浣溪沙·一曲新词酒一杯"
 era: "宋"
 translation: "花儿落去无法挽留，归来的燕子倒像曾经相识；我在小园洒满花香的小径上独自徘徊。"
 note: "香径徘徊的惆怅。"
+avoid: "写时光流逝、旧景难返的惆怅，不是单纯写花谢。"
 scenes: ["songchun","wuji","chunhua","duchu","shanghua","chongfeng"]
 moods: ["chensi","shiluo","shanggan","youyu","gankai"]
 places: ["tingyuan"]

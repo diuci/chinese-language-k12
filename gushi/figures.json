@@ -1,0 +1,415 @@
+{
+  "items": [
+    {
+      "id": "figure-mao-sui",
+      "name": "毛遂",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "战国",
+      "oneLine": "赵国平原君门下的门客，关键时刻敢于主动站出来。",
+      "sourceNote": "《史记·平原君虞卿列传》"
+    },
+    {
+      "id": "figure-pingyuan-jun",
+      "name": "平原君",
+      "aliases": [
+        "赵胜"
+      ],
+      "figureType": "historical",
+      "era": "战国",
+      "oneLine": "赵国贵族，门下养有许多门客，曾带毛遂等人前往楚国求援。",
+      "sourceNote": "《史记·平原君虞卿列传》"
+    },
+    {
+      "id": "figure-lin-xiangru",
+      "name": "蔺相如",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "战国",
+      "oneLine": "赵国大臣，既敢在秦王面前维护国家尊严，也能对同僚宽容退让。",
+      "sourceNote": "《史记·廉颇蔺相如列传》"
+    },
+    {
+      "id": "figure-qin-zhaowang",
+      "name": "秦昭王",
+      "aliases": [
+        "嬴稷"
+      ],
+      "figureType": "historical",
+      "era": "战国",
+      "oneLine": "秦国国君，曾提出用十五座城换赵国的和氏璧，又在渑池与赵王相会。",
+      "sourceNote": "《史记·廉颇蔺相如列传》"
+    },
+    {
+      "id": "figure-lian-po",
+      "name": "廉颇",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "战国",
+      "oneLine": "赵国名将，作战经验丰富，后来能放下面子主动向蔺相如认错。",
+      "sourceNote": "《史记·廉颇蔺相如列传》"
+    },
+    {
+      "id": "figure-zhao-kuo",
+      "name": "赵括",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "战国",
+      "oneLine": "赵国将领，从小熟读兵书，却在长平之战中只会照搬书本而失败。",
+      "sourceNote": "《史记·廉颇蔺相如列传》"
+    },
+    {
+      "id": "figure-xiang-yu",
+      "name": "项羽",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "秦末汉初",
+      "oneLine": "秦末起义军领袖，勇猛善战，在巨鹿之战和楚汉相争中留下许多故事。",
+      "sourceNote": "《史记·项羽本纪》"
+    },
+    {
+      "id": "figure-liu-bang",
+      "name": "刘邦",
+      "aliases": [
+        "汉高祖"
+      ],
+      "figureType": "historical",
+      "era": "秦末汉初",
+      "oneLine": "汉朝开国皇帝，善于用人，也在进入关中后留下“约法三章”的故事。",
+      "sourceNote": "《史记·高祖本纪》"
+    },
+    {
+      "id": "figure-han-xin",
+      "name": "韩信",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "秦末汉初",
+      "oneLine": "刘邦手下的大将，善于用兵，“暗度陈仓”的计策就与他有关。",
+      "sourceNote": "《史记·高祖本纪》"
+    },
+    {
+      "id": "figure-liu-bei",
+      "name": "刘备",
+      "aliases": [
+        "先主"
+      ],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "蜀汉的建立者，三顾茅庐请诸葛亮出山，说得到诸葛亮“如鱼得水”。",
+      "sourceNote": "《三国志·诸葛亮传》"
+    },
+    {
+      "id": "figure-zhuge-liang",
+      "name": "诸葛亮",
+      "aliases": [
+        "孔明"
+      ],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "三国时期著名政治家、军事家；《三国演义》又为他增添了许多小说情节。",
+      "sourceNote": "《三国志·诸葛亮传》；小说情节见《三国演义》"
+    },
+    {
+      "id": "figure-lv-meng",
+      "name": "吕蒙",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "东吴大将，听从孙权劝告发奋读书，让鲁肃刮目相看。",
+      "sourceNote": "《三国志·吕蒙传》及裴松之注引《江表传》"
+    },
+    {
+      "id": "figure-sun-quan",
+      "name": "孙权",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "东吴君主，曾劝吕蒙和蒋钦多读书，并举光武帝手不释卷的例子。",
+      "sourceNote": "《三国志·吕蒙传》裴松之注引《江表传》"
+    },
+    {
+      "id": "figure-liu-shan",
+      "name": "刘禅",
+      "aliases": [
+        "蜀后主"
+      ],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "蜀汉后主，蜀汉灭亡后被迁到洛阳，留下“乐不思蜀”的典故。",
+      "sourceNote": "《三国志·后主传》裴松之注引《汉晋春秋》"
+    },
+    {
+      "id": "figure-sima-zhao",
+      "name": "司马昭",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "曹魏权臣，曾设宴招待刘禅并问他是否思念蜀地。",
+      "sourceNote": "《三国志·后主传》裴松之注引《汉晋春秋》"
+    },
+    {
+      "id": "figure-zhou-yu",
+      "name": "周瑜",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "东吴统帅，在赤壁之战中与刘备联军大败曹操。",
+      "sourceNote": "《三国志·周瑜传》"
+    },
+    {
+      "id": "figure-huang-gai",
+      "name": "黄盖",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "东吴将领，在赤壁之战中看出曹军舰船首尾相接，提出火攻之计。",
+      "sourceNote": "《三国志·周瑜传》"
+    },
+    {
+      "id": "figure-lu-su",
+      "name": "鲁肃",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "东吴重臣，在《三国演义》的草船借箭故事中，被诸葛亮请去帮忙“取箭”。",
+      "sourceNote": "《三国志·鲁肃传》；草船借箭情节见《三国演义》"
+    },
+    {
+      "id": "figure-cao-cao",
+      "name": "曹操",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "东汉末年政治家、军事家、文学家；既见于史书，也常出现在小说故事里。",
+      "sourceNote": "《三国志·武帝纪》"
+    },
+    {
+      "id": "figure-wang-rong",
+      "name": "王戎",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "西晋",
+      "oneLine": "魏晋名士，“竹林七贤”之一，小时候就因不摘道旁苦李而闻名。",
+      "sourceNote": "《世说新语·雅量》"
+    },
+    {
+      "id": "figure-xie-dao-yun",
+      "name": "谢道韫",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "东晋",
+      "oneLine": "东晋才女，以“未若柳絮因风起”比喻白雪，留下“咏絮之才”的美谈。",
+      "sourceNote": "《世说新语·言语》"
+    },
+    {
+      "id": "figure-xie-an",
+      "name": "谢安",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "东晋",
+      "oneLine": "东晋名士、政治家，雪天召集子侄讲论文义，引出咏雪名句。",
+      "sourceNote": "《世说新语·言语》"
+    },
+    {
+      "id": "figure-guo-xiang",
+      "name": "郭象",
+      "aliases": [
+        "郭子玄"
+      ],
+      "figureType": "historical",
+      "era": "西晋",
+      "oneLine": "西晋学者，善谈玄理，《世说新语》用“如悬河写水”形容他的谈论。",
+      "sourceNote": "《世说新语·赏誉》"
+    },
+    {
+      "id": "figure-guan-ning",
+      "name": "管宁",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "汉末魏晋名士，读书专注、不慕荣利，留下“管宁割席”的故事。",
+      "sourceNote": "《世说新语·德行》"
+    },
+    {
+      "id": "figure-hua-xin",
+      "name": "华歆",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "三国",
+      "oneLine": "汉末魏晋名士，与管宁同席读书，曾因出门看热闹被管宁割席。",
+      "sourceNote": "《世说新语·德行》"
+    },
+    {
+      "id": "figure-wen-tong",
+      "name": "文同",
+      "aliases": [
+        "文与可"
+      ],
+      "figureType": "historical",
+      "era": "北宋",
+      "oneLine": "北宋画家，擅长画竹，苏轼说他画竹前早已“成竹于胸中”。",
+      "sourceNote": "苏轼《文与可画筼筜谷偃竹记》"
+    },
+    {
+      "id": "figure-su-shi",
+      "name": "苏轼",
+      "aliases": [
+        "苏东坡"
+      ],
+      "figureType": "historical",
+      "era": "北宋",
+      "oneLine": "北宋文学家、书画家，写文章记下文同画竹的经验，也留下许多名篇。",
+      "sourceNote": "《宋史·苏轼传》；《文与可画筼筜谷偃竹记》"
+    },
+    {
+      "id": "figure-meng-jiao",
+      "name": "孟郊",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "唐",
+      "oneLine": "唐代诗人，多年苦读后考中进士，写下“春风得意马蹄疾”。",
+      "sourceNote": "《旧唐书·孟郊传》；孟郊《登科后》"
+    },
+    {
+      "id": "figure-wang-bo",
+      "name": "王勃",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "唐",
+      "oneLine": "初唐文学家，“初唐四杰”之一，代表作有《滕王阁序》。",
+      "sourceNote": "《旧唐书·王勃传》；王勃《滕王阁序》"
+    },
+    {
+      "id": "figure-ouyang-xiu",
+      "name": "欧阳修",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "北宋",
+      "oneLine": "北宋文学家，号醉翁，在滁州写下《醉翁亭记》。",
+      "sourceNote": "《宋史·欧阳修传》；欧阳修《醉翁亭记》"
+    },
+    {
+      "id": "figure-pangu",
+      "name": "盘古",
+      "aliases": [],
+      "figureType": "legend",
+      "era": "上古",
+      "oneLine": "中国上古神话中开天辟地的人物，不是史实人物。",
+      "sourceNote": "《三五历纪》"
+    },
+    {
+      "id": "figure-nvwa",
+      "name": "女娲",
+      "aliases": [],
+      "figureType": "legend",
+      "era": "上古",
+      "oneLine": "中国上古神话中炼石补天、创造和护佑生灵的女神。",
+      "sourceNote": "《淮南子·览冥训》等"
+    },
+    {
+      "id": "figure-jingwei",
+      "name": "精卫",
+      "aliases": [
+        "女娃"
+      ],
+      "figureType": "legend",
+      "era": "上古",
+      "oneLine": "上古神话中由炎帝小女儿女娃化成的鸟，常衔木石填东海。",
+      "sourceNote": "《山海经·北山经》"
+    },
+    {
+      "id": "figure-kuafu",
+      "name": "夸父",
+      "aliases": [],
+      "figureType": "legend",
+      "era": "上古",
+      "oneLine": "上古神话中追赶太阳的巨人，渴死后手杖化为桃林。",
+      "sourceNote": "《山海经·海外北经》"
+    },
+    {
+      "id": "figure-yu-gong",
+      "name": "愚公",
+      "aliases": [],
+      "figureType": "fiction",
+      "era": "先秦",
+      "oneLine": "《列子》寓言里的人物，年近九十仍带领家人挖山不止。",
+      "sourceNote": "《列子·汤问》寓言人物，不是史实人物"
+    },
+    {
+      "id": "figure-sun-wukong",
+      "name": "孙悟空",
+      "aliases": [
+        "美猴王",
+        "石猴"
+      ],
+      "figureType": "fiction",
+      "era": "神话小说",
+      "oneLine": "《西游记》中的主要角色，由花果山仙石孕育的石猴成为美猴王。",
+      "sourceNote": "《西游记》第一回，小说人物"
+    },
+    {
+      "id": "figure-chen-yuanfang",
+      "name": "陈元方",
+      "aliases": [
+        "元方"
+      ],
+      "figureType": "historical",
+      "era": "汉末魏晋",
+      "oneLine": "《世说新语》里七岁就能不慌不忙讲清道理的孩子。",
+      "sourceNote": "《世说新语·方正》"
+    },
+    {
+      "id": "figure-chen-taiqiu",
+      "name": "陈太丘",
+      "aliases": [
+        "陈寔"
+      ],
+      "figureType": "historical",
+      "era": "汉末魏晋",
+      "oneLine": "东汉名士，曾任太丘长，与朋友约定正午出行，守时而去。",
+      "sourceNote": "《世说新语·方正》"
+    },
+    {
+      "id": "figure-fan-zhongyan",
+      "name": "范仲淹",
+      "aliases": [
+        "范文正"
+      ],
+      "figureType": "historical",
+      "era": "北宋",
+      "oneLine": "北宋政治家、文学家，写《岳阳楼记》，留下“先天下之忧而忧，后天下之乐而乐”的名句。",
+      "sourceNote": "《宋史·范仲淹传》；范仲淹《岳阳楼记》"
+    },
+    {
+      "id": "figure-teng-zijing",
+      "name": "滕子京",
+      "aliases": [
+        "滕宗谅"
+      ],
+      "figureType": "historical",
+      "era": "北宋",
+      "oneLine": "范仲淹的好友，被贬巴陵后重修岳阳楼，请范仲淹作记。",
+      "sourceNote": "范仲淹《岳阳楼记》"
+    },
+    {
+      "id": "figure-zhuang-xin",
+      "name": "庄辛",
+      "aliases": [],
+      "figureType": "historical",
+      "era": "战国",
+      "oneLine": "战国时楚国策士，用“亡羊补牢”的俗语劝楚襄王及时图强。",
+      "sourceNote": "《战国策·楚策四》"
+    },
+    {
+      "id": "figure-chu-xiangwang",
+      "name": "楚襄王",
+      "aliases": [
+        "熊横"
+      ],
+      "figureType": "historical",
+      "era": "战国",
+      "oneLine": "战国时楚国国君，曾不听庄辛劝告，后来重新任用他。",
+      "sourceNote": "《战国策·楚策四》"
+    }
+  ]
+}

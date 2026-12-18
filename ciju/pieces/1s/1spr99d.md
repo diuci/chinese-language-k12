@@ -6,6 +6,7 @@ work: "离骚"
 era: "先秦"
 translation: "前路漫漫修远，我将不懈求索。"
 note: "踏上新路、求索的过程，配行李或车票。"
+avoid: "写前路漫长仍坚持探索，不是写旅游路线。"
 scenes: ["chufa","kaitou","lizhi"]
 moods: ["zhuangzhi","jiqing","jianchi"]
 places: []

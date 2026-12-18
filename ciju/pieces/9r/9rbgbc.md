@@ -6,6 +6,7 @@ work: "宣州谢朓楼饯别"
 era: "唐"
 translation: "抽刀断水水更流，借酒消愁愁更愁。"
 note: "越想摆脱越缠人，配酒或水。"
+avoid: "写愁绪难解，不要拿来劝酒。"
 scenes: ["wuji","xianzuo","yinjiu","songbie"]
 moods: ["shiluo","beiliang","wunai","fuzao","jiaolv","xianchou"]
 places: ["xietiaolou"]

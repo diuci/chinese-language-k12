@@ -6,6 +6,7 @@ work: "登鹳雀楼"
 era: "唐"
 translation: null
 note: "勉励更上层楼、看得更远时用。"
+avoid: "用于勉励进取、站得更高看得更远，不要只当“楼层很高”的字面广告。"
 scenes: ["dengding"]
 moods: ["jiqing"]
 places: []
