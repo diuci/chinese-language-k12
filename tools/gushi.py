@@ -27,29 +27,37 @@ LIT = ROOT / 'data' / 'literature-history.json'
 AUTHORS = ROOT / 'data' / 'authors.json'
 JIAGU = ROOT.parent / 'jiagu-site' / 'app' / 'src' / 'data' / 'corpus.json'
 
-KINDS = ('史书记载', '笔记小说', '神话传说', '诸子寓言', '诗文文章', '古典小说改编')
+KINDS = ('史书记载', '笔记小说', '神话传说', '诸子寓言', '诗文文章', '古典小说改编', '文化专题', '世界通识')
+ZONES = ('mainline', 'traditional', 'world')
+ZONE_LABEL = {'mainline': '中国历史主线', 'traditional': '中华传统文化', 'world': '世界通识'}
 REL_TYPES = ('event_next', 'event_prev', 'same_chapter', 'same_person',
-             'same_book', 'theme', 'truth_contrast')
+             'same_book', 'theme', 'truth_contrast', 'same_event',
+             'same_figure', 'same_work', 'same_theme', 'same_kind',
+             'history_vs_fiction', 'quote_connection', 'trail_start')
 REL_LABELS = {
     'event_next': '下一站', 'event_prev': '前一站', 'same_chapter': '同篇异事',
     'same_person': '同一人物', 'same_book': '同一部书', 'theme': '主题相关',
-    'truth_contrast': '真假对照',
+    'truth_contrast': '真假对照', 'same_event': '同一事件', 'same_figure': '同一人物',
+    'same_work': '同一典籍', 'same_theme': '同一主题', 'same_kind': '同类故事',
+    'history_vs_fiction': '史实与演义', 'quote_connection': '诗文互证',
+    'trail_start': '路线起点',
 }
 ROLES = ('primary', 'same_scene')
 PAGE_THRESHOLD = 2
 SLUG_RE = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
-MAX_STORIES = 99
+MAX_STORIES = 3042
 
 
 class Raw:
     """真源容器。"""
 
-    def __init__(self, stories, figures, works, trails, themes):
+    def __init__(self, stories, figures, works, trails, themes, events=None):
         self.stories = stories['items']
         self.figures = figures['items']
         self.works = works['items']
         self.trails = trails['items']
         self.themes = themes['items']
+        self.events = (events or {'items': []})['items']
 
 
 def load_json(path):
@@ -57,12 +65,15 @@ def load_json(path):
 
 
 def read_raw(src_dir=SRC):
+    event_path = src_dir / 'events.json'
+    events = load_json(event_path) if event_path.exists() else {'items': []}
     return Raw(
         load_json(src_dir / 'stories.json'),
         load_json(src_dir / 'figures.json'),
         load_json(src_dir / 'works.json'),
         load_json(src_dir / 'trails.json'),
         load_json(src_dir / 'themes.json'),
+        events,
     )
 
 
@@ -127,6 +138,54 @@ def validate(raw, ctx):
     check_unique([w.get('id') for w in raw.works], '典籍 id', probs)
     check_unique([t.get('id') for t in raw.themes], '主题 id', probs)
     check_unique([t.get('id') for t in raw.trails], '路线 id', probs)
+    check_unique([e.get('id') for e in getattr(raw, 'events', [])], '事件 id', probs)
+
+    # ---------- events：事件是独立的一等实体，把故事、人物、典籍与成语串成一段完整经过 ----------
+    for e in getattr(raw, 'events', []):
+        tag = '事件(%s)' % e.get('id', '?')
+        for k in ('id', 'title', 'era', 'timelineKind', 'summary', 'background', 'truthNote'):
+            if not nonempty(e.get(k)):
+                probs.append('%s 缺 %s' % (tag, k))
+        if e.get('zone') not in ZONES:
+            probs.append('%s zone 不合法：%s' % (tag, e.get('zone')))
+        if not nonempty(e.get('subzone')):
+            probs.append('%s 缺 subzone' % tag)
+        if e.get('timelineKind') not in ('history', 'reading'):
+            probs.append('%s timelineKind 只能是 history/reading' % tag)
+        if 'figureIds' in e:
+            if not isinstance(e['figureIds'], list):
+                probs.append('%s figureIds 应为数组' % tag)
+            for fid in e.get('figureIds', []):
+                if fid not in figure_ids:
+                    probs.append('%s figureId 不存在：%s' % (tag, fid))
+        if 'workIds' in e:
+            if not isinstance(e['workIds'], list):
+                probs.append('%s workIds 应为数组' % tag)
+            for wid in e.get('workIds', []):
+                if wid not in work_ids:
+                    probs.append('%s workId 不存在：%s' % (tag, wid))
+        if 'storySlugs' in e:
+            if not isinstance(e['storySlugs'], list) or len(e['storySlugs']) < 2:
+                probs.append('%s storySlugs 至少需要 2 篇故事' % tag)
+            for slug in e.get('storySlugs', []):
+                if slug not in slug_set:
+                    probs.append('%s storySlug 不存在：%s' % (tag, slug))
+        if 'idiomWords' in e:
+            if not isinstance(e['idiomWords'], list):
+                probs.append('%s idiomWords 应为数组' % tag)
+            for word in e.get('idiomWords', []):
+                if word not in ctx['chengyu']:
+                    probs.append('%s idiomWord 不在成语库：%s' % (tag, word))
+        timeline = e.get('timeline')
+        if not isinstance(timeline, list) or len(timeline) < 2:
+            probs.append('%s timeline 至少 2 条' % tag)
+        else:
+            for i, step in enumerate(timeline, 1):
+                if not isinstance(step, dict) or not nonempty(step.get('time')) or not nonempty(step.get('text'), 8):
+                    probs.append('%s timeline 第%d条缺 time 或 text 过短' % (tag, i))
+        for k in ('afterword',):
+            if k in e and not isinstance(e[k], str):
+                probs.append('%s %s 应为字符串' % (tag, k))
 
     # ---------- stories ----------
     for i, s in enumerate(raw.stories, 1):
@@ -135,6 +194,10 @@ def validate(raw, ctx):
                   'truthNote', 'compareNote', 'ageRange', 'readingMode', 'license', 'copyright', 'reviewedAt'):
             if not nonempty(s.get(k)):
                 probs.append('%s 缺字段 %s' % (tag, k))
+        if s.get('zone') not in ZONES:
+            probs.append('%s zone 不合法：%s' % (tag, s.get('zone')))
+        if not nonempty(s.get('subzone')):
+            probs.append('%s 缺 subzone' % tag)
         if s.get('readingMode') not in ('低年级亲子共读', '中高年级自主阅读'):
             probs.append('%s readingMode 不在两类阅读标签内：%s' % (tag, s.get('readingMode')))
         if s.get('slug') and not SLUG_RE.match(s['slug']):
@@ -306,6 +369,8 @@ def validate(raw, ctx):
                 probs.append('%s 缺 %s' % (tag, k))
         if f.get('figureType') not in ('historical', 'legend', 'fiction'):
             probs.append('%s figureType 不合法' % tag)
+        if f.get('zone') not in ZONES:
+            probs.append('%s zone 不合法：%s' % (tag, f.get('zone')))
         if not isinstance(f.get('aliases', []), list):
             probs.append('%s aliases 应为数组' % tag)
 
@@ -315,6 +380,8 @@ def validate(raw, ctx):
         for k in ('id', 'title', 'workType', 'author', 'era', 'oneLine'):
             if not nonempty(w.get(k)):
                 probs.append('%s 缺 %s' % (tag, k))
+        if w.get('zone') not in ZONES:
+            probs.append('%s zone 不合法：%s' % (tag, w.get('zone')))
         if w.get('classicsGuideId') and w['classicsGuideId'] not in ctx['classics_ids']:
             probs.append('%s classicsGuideId 不存在：%s' % (tag, w['classicsGuideId']))
         for nid in w.get('literatureNodeIds', []):
@@ -337,6 +404,8 @@ def validate(raw, ctx):
         for k in ('id', 'title', 'subtitle', 'intro'):
             if not nonempty(t.get(k)):
                 probs.append('%s 缺 %s' % (tag, k))
+        if t.get('zone') not in ZONES:
+            probs.append('%s zone 不合法：%s' % (tag, t.get('zone')))
         steps = t.get('steps', [])
         if not isinstance(steps, list) or len(steps) < 3:
             probs.append('%s steps 至少 3 站' % tag)
@@ -375,10 +444,40 @@ def build_snapshot(raw, ctx):
     works = copy.deepcopy(raw.works)
     themes = copy.deepcopy(raw.themes)
     trails = copy.deepcopy(raw.trails)
+    events = copy.deepcopy(getattr(raw, 'events', []))
 
     work_by_id = {w['id']: w for w in works}
     fig_by_id = {f['id']: f for f in figures}
     cy_map = ctx['chengyu']
+    story_by_slug = {s['slug']: s for s in stories}
+    trail_by_id = {t['id']: t for t in trails}
+    event_by_id = {e['id']: e for e in events}
+    figure_index, work_index, theme_index, jiagu_index, author_index, chengyu_index = {}, {}, {}, {}, {}, {}
+    event_index = {}
+    for ev in events:
+        ev.setdefault('figureIds', [])
+        ev.setdefault('workIds', [])
+        ev.setdefault('storySlugs', [])
+        ev.setdefault('idiomWords', [])
+        ev['storyRefs'] = [
+            {'slug': s['slug'], 'title': s['title'], 'hook': s.get('hook', ''), 'kind': s.get('kind', ''), 'era': s.get('era', ''), 'zone': s.get('zone', '')}
+            for s in (story_by_slug.get(slug) for slug in ev['storySlugs']) if s
+        ]
+        ev['figureRefs'] = [{'id': fid, 'name': fig_by_id[fid]['name']} for fid in ev['figureIds'] if fid in fig_by_id]
+        ev['workRefs'] = [{'id': wid, 'title': work_by_id[wid]['title']} for wid in ev['workIds'] if wid in work_by_id]
+        ev['idiomRefs'] = [
+            {'word': word, 'wordId': cy_map.get(word, {}).get('id', ''), 'pinyin': cy_map.get(word, {}).get('pinyin', ''), 'status': cy_map.get(word, {}).get('status', 'published')}
+            for word in ev['idiomWords']
+        ]
+        ev['trailRefs'] = [
+            {'id': tid, 'title': trail_by_id[tid]['title']}
+            for tid in ev.get('trailIds', []) if tid in trail_by_id
+        ]
+        ev['storyCount'] = len(ev['storyRefs'])
+        for sl in ev['storySlugs']:
+            s = story_by_slug.get(sl)
+            if s and s.get('zone') == ev.get('zone'):
+                event_index.setdefault(sl, []).append(ev['id'])
     trail_by_story = {}
     for tr in trails:
         for idx, st in enumerate(tr['steps']):
@@ -390,6 +489,7 @@ def build_snapshot(raw, ctx):
         s.setdefault('jiaguCharIds', [])
         s.setdefault('sourceVariants', [])
         s.setdefault('authorNames', [])
+        s['eventIds'] = event_index.get(slug, [])
         src = s['source']
         src['workTitle'] = work_by_id.get(src.get('bookId'), {}).get('title', '')
         s['figureRefs'] = [{'id': fid, 'name': fig_by_id[fid]['name']} for fid in s.get('figureIds', []) if fid in fig_by_id]
@@ -431,19 +531,43 @@ def build_snapshot(raw, ctx):
             steps.append({
                 'slug': st['slug'], 'label': st['label'], 'why': st['why'],
                 'title': s.get('title', ''), 'hook': s.get('hook', ''), 'kind': s.get('kind', ''),
+                'era': s.get('era', ''), 'zone': s.get('zone', ''),
             })
         tr['stepsResolved'] = steps
         tr['stepSlugs'] = [st['slug'] for st in tr['steps']]
+        tr['eventRefs'] = [
+            {'id': eid, 'title': event_by_id[eid]['title'], 'era': event_by_id[eid].get('era', '')}
+            for eid in tr.get('eventIds', []) if eid in event_by_id
+        ]
 
     return {
-        'version': '2.0',
+        'version': '2.1',
         'license': '原文公版；白话故事、导读与问答为本站原创（CC BY 4.0）',
+        'zones': {
+            'labels': ZONE_LABEL,
+            'stories': {z: sum(1 for s in stories if s.get('zone') == z) for z in ZONES},
+            'events': {z: sum(1 for e in events if e.get('zone') == z) for z in ZONES},
+            'trails': {z: sum(1 for t in trails if t.get('zone') == z) for z in ZONES},
+            'figures': {z: sum(1 for f in figures if f.get('zone') == z) for z in ZONES},
+            'works': {z: sum(1 for w in works if w.get('zone') == z) for z in ZONES},
+        },
+        'coverage': {
+            'storiesWithChengyu': sum(1 for s in stories if s.get('chengyu')),
+            'storiesWithFigure': sum(1 for s in stories if s.get('figureIds')),
+            'mainlineStories': sum(1 for s in stories if s.get('zone') == 'mainline'),
+            'mainlineWithChengyu': sum(1 for s in stories if s.get('zone') == 'mainline' and s.get('chengyu')),
+            'mainlineWithFigure': sum(1 for s in stories if s.get('zone') == 'mainline' and s.get('figureIds')),
+            'eventsWithFigure': sum(1 for e in events if e.get('figureIds')),
+            'eventsWithTrail': sum(1 for e in events if e.get('trailRefs')),
+            'trailsWithEvent': sum(1 for t in trails if t.get('eventRefs')),
+        },
         'counts': {
             'stories': len(stories),
             'figures': len(figures),
             'works': len(works),
             'themes': len(themes),
             'trails': len(trails),
+            'events': len(events),
             'chengyuWords': len(chengyu_index),
             'chengyuLinks': sum(len(s.get('chengyu', [])) for s in stories),
             'storyCharacters': sum(chinese_len(''.join(sc['text'] for sc in s['scenes'])) for s in stories),
@@ -457,7 +581,9 @@ def build_snapshot(raw, ctx):
         'works': works,
         'themes': themes,
         'trails': trails,
+        'events': events,
         'indices': {
+            'eventIndex': dict(sorted(event_index.items())),
             'chengyuIndex': dict(sorted(chengyu_index.items())),
             'figureIndex': dict(sorted(figure_index.items())),
             'workIndex': dict(sorted(work_index.items())),
@@ -499,11 +625,17 @@ def ledger_markdown(raw, snapshot):
     ap('| 人物档案 | %d 位 |' % c['figures'])
     ap('| 典籍档案 | %d 部 |' % c['works'])
     ap('| 主题标签 | %d 个 |' % c['themes'])
+    ap('| 历史/阅读事件 | %d 个 |' % c.get('events', 0))
     ap('| 关联成语词条（去重） | %d 个 |' % c['chengyuWords'])
     ap('| 成语—故事链接 | %d 条 |' % c['chengyuLinks'])
     ap('| 关系边 | %d 条 |' % c['relations'])
     ap('| 小问答 | %d 题 |' % c['quizzes'])
     ap('| 正文汉字总量（白话故事） | 约 %d 字 |' % c['storyCharacters'])
+    ap('')
+    ap('**三轨分区**：主线 %d 篇 / 传统文化 %d 篇 / 世界通识 %d 篇；事件 %d / %d / %d；路线 %d / %d / %d。'
+       % (snapshot['zones']['stories']['mainline'], snapshot['zones']['stories']['traditional'], snapshot['zones']['stories']['world'],
+          snapshot['zones']['events']['mainline'], snapshot['zones']['events']['traditional'], snapshot['zones']['events']['world'],
+          snapshot['zones']['trails']['mainline'], snapshot['zones']['trails']['traditional'], snapshot['zones']['trails']['world']))
     ap('')
     ap('口径说明：六类来源为“史书记载 / 笔记小说 / 神话传说 / 诸子寓言 / 诗文文章 / 古典小说改编”；神话、寓言、小说与史书严格区分，'
        '《三国志》裴松之注引材料在篇内与台账中均注明“裴注”。原文属公版；白话故事、导读、人物卡与问答为本站原创（CC BY 4.0）。')
@@ -511,8 +643,8 @@ def ledger_markdown(raw, snapshot):
 
     ap('## 一、故事总表')
     ap('')
-    ap('| # | 故事 | 类型 | 时代 | 出处 | 人物 | 关联成语 | 问答 | 正文约字数 | 路线 |')
-    ap('| ---: | --- | --- | --- | --- | --- | --- | ---: | ---: | --- |')
+    ap('| # | 故事 | 分区 | 类型 | 时代 | 出处 | 人物 | 关联成语 | 问答 | 正文约字数 | 路线 |')
+    ap('| ---: | --- | --- | --- | --- | --- | --- | --- | ---: | ---: | --- |')
     for i, s in enumerate(stories, 1):
         figs = '、'.join(fig_by_id[x]['name'] for x in s.get('figureIds', []) if x in fig_by_id) or '—'
         cys = '、'.join(('%s（主）' % x['word'] if x['role'] == 'primary' else x['word']) for x in s.get('chengyu', [])) or '—'
@@ -521,9 +653,9 @@ def ledger_markdown(raw, snapshot):
         src = chap if chap.startswith(wt) else ('%s · %s' % (wt, chap))
         chars = chinese_len(''.join(sc['text'] for sc in s['scenes']))
         route = trail_by_id[s['trail']['id']]['title'] if s.get('trail') else '—'
-        ap('| %d | %s | %s | %s | %s | %s | %s | %d | %d | %s |' % (
-            i, cell(s['title']), cell(s['kind']), cell(s['era']), cell(src), cell(figs), cell(cys),
-            len(s.get('quiz', [])), chars, cell(route)))
+        ap('| %d | %s | %s | %s | %s | %s | %s | %s | %d | %d | %s |' % (
+            i, cell(s['title']), cell(ZONE_LABEL.get(s.get('zone', ''), s.get('zone', ''))), cell(s['kind']), cell(s['era']),
+            cell(src), cell(figs), cell(cys), len(s.get('quiz', [])), chars, cell(route)))
     ap('')
 
     ap('## 二、关系边总表')
@@ -598,7 +730,7 @@ def ledger_markdown(raw, snapshot):
     ap('')
     ap('## 八、校验摘要')
     ap('')
-    ap('- 六类来源分布：' + '；'.join('%s %d 篇' % (k, sum(1 for s in stories if s['kind'] == k)) for k in KINDS))
+    ap('- 内容类型分布：' + '；'.join('%s %d 篇' % (k, sum(1 for s in stories if s['kind'] == k)) for k in KINDS))
     ap('- 每篇故事均有出处原文、白话正文（3–5 段）、小问答（1–2 题）、真假/辨析提示与 2–6 条带理由的关系边。')
     ap('- 关系边全部指向已存在故事，且每篇故事的“接着读”优先取所属路线下一站，其余从关系边按理由展示（页面最多 3 个）。')
     ap('- 成语卡只链接成语库中真实存在的词条；《标准》外的讲述均已在 truthNote 中说明文献性质。')
@@ -719,3 +851,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

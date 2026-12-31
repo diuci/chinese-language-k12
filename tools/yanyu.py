@@ -29,15 +29,16 @@ def load_items():
 
 
 def md_text(it):
-    return '\n'.join([
-        '---', 'id: ' + it['id'], 'kind: ' + it['kind'], 'text: ' + it['text'],
-        'theme: ' + it['theme'], 'license: ' + it['license'], '---', '',
-        '# ' + it['text'], '',
-        '> %s · %s · %s' % (it['kind'], it['theme'], it['stage']), '',
-        '## 释义', '', it['meaning'], '',
-        '## 例句', '', it['example'], '',
-        '**来源**：' + it['source'], ''
-    ])
+    L = ['---', 'id: ' + it['id'], 'kind: ' + it['kind'], 'text: ' + it['text'],
+         'theme: ' + it['theme'], 'license: ' + it['license'], '---', '',
+         '# ' + it['text'], '',
+         '> %s · %s · %s' % (it['kind'], it['theme'], it['stage']), '']
+    if it['meaning'].strip():
+        L += ['## 释义', '', it['meaning'], '']
+    if it['example'].strip():
+        L += ['## 例句', '', it['example'], '']
+    L += ['**来源**：' + it['source'], '']
+    return '\n'.join(L)
 
 
 def payload(items):
@@ -61,10 +62,17 @@ def validate(items):
         probs.append('谚语不足 300')
     if sum(1 for x in items if x['kind'] == '惯用语') < 200:
         probs.append('惯用语不足 200')
+    required = ('id', 'kind', 'text', 'theme', 'source', 'sourceUrl', 'license', 'copyright', 'stage', 'grade', 'verification')
     for x in items:
-        for k in ('id', 'kind', 'text', 'theme', 'meaning', 'example', 'source', 'sourceUrl', 'license', 'copyright', 'stage', 'grade', 'verification'):
+        for k in required:
             if not str(x.get(k, '')).strip():
                 probs.append('%s 缺 %s' % (x.get('id'), k))
+        if x['kind'] == '惯用语' and not str(x.get('meaning', '')).strip():
+            probs.append('%s 惯用语缺释义' % x.get('id'))
+        joined = str(x.get('meaning', '')) + ' ' + str(x.get('example', ''))
+        for bad in ('老人常说：', '这句话至今仍能给我们启发', '当为古训增广贤文', '当为新增广贤文的上篇部分', '从自然景物与农事说起，借物明理'):
+            if bad in joined:
+                probs.append('%s 含模板/脏文案：%s' % (x.get('id'), bad))
         if x['kind'] not in CATS:
             probs.append('%s 类别非法' % x['id'])
         if len(x['text']) < (2 if x['kind'] == '惯用语' else 3) or len(x['text']) > 40:
@@ -103,7 +111,7 @@ def check():
         for p in probs[:12]:
             print('[yanyu] CHECK FAIL: ' + p)
         die('谚语与惯用语校验失败 %d 处' % len(probs))
-    print('[yanyu] --check 通过：500 条（谚语 300 + 惯用语 200），释义/例句/来源齐备，产物一致')
+    print('[yanyu] --check 通过：500 条（谚语 300 + 惯用语 200），来源齐备，未精修释义不展示模板，产物一致')
 
 
 def selftest():

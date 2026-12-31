@@ -20,16 +20,18 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 | 内容 | 真源 | 派生数据 | 消费者 |
 |---|---|---|---|
 | 古诗文 500 篇（课内 313 + 课外名篇 187） | `poems/**/*.md` | `data/poems.json` | 学语文、连词、汉兜、主站导读 |
-| 好词好句底库 7,910 条；公开口径 6,217 条 | `ciju/**/*.md` | `data/ciju.json`（底库）、`data/ciju-public.json`（公开） | 积累馆 / 主站搜索 |
-| 歇后语 500 条 | `xiehouyu/**/*.md` | `data/xiehouyu.json` | 积累馆 |
-| 成语典故 150 个 | `chengyu/*.md` | `data/chengyu.json` | 积累馆 |
-| 名言警句 200 条 | `mingyan/**/*.md` | `data/mingyan.json` | 积累馆 |
+| 好词好句底库 7,910 条；公开口径 6,334 条 | `ciju/**/*.md` | `data/ciju.json`（底库）、`data/ciju-public.json`（公开） | 积累馆 / 主站搜索 |
+| 歇后语 1391 条（另留档 109 条） | `xiehouyu/**/*.md` | `data/xiehouyu.json` | 积累馆 |
+| 成语典故 243 个（另留档 824 个） | `chengyu/*.md` | `data/chengyu.json` | 积累馆 |
+| 名言警句 1000 条 | `mingyan/**/*.md` | `data/mingyan.json` | 积累馆 |
 | 对联 120 副 | `duilian/**/*.md` | `data/duilian.json` | 积累馆 / 学语文 |
 | 文言词语 100 条、语言知识卡 20 张、修辞卡 30 张、声律 30 篇、名句 300 句 | `wenyan/` `grammar/` `rhetoric/` `shenglv/` 等 | 对应 `data/*.json` | 学语文 |
 | 二十四节气 24 篇（三候、习俗、库内诗词、一句话记忆） | `jieqi/*.md` | `data/jieqi.json` | 学语文 / 主站搜索 |
 | 汉兜词库 | `lexicon/*.md` | `data/lexicon.json` | 汉兜站 |
 
 本仓只存放内容与内容工具；站点代码、核心 UI 和游戏代码各自独立成仓。月冕与大作战不消费本仓的日常内容链。
+
+> **2026-12-29 当前公开口径**：页面、搜索与关系图谱一律以派生 JSON 的公开层为准——`chengyu.json` 1067 条中公开 243、留档 824；`yanyu.json` 500 条中公开 376（176 条精选谚语 + 200 条惯用语）、留档 124；`mingyan.json` 1000 条全部公开；`xiehouyu.json` 1500 条中公开 1391、留档 109（含死亡恐怖、性别偏见、粗俗或底本残缺表述，均带 `archiveReason`）；故事馆公开 240 篇故事、42 条阅读路线、274 位人物、109 部典籍、21 个历史/母题事件。留档条目不进页面、搜索和关系图谱，待逐条精修后再公开。
 
 ## 收录范围（K12 应试核心）
 
@@ -74,7 +76,7 @@ the National Curriculum Standards (Ministry of Education). Original texts are
 七类来源交叉校验，每篇篇目都在 frontmatter 里记录来源代号。
 完整说明见 **[docs/sources.md](docs/sources.md)**，汇总台账见 **[PROVENANCE.md](PROVENANCE.md)**，冻结快照见 **[docs/freeze.md](docs/freeze.md)**，冻结后的变更流程见 **[docs/change-process.md](docs/change-process.md)**，版本差异（异文）怎么处理与考证规则见 **[docs/variants.md](docs/variants.md)**。
 
-> **好词好句权利状态**：源 Excel 未提供逐条许可字段，因此内部底库 `data/ciju.json` 的 7,910 条全部保留 `license: null` 与 `rights: unverified`，不自动推定公有领域。`tools/ciju-rights.py` 逐条判级后，站点与搜索只消费 `data/ciju-public.json`：5,917 条中国古典公版词句 + 300 条新产公版诗文摘句（共 6,217 条，全部 `verified_public`，`pending=0`）；现代版权、外国来源或年代缺失的 1,993 条仅以 id 清单留档于 `archive/ciju-offline/ledger.json`，不上站、不进搜索。判级规则与报告见 `docs/ciju-rights.md`。
+> **好词好句权利状态**：源 Excel 未提供逐条许可字段，因此内部底库 `data/ciju.json` 的 7,910 条全部保留 `license: null` 与 `rights: unverified`，不自动推定公有领域。`tools/ciju-rights.py` 逐条判级后，站点与搜索只消费 `data/ciju-public.json`：5,917 条中国古典公版词句 + 420 条新产公版诗文摘句（去重后共 6,334 条，全部 `verified_public`，`pending=0`）；现代版权、外国来源或年代缺失的 1,993 条仅以 id 清单留档于 `archive/ciju-offline/ledger.json`，不上站、不进搜索。判级规则与报告见 `docs/ciju-rights.md`。
 >
 > **积累馆新品类许可**：歇后语 500 条为民间口传整理并逐条登记来源与许可；成语典故、名言警句的出处原文为公版，故事/用法/例句/白话为本站自撰（CC BY 4.0）；对联 120 副含 40 副公版名联与 80 副本站自创练习联，逐条标注 `license` 与 `copyright`。
 

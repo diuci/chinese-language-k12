@@ -15,6 +15,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / 'poems' / '课外'
 MANIFEST = ROOT / 'data' / 'ext-poems.json'
+EDITORIAL = ROOT / 'data' / '_editorial' / 'ext_overrides.json'
+# 批量导入阶段遗留的模板句；任何公开“简析”都不允许命中这些模式。
+TEMPLATE_ANALYSIS = re.compile(
+    r'适合反复诵读涵泳|轻量范本|语言凝练而意境开阔|体现了.*的艺术风貌')
+GENERIC_NOTE = re.compile(
+    r'^《.+》为.+所作，收入|^全诗以“.+”为情感主线|^〔出处〕|^〔体裁〕')
 
 CATS = [
     ('唐诗', 'ext-tang', 'ext_data_tang', '唐', 70, 'S9', 'https://zh.wikisource.org/wiki/全唐詩', 907),
@@ -77,6 +83,7 @@ def load_all():
                 'lines': lines,
                 'notes': notes,
                 'analysis': analysis,
+                'translation': '',
                 'source': src,
                 'sourceUrl': url,
             }
@@ -92,6 +99,32 @@ def load_all():
     keys = [(x['category'], x['title']) for x in items]
     if len(keys) != len(set(keys)):
         die('扩展库同类别标题重复')
+    # 批量导入遗留的模板简析/占位注释：不冒充成品解读，直接撤下，只陈列原文与出处。
+    # 人工精修的篇目记录在 data/_editorial/ext_overrides.json（按 id 覆盖）。
+    overrides = {}
+    if EDITORIAL.exists():
+        overrides = json.loads(EDITORIAL.read_text(encoding='utf-8'))
+    for item in items:
+        if TEMPLATE_ANALYSIS.search(item['analysis']):
+            item['analysis'] = ''
+            item['notes'] = []
+        rec = overrides.get(item['id'])
+        if rec:
+            if 'translation' in rec:
+                item['translation'] = rec['translation']
+            if 'notes' in rec:
+                item['notes'] = rec['notes']
+            if 'analysis' in rec:
+                item['analysis'] = rec['analysis']
+            if 'background' in rec:
+                item['background'] = rec['background']
+            if 'highlight' in rec:
+                item['highlight'] = rec['highlight']
+            item['editorial'] = '精修'
+        elif item['analysis']:
+            item['editorial'] = '轻量读本（自产简析）'
+        else:
+            item['editorial'] = '基础陈列（原文＋出处）'
     return items
 
 
@@ -127,6 +160,7 @@ def md_text(it):
     lines.append('volume: %s' % it['category'])
     lines.append('textbooks: [课外拓展]')
     lines.append('textbookStatus: 课外名篇（扩展库）')
+    lines.append('editorial: %s' % it.get('editorial', '基础陈列（原文＋出处）'))
     lines.append('collection: extension')
     lines.append('category: %s' % it['category'])
     lines.append('recite: full')
@@ -152,15 +186,32 @@ def md_text(it):
     for ln in it['lines']:
         lines.append(ln)
         lines.append('')
-    lines.append('## 注释')
-    lines.append('')
-    for n in it['notes']:
-        lines.append('- ' + n)
-    lines.append('')
-    lines.append('## 简析')
-    lines.append('')
-    lines.append(it['analysis'])
-    lines.append('')
+    if it.get('translation'):
+        lines.append('## 译文')
+        lines.append('')
+        lines.append(it['translation'])
+        lines.append('')
+    if it['notes']:
+        lines.append('## 注释')
+        lines.append('')
+        for n in it['notes']:
+            lines.append('- ' + n)
+        lines.append('')
+    if it['analysis']:
+        lines.append('## 简析')
+        lines.append('')
+        lines.append(it['analysis'])
+        lines.append('')
+    if it.get('background'):
+        lines.append('## 背景')
+        lines.append('')
+        lines.append(it['background'])
+        lines.append('')
+    if it.get('highlight'):
+        lines.append('## 这句好在哪')
+        lines.append('')
+        lines.append(it['highlight'])
+        lines.append('')
     return '\n'.join(lines)
 
 
@@ -186,7 +237,7 @@ def build(items):
         counts[it['category']] = counts.get(it['category'], 0) + 1
     MANIFEST.write_text(json.dumps({
         'count': len(items), 'byCategory': counts,
-        'note': '阶段 3 扩展库：课外名篇轻量档，原文 + 简注 + 简析；不冒充统编教材篇目。',
+        'note': '阶段 3 扩展库：课外名篇；批量导入遗留模板已清除，分为精修篇、轻量读本、基础陈列（仅原文与出处）；不冒充统编教材篇目。',
         'items': manifest,
     }, ensure_ascii=False, indent=1), encoding='utf-8')
     print('[ext-poems] %d 篇 → %s' % (len(items), OUT.relative_to(ROOT)))
@@ -214,8 +265,12 @@ def check(items):
             problems.append('%s 文件与当场生成不一致' % it['id'])
         if 'textbookStatus: 课外名篇（扩展库）' not in txt:
             problems.append('%s 缺扩展库标签' % it['id'])
-        if '## 注释' not in txt or '## 简析' not in txt:
-            problems.append('%s 缺注释或简析' % it['id'])
+        if '## 译文' not in txt and not it.get('translation') and it.get('editorial') == '精修':
+            problems.append('%s 精修篇缺译文' % it['id'])
+        if TEMPLATE_ANALYSIS.search(txt):
+            problems.append('%s 仍含模板简析' % it['id'])
+        if '## 简析' in txt and not it['analysis']:
+            problems.append('%s 空简析' % it['id'])
         if not ('sourceUrl: https://zh.wikisource.org/wiki/' in txt
                 or 'sourceUrl: https://github.com/chinese-poetry/chinese-poetry' in txt):
             problems.append('%s 来源链接不合规' % it['id'])
@@ -223,7 +278,7 @@ def check(items):
         for p in problems[:20]:
             print('[ext-poems] CHECK FAIL: ' + p)
         die('扩展库校验失败 %d 处' % len(problems))
-    print('[ext-poems] --check 通过：%d 篇，9 类齐备，字段/来源/注释/简析一致' % len(items))
+    print('[ext-poems] --check 通过：%d 篇，9 类齐备，字段/来源/标签一致，模板文案为 0' % len(items))
 
 
 def selftest():
@@ -236,14 +291,14 @@ def selftest():
     must.append(sum(1 for x in items if x['category'] == '汉魏六朝') == 36)
     must.append(sum(1 for x in items if x['category'] == '元曲') == 42)
     must.append(sum(1 for x in items if x['category'] == '明清诗文') == 50)
-    must.append(all(x['lines'] and x['notes'] and x['analysis'] for x in items))
-    # 坏例：缺注释必须拦住
-    bad = dict(items[0])
-    bad['notes'] = []
-    must.append(not (bad['lines'] and bad['notes'] and bad['analysis']))
+    must.append(all(x['lines'] for x in items))
+    must.append(not any(TEMPLATE_ANALYSIS.search(x['analysis']) for x in items))
+    # 坏例：模板简析必须被识别
+    bad = dict(items[0]); bad['analysis'] = '李白此诗以思乡为题旨，语言凝练而意境开阔。'
+    must.append(bool(TEMPLATE_ANALYSIS.search(bad['analysis'])))
     if not all(must):
         die('selftest 失败：%r' % must)
-    print('[ext-poems] selftest 通过：5 类配额、注释/简析非空、坏例拦截都试到了')
+    print('[ext-poems] selftest 通过：5 类配额、原文完整、模板清零、坏例拦截都试到了')
     return 0
 
 

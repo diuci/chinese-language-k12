@@ -130,7 +130,7 @@ def make_quote(quote, author, era, title, theme, trans, work_id, row, sheet='诗
         'author': author or '佚名',
         'era': era or '',
         'work': title or '',
-        'note': '主题：%s。来自《%s》，可作名句摘抄与仿写范例。' % (theme, title or ''),
+        'note': '',  # 不从主题模板凑简注；释义由白话译文承担
         'original': None,
         'translation': trans,
         'scenes': sorted(set(THEME_SCENES.get(theme, ['dushu']) + [sid for kws, targets in SCENE_HINTS if any(k in quote for k in kws) for sid in targets])),

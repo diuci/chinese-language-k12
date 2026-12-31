@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCE_DIR = ROOT / 'ciju' / 'supplement'
 OUTPUT = ROOT / 'data' / 'ciju-supplement.json'
 SUMS = ROOT / 'data' / 'ciju-supplement-checksums.json'
-EXPECTED = {'historyDays': 361, 'historyEvents': 671, 'solarTerms': 24, 'places': 172, 'blockPhrases': 17}
+EXPECTED = {'historyDays': 362, 'historyEvents': 675, 'solarTerms': 24, 'places': 172, 'blockPhrases': 17}
 
 
 class SupplementError(ValueError):
