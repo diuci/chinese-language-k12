@@ -319,6 +319,7 @@
       "ext-tang2-047",
       "ext-tang-014",
       "ext-songci3-082",
+      "ext-tang2-105",
       "ext-tang2-003",
       "ext-songci3-062",
       "ext-tang2-163",
@@ -655,6 +656,7 @@
       "ext-tang-038",
       "ext-songci2-009",
       "ext-tang2-058",
+      "ext-tang2-235",
       "ext-tang2-050",
       "ext-tang2-122",
       "ext-tang2-146",
@@ -672,6 +674,7 @@
       "ext-tang3-051",
       "ext-tang3-133",
       "ext-tang3-018",
+      "ext-tang2-123",
       "ext-tang2-094",
       "ext-hanwei-017",
       "ext-tang2-141",
@@ -741,6 +744,7 @@
       "ext-tang2-226",
       "ext-tang2-063",
       "ext-tang2-075",
+      "ext-tang2-160",
       "ext-songci3-004",
       "ext-songci3-108",
       "ext-songci3-078",
@@ -775,7 +779,6 @@
       "ext-tang-021",
       "ext-songci3-072",
       "ext-songci3-001",
-      "ext-tang2-105",
       "ext-tang2-037",
       "ext-hanwei-018",
       "ext-tang3-039",
@@ -905,7 +908,6 @@
       "ext-tang2-076",
       "ext-tang2-129",
       "ext-tang2-147",
-      "ext-tang2-123",
       "ext-songci3-104",
       "ext-songci3-091",
       "ext-songci3-056",
@@ -1022,8 +1024,6 @@
       "ext-songci2-015",
       "ext-tang2-069",
       "ext-tang2-162",
-      "ext-tang2-235",
-      "ext-tang2-160",
       "ext-tang2-196",
       "ext-tang2-044",
       "ext-tang2-070",
@@ -2554,6 +2554,7 @@
       "ext-songci3-008",
       "ext-songci3-009",
       "ext-songci3-082",
+      "ext-tang2-105",
       "ext-songci3-062",
       "ext-songci3-014",
       "ext-tang3-091",
@@ -2674,6 +2675,7 @@
       "ext-tang3-040",
       "ext-tang3-093",
       "ext-tang-038",
+      "ext-tang2-235",
       "ext-tang-040",
       "ext-tang3-028",
       "ext-tang-055",
@@ -2681,6 +2683,7 @@
       "ext-tang3-051",
       "ext-tang3-133",
       "ext-tang3-018",
+      "ext-tang2-123",
       "ext-hanwei-017",
       "ext-shijing2-049",
       "ext-yuanqu2-021",
@@ -2706,6 +2709,7 @@
       "ext-songci3-119",
       "ext-tang3-083",
       "ext-yuanqu2-024",
+      "ext-tang2-160",
       "ext-songci3-004",
       "ext-songci3-108",
       "ext-songci3-078",
@@ -3352,6 +3356,7 @@
       "ext-tang2-200",
       "ext-tang2-199",
       "ext-tang2-078",
+      "ext-tang2-105",
       "ext-tang2-130",
       "ext-tang2-183",
       "ext-tang2-166",
@@ -3551,6 +3556,7 @@
       "ext-tang2-071",
       "ext-tang2-057",
       "ext-tang-023",
+      "ext-tang2-235",
       "ext-tang2-094",
       "ext-hanwei-017",
       "ext-songci-015",
@@ -3722,6 +3728,7 @@
       "ext-hanwei-021",
       "ext-hanwei-019",
       "ext-tang-013",
+      "ext-tang2-123",
       "ext-tang-026",
       "ext-tang-007",
       "ext-shijing-013",
@@ -4132,6 +4139,7 @@
       "guogurenzhuang",
       "ext-hanwei-014",
       "ext-tang-052",
+      "ext-tang2-160",
       "ext-tang2-037",
       "ext-hanwei-018",
       "ext-tang-003",
@@ -4522,7 +4530,6 @@
       "ext-tang2-075",
       "ext-tang2-223",
       "ext-yuanqu-014",
-      "ext-tang2-105",
       "ext-songci-009",
       "ext-songci3-018",
       "ext-tang3-066",
@@ -4531,7 +4538,6 @@
       "ext-songci3-015",
       "ext-songci3-036",
       "ext-tang2-059",
-      "ext-tang2-123",
       "ext-tang2-206",
       "ext-tang2-065",
       "ext-tang2-195",
@@ -4546,8 +4552,6 @@
       "ext-mingqing-001",
       "ext-tang2-069",
       "ext-tang2-162",
-      "ext-tang2-235",
-      "ext-tang2-160",
       "ext-tang2-196",
       "ext-tang2-044",
       "ext-tang2-070",
@@ -25842,7 +25846,7 @@
     {
       "_path": "poems/课外/唐诗/九日登望仙台呈刘明府容.md",
       "author": "崔曙",
-      "authorDied": 907,
+      "authorDied": 739,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -26722,8 +26726,8 @@
     {
       "_path": "poems/课外/唐诗/书边事.md",
       "author": "张乔",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -26968,8 +26972,8 @@
     {
       "_path": "poems/课外/唐诗/云阳馆与韩绅宿别.md",
       "author": "司空曙",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -28875,6 +28879,76 @@
       "volume": "宋词"
     },
     {
+      "_path": "poems/课外/唐诗/兰溪棹歌.md",
+      "author": "戴叔伦",
+      "authorDied": 789,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 2,
+      "dynasty": "唐",
+      "emotion": "夜泊兰溪，月色山影与春水鱼跃相映成趣",
+      "examFreq": 0.1,
+      "form": "七言绝句",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-105",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "凉月如眉挂柳湾越中山色镜中看",
+        "兰溪三日桃花雨半夜鲤鱼来上滩"
+      ],
+      "linesPunct": [
+        "凉月如眉挂柳湾，越中山色镜中看。",
+        "兰溪三日桃花雨，半夜鲤鱼来上滩。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "山水",
+        "写景",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "借景抒情",
+        "语言凝练"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "山水",
+        "写景"
+      ],
+      "title": "兰溪棹歌",
+      "volume": "唐诗"
+    },
+    {
       "_path": "poems/课外/唐诗/关山月.md",
       "author": "李白",
       "authorDied": 762,
@@ -30103,7 +30177,7 @@
     {
       "_path": "poems/课外/唐诗/列女操.md",
       "author": "孟郊",
-      "authorDied": 907,
+      "authorDied": 814,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -34582,7 +34656,7 @@
     {
       "_path": "poems/课外/唐诗/台城.md",
       "author": "韦庄",
-      "authorDied": 907,
+      "authorDied": 910,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -34761,7 +34835,7 @@
     {
       "_path": "poems/课外/唐诗/同从弟销南斋玩月忆山阴崔少府.md",
       "author": "王昌龄",
-      "authorDied": 756,
+      "authorDied": 757,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -34842,7 +34916,7 @@
     {
       "_path": "poems/课外/唐诗/同题仙游观.md",
       "author": "韩翃",
-      "authorDied": 907,
+      "authorDied": 788,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -35229,7 +35303,7 @@
     {
       "_path": "poems/课外/唐诗/听弹琴.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -35297,8 +35371,8 @@
     {
       "_path": "poems/课外/唐诗/听筝.md",
       "author": "李端",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 800,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -37460,8 +37534,8 @@
     {
       "_path": "poems/课外/唐诗/喜外弟卢纶见宿.md",
       "author": "司空曙",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -37606,7 +37680,7 @@
     {
       "_path": "poems/课外/唐诗/喜见外弟又言别.md",
       "author": "李益",
-      "authorDied": 907,
+      "authorDied": 829,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -38476,7 +38550,7 @@
     {
       "_path": "poems/课外/唐诗/塞下曲四首 一.md",
       "author": "王昌龄",
-      "authorDied": 756,
+      "authorDied": 757,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -41588,8 +41662,8 @@
     {
       "_path": "poems/课外/唐诗/婆罗门.md",
       "author": "杨敬述进",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -42121,8 +42195,8 @@
     {
       "_path": "poems/课外/唐诗/孤鴈 二.md",
       "author": "崔涂",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -43326,7 +43400,7 @@
     {
       "_path": "poems/课外/唐诗/客夜与故人偶集.md",
       "author": "戴叔伦",
-      "authorDied": 907,
+      "authorDied": 789,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -43638,8 +43712,8 @@
     {
       "_path": "poems/课外/唐诗/宫词.md",
       "author": "薛逢",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -43716,7 +43790,7 @@
     {
       "_path": "poems/课外/唐诗/宫词二首 一.md",
       "author": "张祜",
-      "authorDied": 849,
+      "authorDied": 852,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -43854,8 +43928,8 @@
     {
       "_path": "poems/课外/唐诗/宫词五首 二.md",
       "author": "顾况",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -44158,8 +44232,8 @@
     {
       "_path": "poems/课外/唐诗/宿王昌龄隐居.md",
       "author": "常建",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 780,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -44306,8 +44380,8 @@
     {
       "_path": "poems/课外/唐诗/寄人 一.md",
       "author": "张泌",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 975,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -44928,7 +45002,7 @@
     {
       "_path": "poems/课外/唐诗/寻南溪常山道人隐居.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -45006,8 +45080,8 @@
     {
       "_path": "poems/课外/唐诗/寻西山隐者不遇.md",
       "author": "丘为",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -45104,8 +45178,8 @@
     {
       "_path": "poems/课外/唐诗/寻陆鸿渐不遇.md",
       "author": "皎然",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -47347,8 +47421,8 @@
     {
       "_path": "poems/课外/唐诗/崔九欲往南山马上口号与别.md",
       "author": "裴迪",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -47870,7 +47944,7 @@
     {
       "_path": "poems/课外/唐诗/已凉.md",
       "author": "韩偓",
-      "authorDied": 907,
+      "authorDied": 923,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -47938,8 +48012,8 @@
     {
       "_path": "poems/课外/唐诗/巴山道中除夜书怀.md",
       "author": "崔涂",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -51433,7 +51507,7 @@
     {
       "_path": "poems/课外/唐诗/度南涧.md",
       "author": "蔡襄",
-      "authorDied": 907,
+      "authorDied": 1067,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -51895,8 +51969,8 @@
     {
       "_path": "poems/课外/唐诗/征怨.md",
       "author": "柳中庸",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -55799,7 +55873,7 @@
     {
       "_path": "poems/课外/唐诗/新嫁娘词三首 三.md",
       "author": "王建",
-      "authorDied": 835,
+      "authorDied": 830,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -55867,7 +55941,7 @@
     {
       "_path": "poems/课外/唐诗/新年作.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -56900,7 +56974,7 @@
     {
       "_path": "poems/课外/唐诗/早秋三首 一.md",
       "author": "许浑",
-      "authorDied": 907,
+      "authorDied": 858,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -56976,9 +57050,79 @@
       "volume": "唐诗"
     },
     {
+      "_path": "poems/课外/唐诗/春兴.md",
+      "author": "武元衡",
+      "authorDied": 815,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 2,
+      "dynasty": "唐",
+      "emotion": "春风吹起一夜乡梦，梦魂随春风回到洛阳",
+      "examFreq": 0.1,
+      "form": "七言绝句",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-235",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "杨柳阴阴细雨晴残花落尽见流莺",
+        "春风一夜吹乡梦又逐春风到洛城"
+      ],
+      "linesPunct": [
+        "杨柳阴阴细雨晴，残花落尽见流莺。",
+        "春风一夜吹乡梦，又逐春风到洛城。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "写景",
+        "思乡",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "借景抒情",
+        "语言凝练"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "写景",
+        "思乡"
+      ],
+      "title": "春兴",
+      "volume": "唐诗"
+    },
+    {
       "_path": "poems/课外/唐诗/春宫怨.md",
       "author": "杜荀鹤",
-      "authorDied": 907,
+      "authorDied": 904,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -57056,7 +57200,7 @@
     {
       "_path": "poems/课外/唐诗/春宫曲.md",
       "author": "王昌龄",
-      "authorDied": 756,
+      "authorDied": 757,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -57413,8 +57557,8 @@
     {
       "_path": "poems/课外/唐诗/春泛若耶溪.md",
       "author": "綦毋潜",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -58310,6 +58454,86 @@
         "写景"
       ],
       "title": "晚春题远上人南亭·给园支遁隐",
+      "volume": "唐诗"
+    },
+    {
+      "_path": "poems/课外/唐诗/晚晴.md",
+      "author": "李商隐",
+      "authorDied": 858,
+      "authorEraEnd": null,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 2,
+      "dynasty": "唐",
+      "emotion": "雨后晚晴，幽草越鸟各有生意，寄寓身世之感与珍重之情",
+      "examFreq": 0.1,
+      "form": "五言律诗",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-123",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "深居俯夹城春去夏犹清",
+        "天意怜幽草人间重晚晴",
+        "并添高阁迥微注小窗明",
+        "越鸟巢干后归飞体更轻"
+      ],
+      "linesPunct": [
+        "深居俯夹城，春去夏犹清。",
+        "天意怜幽草，人间重晚晴。",
+        "并添高阁迥，微注小窗明。",
+        "越鸟巢干后，归飞体更轻。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "写景",
+        "抒怀",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "借景抒情",
+        "语言凝练"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "写景",
+        "抒怀"
+      ],
+      "title": "晚晴",
       "volume": "唐诗"
     },
     {
@@ -60046,8 +60270,8 @@
     {
       "_path": "poems/课外/唐诗/望蓟门.md",
       "author": "祖咏",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -60982,8 +61206,8 @@
     {
       "_path": "poems/课外/唐诗/杂诗 十三.md",
       "author": "无名氏",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -62771,8 +62995,8 @@
     {
       "_path": "poems/课外/唐诗/楚江怀古三首 一.md",
       "author": "马戴",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -63831,7 +64055,7 @@
     {
       "_path": "poems/课外/唐诗/江南曲.md",
       "author": "李益",
-      "authorDied": 907,
+      "authorDied": 829,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -63899,7 +64123,7 @@
     {
       "_path": "poems/课外/唐诗/江南词.md",
       "author": "李益",
-      "authorDied": 907,
+      "authorDied": 829,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -63967,7 +64191,7 @@
     {
       "_path": "poems/课外/唐诗/江州重别薛六柳八二员外.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -64040,6 +64264,76 @@
         "送别"
       ],
       "title": "江州重别薛六柳八二员外",
+      "volume": "唐诗"
+    },
+    {
+      "_path": "poems/课外/唐诗/江村即事.md",
+      "author": "司空曙",
+      "authorDied": null,
+      "authorEraEnd": 907,
+      "category": "唐诗",
+      "collection": "extension",
+      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
+      "difficulty": 2,
+      "dynasty": "唐",
+      "emotion": "江村月夜渔人夜泊，随船漂流，闲适从容",
+      "examFreq": 0.1,
+      "form": "七言绝句",
+      "fullLines": [],
+      "fullLinesPunct": [],
+      "gaokaoExtra": null,
+      "gaokaoGroup": null,
+      "gaokaoNo": null,
+      "gaokaoSince": null,
+      "grade": null,
+      "hasFulltext": true,
+      "id": "ext-tang2-160",
+      "irregular": null,
+      "license": "public-domain",
+      "lines": [
+        "钓罢归来不系船江村月落正堪眠",
+        "纵然一夜风吹去只在芦花浅水边"
+      ],
+      "linesPunct": [
+        "钓罢归来不系船，江村月落正堪眠。",
+        "纵然一夜风吹去，只在芦花浅水边。"
+      ],
+      "pairs": [
+        [
+          0,
+          1
+        ]
+      ],
+      "recite": "full",
+      "render_split": [
+        2,
+        2
+      ],
+      "render_split_reason": null,
+      "source": "S9",
+      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
+      "stage": "课外",
+      "subtitle": null,
+      "syllables": null,
+      "tags": [
+        "田园",
+        "写景",
+        "唐诗",
+        "课外名篇"
+      ],
+      "technique": [
+        "借景抒情",
+        "语言凝练"
+      ],
+      "textbookStatus": "课外名篇（扩展库）",
+      "textbooks": [
+        "课外拓展"
+      ],
+      "theme": [
+        "田园",
+        "写景"
+      ],
+      "title": "江村即事",
       "volume": "唐诗"
     },
     {
@@ -66990,74 +67284,6 @@
       "volume": "宋词"
     },
     {
-      "_path": "poems/课外/唐诗/渭城曲.md",
-      "author": "王维",
-      "authorDied": 761,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "清晨雨后折柳送别，一杯酒里满是不舍",
-      "examFreq": 0.1,
-      "form": "乐府",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-105",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "渭城朝雨浥轻尘客舍青青柳色新",
-        "劝君更尽一杯酒西出阳关无故人"
-      ],
-      "linesPunct": [
-        "渭城朝雨浥轻尘，客舍青青柳色新。",
-        "劝君更尽一杯酒，西出阳关无故人。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "送别",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "送别"
-      ],
-      "title": "渭城曲",
-      "volume": "唐诗"
-    },
-    {
       "_path": "poems/课外/唐诗/渭川田家.md",
       "author": "王维",
       "authorDied": 761,
@@ -67908,8 +68134,8 @@
     {
       "_path": "poems/课外/唐诗/灞上秋居.md",
       "author": "马戴",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -68614,7 +68840,7 @@
     {
       "_path": "poems/课外/唐诗/玉台体十二首 十一.md",
       "author": "权德舆",
-      "authorDied": 907,
+      "authorDied": 818,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -72895,8 +73121,8 @@
     {
       "_path": "poems/课外/唐诗/盖罗缝 一.md",
       "author": "不详",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -73700,7 +73926,7 @@
     {
       "_path": "poems/课外/唐诗/石鱼湖上醉歌.md",
       "author": "元结",
-      "authorDied": 907,
+      "authorDied": 772,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -74430,7 +74656,7 @@
     {
       "_path": "poems/课外/唐诗/秋夜曲.md",
       "author": "王涯",
-      "authorDied": 907,
+      "authorDied": 835,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -74737,7 +74963,7 @@
     {
       "_path": "poems/课外/唐诗/秋日登吴公台上寺远眺寺即陈将吴明彻战场.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -74815,7 +75041,7 @@
     {
       "_path": "poems/课外/唐诗/秋日赴阙题潼关驿楼.md",
       "author": "许浑",
-      "authorDied": 907,
+      "authorDied": 858,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -75586,7 +75812,7 @@
     {
       "_path": "poems/课外/唐诗/章台夜思.md",
       "author": "韦庄",
-      "authorDied": 907,
+      "authorDied": 910,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -76600,8 +76826,8 @@
     {
       "_path": "poems/课外/唐诗/终南望余雪.md",
       "author": "祖咏",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -76668,7 +76894,7 @@
     {
       "_path": "poems/课外/唐诗/经邹鲁祭孔子而叹之.md",
       "author": "明皇帝",
-      "authorDied": 907,
+      "authorDied": 762,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -77941,7 +78167,7 @@
     {
       "_path": "poems/课外/唐诗/自夏口至鹦鹉洲夕望岳阳寄源中丞.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -78170,74 +78396,6 @@
         "咏物"
       ],
       "title": "至德二载甫自京金光门出问道归凤翔乾元初从左拾遗移华州掾与亲故别因出此门有悲往事",
-      "volume": "唐诗"
-    },
-    {
-      "_path": "poems/课外/唐诗/芙蓉楼送辛渐（其一）.md",
-      "author": "王昌龄",
-      "authorDied": 756,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "寒雨孤山中送客，以冰心玉壶自明高洁",
-      "examFreq": 0.1,
-      "form": "七言绝句",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-123",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "寒雨连江夜入吴平明送客楚山孤",
-        "洛阳亲友如相问一片冰心在玉壶"
-      ],
-      "linesPunct": [
-        "寒雨连江夜入吴，平明送客楚山孤。",
-        "洛阳亲友如相问，一片冰心在玉壶。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "送别",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "送别"
-      ],
-      "title": "芙蓉楼送辛渐（其一）",
       "volume": "唐诗"
     },
     {
@@ -83439,7 +83597,7 @@
     {
       "_path": "poems/课外/唐诗/谷口书斋寄杨补阙.md",
       "author": "钱起",
-      "authorDied": 907,
+      "authorDied": 782,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -83703,8 +83861,8 @@
     {
       "_path": "poems/课外/唐诗/贫女.md",
       "author": "秦韬玉",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -83781,8 +83939,8 @@
     {
       "_path": "poems/课外/唐诗/贼平后送人北归.md",
       "author": "司空曙",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -83859,7 +84017,7 @@
     {
       "_path": "poems/课外/唐诗/贼退示官吏.md",
       "author": "元结",
-      "authorDied": 907,
+      "authorDied": 772,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -83977,7 +84135,7 @@
     {
       "_path": "poems/课外/唐诗/赋得.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -84133,7 +84291,7 @@
     {
       "_path": "poems/课外/唐诗/赠内人.md",
       "author": "张祜",
-      "authorDied": 849,
+      "authorDied": 852,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -84939,7 +85097,7 @@
     {
       "_path": "poems/课外/唐诗/赠阙下裴舍人.md",
       "author": "钱起",
-      "authorDied": 907,
+      "authorDied": 782,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -86604,8 +86762,8 @@
     {
       "_path": "poems/课外/唐诗/近试上张籍水部.md",
       "author": "朱庆余",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -86743,8 +86901,8 @@
     {
       "_path": "poems/课外/唐诗/还乡偶书  其二.md",
       "author": "黄拱",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -87304,7 +87462,7 @@
     {
       "_path": "poems/课外/唐诗/送僧归日本.md",
       "author": "钱起",
-      "authorDied": 907,
+      "authorDied": 782,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -87962,7 +88120,7 @@
     {
       "_path": "poems/课外/唐诗/送方外上人.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -88103,162 +88261,6 @@
         "送别"
       ],
       "title": "送李少府贬峡中王少府贬长沙",
-      "volume": "唐诗"
-    },
-    {
-      "_path": "poems/课外/唐诗/送李端.md",
-      "author": "严维",
-      "authorDied": 907,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "由诗中景物与情怀自然生发。",
-      "examFreq": 0.1,
-      "form": "五言律诗",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-235",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "故关衰草遍离别正堪悲",
-        "路出寒云外人归暮雪时",
-        "少孤为客早多难识君迟",
-        "揜泣空相向风尘何所期"
-      ],
-      "linesPunct": [
-        "故关衰草遍，离别正堪悲。",
-        "路出寒云外，人归暮雪时。",
-        "少孤为客早，多难识君迟。",
-        "揜泣空相向，风尘何所期。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          2,
-          3
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2,
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "送别",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "送别"
-      ],
-      "title": "送李端",
-      "volume": "唐诗"
-    },
-    {
-      "_path": "poems/课外/唐诗/送杜少府之任蜀州.md",
-      "author": "王勃",
-      "authorDied": 676,
-      "authorEraEnd": null,
-      "category": "唐诗",
-      "collection": "extension",
-      "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
-      "difficulty": 2,
-      "dynasty": "唐",
-      "emotion": "送友赴蜀，以“海内存知己”开阔胸襟",
-      "examFreq": 0.1,
-      "form": "五言律诗",
-      "fullLines": [],
-      "fullLinesPunct": [],
-      "gaokaoExtra": null,
-      "gaokaoGroup": null,
-      "gaokaoNo": null,
-      "gaokaoSince": null,
-      "grade": null,
-      "hasFulltext": true,
-      "id": "ext-tang2-160",
-      "irregular": null,
-      "license": "public-domain",
-      "lines": [
-        "城阙辅三秦风烟望五津",
-        "与君离别意同是宦游人",
-        "海内存知己天涯若比邻",
-        "无为在歧路儿女共沾巾"
-      ],
-      "linesPunct": [
-        "城阙辅三秦，风烟望五津。",
-        "与君离别意，同是宦游人。",
-        "海内存知己，天涯若比邻。",
-        "无为在歧路，儿女共沾巾。"
-      ],
-      "pairs": [
-        [
-          0,
-          1
-        ],
-        [
-          2,
-          3
-        ]
-      ],
-      "recite": "full",
-      "render_split": [
-        2,
-        2,
-        2,
-        2
-      ],
-      "render_split_reason": null,
-      "source": "S9",
-      "sourceUrl": "https://zh.wikisource.org/wiki/全唐詩",
-      "stage": "课外",
-      "subtitle": null,
-      "syllables": null,
-      "tags": [
-        "送别",
-        "唐诗",
-        "课外名篇"
-      ],
-      "technique": [
-        "借景抒情",
-        "语言凝练"
-      ],
-      "textbookStatus": "课外名篇（扩展库）",
-      "textbooks": [
-        "课外拓展"
-      ],
-      "theme": [
-        "送别"
-      ],
-      "title": "送杜少府之任蜀州",
       "volume": "唐诗"
     },
     {
@@ -88460,7 +88462,7 @@
     {
       "_path": "poems/课外/唐诗/送灵澈上人.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -89599,7 +89601,7 @@
     {
       "_path": "poems/课外/唐诗/酬程延秋夜即事见赠.md",
       "author": "韩翃",
-      "authorDied": 907,
+      "authorDied": 788,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -91237,8 +91239,8 @@
     {
       "_path": "poems/课外/唐诗/金缕衣.md",
       "author": "不详",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -91464,7 +91466,7 @@
     {
       "_path": "poems/课外/唐诗/金陵图.md",
       "author": "韦庄",
-      "authorDied": 907,
+      "authorDied": 910,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -91980,7 +91982,7 @@
     {
       "_path": "poems/课外/唐诗/长信怨 二.md",
       "author": "王昌龄",
-      "authorDied": 756,
+      "authorDied": 757,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -93102,8 +93104,8 @@
     {
       "_path": "poems/课外/唐诗/阙题.md",
       "author": "刘眘虚",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 907,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -93947,7 +93949,7 @@
     {
       "_path": "poems/课外/唐诗/集灵台二首 一.md",
       "author": "张祜",
-      "authorDied": 849,
+      "authorDied": 852,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -94015,7 +94017,7 @@
     {
       "_path": "poems/课外/唐诗/集灵台二首 二.md",
       "author": "张祜",
-      "authorDied": 849,
+      "authorDied": 852,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -95549,8 +95551,8 @@
     {
       "_path": "poems/课外/唐诗/颂古三十二首  其二三.md",
       "author": "释明辩",
-      "authorDied": 907,
-      "authorEraEnd": null,
+      "authorDied": null,
+      "authorEraEnd": 1279,
       "category": "唐诗",
       "collection": "extension",
       "copyright": "{ text: public-domain, annotations: cc-by-4.0 }",
@@ -96556,7 +96558,7 @@
     {
       "_path": "poems/课外/唐诗/饯别王十一南游.md",
       "author": "刘长卿",
-      "authorDied": 789,
+      "authorDied": 790,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",
@@ -96634,7 +96636,7 @@
     {
       "_path": "poems/课外/唐诗/马嵬坡.md",
       "author": "郑畋",
-      "authorDied": 907,
+      "authorDied": 883,
       "authorEraEnd": null,
       "category": "唐诗",
       "collection": "extension",

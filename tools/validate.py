@@ -730,6 +730,8 @@ def validate_extension(ext_poems, all_poems):
 
     不参与课标完整性 / 教材核对；只查自己的契约：配额、标签、来源与版权、
     原文/简注/简析齐备、配对索引合法、全库原文指纹不重复。
+    其中「基础陈列（原文＋出处）」如实标明只陈列原文与出处，不强制要求
+    注释/简析；「精修」「轻量读本」仍须有非空的简注与简析。
     """
     import hashlib
     problems = []
@@ -773,16 +775,19 @@ def validate_extension(ext_poems, all_poems):
             if len(pair) != 2 or any(not (0 <= i < n) for i in pair):
                 problems.append('%s：pairs 下标越界 %r（共 %d 句）' % (title, pair, n))
         txt = (ROOT / p['_path']).read_text(encoding='utf-8')
+        fm = txt.split('---', 2)[1] if txt.startswith('---') else ''
+        basic = 'editorial: 基础陈列（原文＋出处）' in fm
         for sec in ('注释', '简析'):
             if '## ' + sec not in txt:
-                problems.append('%s：缺「%s」小节' % (title, sec))
+                if not basic:
+                    problems.append('%s：缺「%s」小节' % (title, sec))
             else:
                 body = txt.split('## ' + sec, 1)[1].split('\n## ', 1)[0]
                 if not body.strip() or '待补' in body:
                     problems.append('%s：「%s」为空或留有占位符' % (title, sec))
     if not problems:
         print('扩展库校验：课外名篇 %d 篇（唐诗 456 / 宋词 234 / 诗经楚辞 69 / 汉魏六朝 36 / 元曲 42 / 明清诗文 50）'
-              ' 配额、来源、版权、简注简析、配对索引全部通过' % len(ext_poems))
+              ' 配额、来源、版权、原文与简注简析（基础陈列仅原文出处）、配对索引全部通过' % len(ext_poems))
     return problems
 
 

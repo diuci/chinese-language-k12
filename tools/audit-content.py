@@ -372,7 +372,9 @@ def audit(corpus, ledger, tsrc, defects, trad=None, trad_md=None, accuracy_md=No
 
 
 
-    # 5 注释 / 译文 / 赏析（教材口径三样齐全；课外名篇是原文+简注+简析轻量档）
+    # 5 注释 / 译文 / 赏析（教材口径三样齐全；课外名篇按轻量档审计：
+    # 「基础陈列（原文＋出处）」如实只陈列原文与出处，不强制简注简析；
+    # 「精修」「轻量读本」仍须简注、简析齐全）
     lack = []
     for c in std.values():
         for name in ('注释', '译文', '赏析'):
@@ -381,11 +383,13 @@ def audit(corpus, ledger, tsrc, defects, trad=None, trad_md=None, accuracy_md=No
     out.append(('注释·译文·赏析 三样齐全', not lack, '缺的项：%d' % len(lack)))
     ext_lack = []
     for c in ext.values():
+        if c['fm'].get('editorial') == '基础陈列（原文＋出处）':
+            continue
         for name in ('注释', '简析'):
             if not c['sec'].get(name):
                 ext_lack.append('%s/%s' % (c['id'], name))
-    out.append(('课外名篇：原文、简注、简析齐全', not ext_lack,
-                '缺的项：%d（共 %d 篇轻量档）' % (len(ext_lack), len(ext))))
+    out.append(('课外名篇：注释简析齐全（基础陈列仅原文出处）', not ext_lack,
+                '缺的项：%d（共 %d 篇课外名篇）' % (len(ext_lack), len(ext))))
     ext_bad = []
     for c in ext.values():
         fm = c['fm']

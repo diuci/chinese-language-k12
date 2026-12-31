@@ -17638,11 +17638,11 @@
   "authors": 1112,
   "groups": 12,
   "moods": 120,
-  "pieces": 6334,
+  "pieces": 6337,
   "places": 178,
   "scenes": 272,
   "works": 3049,
-  "publicPieces": 6334,
+  "publicPieces": 6337,
   "archivedPieces": 1993,
   "newPublicQuotes": 420
  },
@@ -29581,7 +29581,7 @@
    },
    "text": "勤学如春起之苗，不见其增，日有所长。",
    "translation": "勤学像春天拔节的苗，看不出长高，其实天天在长。",
-   "work": "增广贤文"
+   "work": null
   },
   {
    "author": "范仲淹",
@@ -94525,7 +94525,7 @@
    },
    "text": "春花秋月入诗篇，白日清宵是散仙。",
    "translation": "春花秋月都写进诗篇，白日黑夜都像逍遥的散仙。",
-   "work": "题隐雾亭"
+   "work": null
   },
   {
    "author": "鱼玄机",
@@ -95458,8 +95458,8 @@
     "work_id": "e5nfrd",
     "workbook": "词句数据.xlsx"
    },
-   "text": "功勋多被黜，兵马亦寻分。",
-   "translation": "战功常常被埋没，兵马也渐渐离散。",
+   "text": "功勋多被黩，兵马亦寻分。",
+   "translation": null,
    "work": "塞下曲·边头何惨惨"
   },
   {
@@ -110655,6 +110655,37 @@
    "work": "蟾宫曲·春情"
   },
   {
+   "author": "徐再思",
+   "era": "元",
+   "id": "33odxg",
+   "license": null,
+   "moods": [
+    "kongling"
+   ],
+   "note": "深山古寺、云松幽静时用。",
+   "original": null,
+   "places": [],
+   "rights": {
+    "text": "verified_public",
+    "original": "verified_public",
+    "translation": "cc-by-4.0",
+    "note": "verified_public"
+   },
+   "scenes": [
+    "xianzuo",
+    "simiao",
+    "dengshan"
+   ],
+   "source": {
+    "row": 4504,
+    "sheet": "词句",
+    "workbook": "词句数据.xlsx"
+   },
+   "text": "山藏古寺，云锁深松。",
+   "translation": "青山掩藏着古寺，白云笼罩着幽深的松林。",
+   "work": null
+  },
+  {
    "author": "晏几道",
    "era": "宋",
    "id": "1qkii1r",
@@ -114815,6 +114846,35 @@
    "text": "岁月不居，时节如流。",
    "translation": "岁月不停留，时节如流水。",
    "work": "论盛孝章书"
+  },
+  {
+   "author": "仓央嘉措",
+   "era": "清",
+   "id": "39fbg",
+   "license": null,
+   "moods": [
+    "shiluo"
+   ],
+   "note": "不见不恋、怕再受伤时用。",
+   "original": null,
+   "places": [],
+   "rights": {
+    "text": "verified_public",
+    "original": "verified_public",
+    "translation": "cc-by-4.0",
+    "note": "verified_public"
+   },
+   "scenes": [
+    "cuoguo"
+   ],
+   "source": {
+    "row": 4858,
+    "sheet": "词句",
+    "workbook": "词句数据.xlsx"
+   },
+   "text": "最好不相见，如此便可不相恋。",
+   "translation": "最好当初不曾相见，这样就不会彼此相恋、相思了。",
+   "work": null
   },
   {
    "author": "荀子",
@@ -138106,7 +138166,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "上弦惊别鹤，下弦操孤鸾。",
-   "translation": "弹上弦惊动离群的鹤，弹下弦奏出孤鸾的曲调。",
+   "translation": null,
    "work": "拟古九首"
   },
   {
@@ -213223,7 +213283,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "况吾与子渔樵于江渚之上，侣鱼虾而友麋鹿，驾一叶之扁舟，举匏樽以相属。",
-   "translation": "何况我和你只能在江边小洲上打鱼砍柴，和鱼虾做伴、与麋鹿为友，驾着一叶小舟，举起葫芦酒杯互相劝饮。",
+   "translation": null,
    "work": "赤壁赋"
   },
   {
@@ -213254,7 +213314,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "鱼，我所欲也；熊掌，亦我所欲也。二者不可得兼，舍鱼而取熊掌者也。",
-   "translation": "鱼是我想要的，熊掌也是我想要的；两样不能同时得到，那就舍弃鱼而选择熊掌。",
+   "translation": null,
    "work": "告子上"
   },
   {
@@ -213285,7 +213345,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "青，取之于蓝，而青于蓝；冰，水为之，而寒于水。",
-   "translation": "靛青是从蓝草里提取的，却比蓝草更青；冰是水凝成的，却比水更冷。",
+   "translation": null,
    "work": "劝学"
   },
   {
@@ -213316,7 +213376,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "千里之行，始于足下。",
-   "translation": "千里的行程，从脚下迈出第一步开始。",
+   "translation": null,
    "work": "道德经"
   },
   {
@@ -213363,7 +213423,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "知人者智，自知者明。",
-   "translation": "能了解别人的人是聪明的，能认识自己的人才是高明的。",
+   "translation": null,
    "variants": [
     {
      "author": "老子",
@@ -213430,7 +213490,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "随风潜入夜，润物细无声。",
-   "translation": "春雨随着春风在夜里悄悄落下，无声无息地滋润万物。",
+   "translation": null,
    "variants": [
     {
      "author": "杜甫",
@@ -213494,7 +213554,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "海内存知己，天涯若比邻。",
-   "translation": "四海之内只要有知心朋友，即使远在天涯也像近邻一样。",
+   "translation": null,
    "variants": [
     {
      "author": "王勃",
@@ -213564,7 +213624,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "劝君更尽一杯酒，西出阳关无故人。",
-   "translation": "劝你再喝干这一杯酒吧，向西出了阳关，就再没有老朋友了。",
+   "translation": null,
    "variants": [
     {
      "author": "王维",
@@ -213615,7 +213675,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "三十而立，四十而不惑。",
-   "translation": "三十岁能立身行事，四十岁能明辨事理而不迷惑。",
+   "translation": null,
    "work": "论语·为政"
   },
   {
@@ -213646,7 +213706,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "古人之观于天地、山川、草木、虫鱼、鸟兽，往往有得，以其求思之深而无不在也。",
-   "translation": "古人观察天地、山川、草木、虫鱼、鸟兽，常常有所收获，因为他们探求思考得深，而且处处留心。",
+   "translation": null,
    "work": "游褒禅山记"
   },
   {
@@ -213677,7 +213737,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "而世之奇伟、瑰怪、非常之观，常在于险远，而人之所罕至焉，故非有志者不能至也。",
-   "translation": "世上奇妙雄伟、珍异奇特、非同寻常的景观，常常在险远的地方，是人们很少到达的，所以没有志向的人是不能到达的。",
+   "translation": null,
    "work": "游褒禅山记"
   },
   {
@@ -213708,7 +213768,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "是马也，虽有千里之能，食不饱，力不足，才美不外见。",
-   "translation": "这匹马虽然有日行千里的本领，却吃不饱、力气不足，才能和长处不能显现出来。",
+   "translation": null,
    "work": "马说"
   },
   {
@@ -213739,7 +213799,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "策之不以其道，食之不能尽其材，鸣之而不能通其意。",
-   "translation": "鞭打它不按照正确的方法，喂养它不能给它吃饱，它鸣叫又不能通晓它的意思。",
+   "translation": null,
    "work": "马说"
   },
   {
@@ -213770,7 +213830,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "故木受绳则直，金就砺则利，君子博学而日参省乎己。",
-   "translation": "木材经墨线量过就能取直，金属刀剑放到磨刀石上磨就会锋利，君子广泛学习并且每天检查反省自己。",
+   "translation": null,
    "work": "劝学"
   },
   {
@@ -213801,8 +213861,37 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "且举世誉之而不加劝，举世非之而不加沮，定乎内外之分，辩乎荣辱之境。",
-   "translation": "全社会都称赞他，他不会因此更受鼓舞；全社会都非议他，他也不会因此更沮丧；他能分清内外、辨别荣辱的界限。",
+   "translation": null,
    "work": "逍遥游"
+  },
+  {
+   "author": "刘义庆",
+   "era": "南朝宋",
+   "id": "q140wk",
+   "license": null,
+   "moods": [
+    "chaoran"
+   ],
+   "note": "与「会心处不必在远」同源，表眼前即景即是佳处。",
+   "original": null,
+   "places": [],
+   "rights": {
+    "text": "verified_public",
+    "original": "verified_public",
+    "translation": "cc-by-4.0",
+    "note": "verified_public"
+   },
+   "scenes": [
+    "xianju"
+   ],
+   "source": {
+    "row": 11340,
+    "sheet": "词句",
+    "workbook": "词句数据.xlsx"
+   },
+   "text": "简文入华林园，顾谓左右曰：会心处不必在远。",
+   "translation": null,
+   "work": "世说新语·言语"
   },
   {
    "author": "刘义庆",
@@ -213830,7 +213919,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "会心处不必在远，翳然林水，便自有濠濮间想也，觉鸟兽禽鱼，自来亲人。",
-   "translation": "让人心领神会的地方不一定在远处，树木葱郁、流水环绕，自然生出逍遥于濠水濮水间的心境，觉得鸟兽虫鱼都主动来亲近人。",
+   "translation": null,
    "work": "世说新语·言语"
   },
   {
@@ -213861,7 +213950,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "他山之石，可以攻玉。",
-   "translation": "别的山上的石头，可以用来琢磨玉器。",
+   "translation": null,
    "work": "诗经·小雅·鹤鸣"
   },
   {
@@ -213889,8 +213978,8 @@
     "sheet": "词句",
     "workbook": "词句数据.xlsx"
    },
-   "text": "天作之合。",
-   "translation": "这是上天撮合的美满姻缘。",
+   "text": "天作之合，鸾凤和鸣。",
+   "translation": null,
    "work": "诗经·大雅·大明"
   },
   {
@@ -213921,7 +214010,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "今南方已定，兵甲已足，当奖率三军，北定中原，庶竭驽钝，攘除奸凶，兴复汉室，还于旧都。",
-   "translation": "如今南方已经平定，军备已经充足，应当勉励率领全军，向北平定中原；希望竭尽我平庸的才能，铲除奸邪势力，复兴汉室，回到旧都。",
+   "translation": null,
    "work": "出师表"
   },
   {
@@ -213952,7 +214041,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "诚宜开张圣听，以光先帝遗德，恢弘志士之气，不宜妄自菲薄，引喻失义。",
-   "translation": "实在应该广泛听取意见，发扬先帝遗留下来的美德，振奋有志之士的志气；不应该随便看轻自己，说话不合道理。",
+   "translation": null,
    "work": "出师表"
   },
   {
@@ -213983,7 +214072,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "臣密今年四十有四，祖母刘今年九十有六，是臣尽节于陛下之日长，报养刘之日短也。",
-   "translation": "我今年四十四岁，祖母刘氏今年九十六岁；这样看来，我尽忠陛下的日子还长，报答奉养祖母的日子却短了。",
+   "translation": null,
    "work": "陈情表"
   },
   {
@@ -214030,7 +214119,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "周公吐哺，天下归心。",
-   "translation": "像周公那样吐出口中的饭食去接待贤才，天下的贤士就会真心归附。",
+   "translation": null,
    "variants": [
     {
      "author": "曹操",
@@ -214105,7 +214194,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "欲穷千里目，更上一层楼。",
-   "translation": "想要看到千里之外的风光，就要再登上一层楼。",
+   "translation": null,
    "variants": [
     {
      "author": "王之涣",
@@ -214154,7 +214243,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "亡羊而补牢，未为迟也。",
-   "translation": "羊丢了再修补羊圈，还不算晚。",
+   "translation": null,
    "work": "战国策·楚策四"
   },
   {
@@ -214183,7 +214272,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "读书百遍，其义自见。",
-   "translation": "书读上百遍，其中的意思自然就显现出来。",
+   "translation": null,
    "work": "三国志·魏书·王肃传"
   },
   {
@@ -214212,7 +214301,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "春种一粒粟，秋收万颗子。",
-   "translation": "春天播下一粒谷种，秋天收获万颗粮食。",
+   "translation": null,
    "work": "悯农·其一"
   },
   {
@@ -214241,7 +214330,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "木犹如此，人何以堪！",
-   "translation": "柳树都长这么大了，人又怎么受得了呢！",
+   "translation": null,
    "work": "世说新语·言语"
   },
   {
@@ -214270,7 +214359,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "巧者劳而智者忧，无能者无所求，饱食而遨游，泛若不系之舟。",
-   "translation": "灵巧的人操劳，聪明的人忧愁，没有什么本事的人无所追求，吃饱了饭到处游逛，漂荡得像一只没有系住的小船。",
+   "translation": null,
    "work": "列御寇"
   },
   {
@@ -214301,7 +214390,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "德足以怀远，信足以一异，义足以得众，才足以鉴古，明足以照下，此人之俊也。",
-   "translation": "品德足以安抚远方，诚信足以统一分歧，道义足以赢得众人，才能足以借鉴古今，明察足以照见下属，这就是人中俊杰。",
+   "translation": null,
    "work": "素书"
   },
   {
@@ -214332,7 +214421,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "是故才德全尽谓之圣人，才德兼亡谓之愚人，德胜才谓之君子，才胜德谓之小人。",
-   "translation": "所以才德兼备叫作圣人，才德都没有叫作愚人，德超过才叫作君子，才超过德叫作小人。",
+   "translation": null,
    "work": "资治通鉴·周纪"
   },
   {
@@ -214363,7 +214452,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "予观雁荡诸峰，皆峭拔险怪，上耸千尺，穹崖巨谷，不类他山。",
-   "translation": "我观察雁荡山的各个山峰，都陡峭挺拔、险峻奇特，向上耸立千尺，高崖深谷，和别的山不一样。",
+   "translation": null,
    "work": "梦溪笔谈"
   },
   {
@@ -214394,7 +214483,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "当是时，天子西走，唐祚若赘旒，而能区处丧乱，扶定宗社，非有忠贯日月者不能。",
-   "translation": "当时皇帝向西奔逃，唐朝的国统像多余悬挂的旗帜一样危急，而他能在丧乱中筹划处置，扶定国家和社稷，不是忠心贯通日月的人做不到。",
+   "translation": null,
    "work": "旧唐书·郭子仪传"
   },
   {
@@ -214425,7 +214514,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "虽趣舍万殊，静躁不同，当其欣于所遇，暂得于己，快然自足，不知老之将至。",
-   "translation": "虽然各人的取舍千差万别，性情安静或急躁各不相同，但当他们对遇到的事物感到欣喜，暂时得到满足，就快快乐乐自足，不知道衰老即将到来。",
+   "translation": null,
    "work": "兰亭集序"
   },
   {
@@ -214456,7 +214545,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "先帝创业未半而中道崩殂，今天下三分，益州疲弊，此诚危急存亡之秋也。",
-   "translation": "先帝开创大业还没完成一半却中途去世，如今天下分成三国，益州困乏疲弱，这确实是危急存亡的时刻。",
+   "translation": null,
    "work": "出师表"
   },
   {
@@ -214487,7 +214576,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "为学日益，为道日损，损之又损，以至于无为。",
-   "translation": "求学一天比一天增加知识，求道一天比一天减少杂欲；减少再减少，一直到顺应自然、不妄为的境界。",
+   "translation": null,
    "work": "道德经"
   },
   {
@@ -214518,7 +214607,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "知足不辱，知止不殆，可以长久。",
-   "translation": "懂得满足就不会受辱，懂得适可而止就不会有危险，这样才可以长久。",
+   "translation": null,
    "work": "道德经"
   },
   {
@@ -214549,7 +214638,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "相濡以沫，不如相忘于江湖。",
-   "translation": "与其在干涸的车辙里互相用湿气沾湿对方，不如各自到大江大湖里自由自在地游。",
+   "translation": null,
    "work": "大宗师"
   },
   {
@@ -214580,7 +214669,7 @@
     "workbook": "词句数据.xlsx"
    },
    "text": "井蛙不可以语于海者，拘于虚也；夏虫不可以语于冰者，笃于时也。",
-   "translation": "井里的青蛙不能和它谈大海，因为被狭小的居处限制；夏天的虫子不能和它谈冰，因为被时令限制。",
+   "translation": null,
    "work": "秋水"
   },
   {
@@ -230750,13 +230839,13 @@
  "quality": {
   "noNote": 0,
   "noScene": 0,
-  "noTranslation": 0,
-  "noWork": 0,
+  "noTranslation": 62,
+  "noWork": 316,
   "rightsUnverified": 0,
   "thinScenes20": 117,
   "worldNoOriginal": 207,
   "rightsPolicy": "public-only",
-  "rightsVerifiedPublic": 6334,
+  "rightsVerifiedPublic": 6337,
   "rightsArchive": 1993
  },
  "scenes": [
